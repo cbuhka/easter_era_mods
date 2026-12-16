@@ -47,6 +47,14 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 Прорыв (Breakthrough) делается вручную в окне Foundation — именно он даёт таланты (Realm 2/4/7/10/13/16).
 Надёжная схема: прокачка → сохранение → перезапуск игры → `artauto` не включать.
 
+### StatsMod — навыки и потребности (замена трейнера)
+| Команда | Что делает |
+|---|---|
+| `skills` | уровни 10 навыков у всех своих персонажей |
+| `skills <уровень> [#номер или имя]` | поднять навыки до уровня (не выше ~22) |
+| `needs` | один раз заполнить сытость, отдых, развлечение, озарение и настроение |
+| `needs on` / `off` | держать их на максимуме (раз в 5 с) |
+
 ### CoinMod — деньги, город, секта
 | Команда | Что делает |
 |---|---|
@@ -82,6 +90,7 @@ MIT, «как есть» (AS IS) — см. [LICENSE.txt](LICENSE.txt). Авто�
 - **ImmortalSect:** `immortal on|off|status` — own disciples cannot die (sparring included).
 - **SectResources:** `items`; `give <ID|part of name> [count=20]` — resources go to a backpack, books/equipment to the post. IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
+- **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22), `needs [on|off]` (fullness, rest, relaxation, insight, happiness).
 - **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money).
 
 ### License
