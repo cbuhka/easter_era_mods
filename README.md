@@ -1,0 +1,88 @@
+# Eastern Era: Skyward Hearth — console mods (UE4SS)
+
+Tested on game version **1.3.8** with **UE4SS v4.0.0** (experimental build).
+Everything is controlled by commands in the game console (`~`). No hotkeys.
+
+[Русский](#русский) · [English](#english)
+
+---
+
+## Русский
+
+### Установка
+1. Скачайте UE4SS v4.0.0 (`zDEV-UE4SS_v4.0.0.zip`): https://github.com/UE4SS-RE/RE-UE4SS/releases
+2. Распакуйте в `<папка игры>\EasternEra\Binaries\Win64\` (рядом с exe игры должны оказаться `dwmapi.dll` и папка `ue4ss`).
+3. Скопируйте папку `ue4ss` из этого репозитория туда же (объединить папки).
+4. Совет: в `ue4ss\Mods\mods.txt` поставьте `Keybinds : 0`.
+5. Запустите игру, загрузите сохранение, откройте консоль `~`.
+
+> Команды с числом **прибавляют** его (`rep 4500` при 460 = 4960). Точное значение ставят только варианты с `set`.
+> Не ставьте огромные значения (сотни тысяч и больше) — игра может падать.
+
+### ImmortalSect — бессмертие
+| Команда | Что делает |
+|---|---|
+| `immortal on` / `off` / `status` | свои ученики не умирают (и в спарринге) |
+
+### SectResources — предметы
+| Команда | Что делает |
+|---|---|
+| `items` | список предметов секты с количеством |
+| `give <ID или часть названия> [кол-во=20]` | ресурсы — в рюкзак ученика, книги и снаряжение — на почту. Пример: `give 10106 800` (медная руда) |
+
+ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt` (тип 1 — ресурс, 4 — снаряжение, 6 — книга).
+
+### QiMod — развитие персонажа
+| Команда | Что делает |
+|---|---|
+| `qimax <кол-во>` / `qimax off` | держать максимум щита ци не ниже значения (рекомендуется ≤ 20 000) |
+| `qifill [N]` | заполнить Qi Source Awakening (по умолчанию 999, порог 1000) |
+| `qiinfo list` / `all` / `<номер или имя>` | показатели персонажа (пишутся в UE4SS.log) |
+| `fastbreak [x]` / `fastbreak off` | ускорить прорыв в x раз |
+| `artauto on` / `off` | автопрокачка активной внутренней техники: +1 уровень за медитацию, до потолка книги |
+| `artstep [номер или имя]` | один шаг прокачки (порог уровня − 1) |
+| `artfill <N> [#номер или имя]` | опыт техники вручную |
+| `artdiag <номер>` | диагностика таблицы уровней книги |
+
+Прорыв (Breakthrough) делается вручную в окне Foundation — именно он даёт таланты (Realm 2/4/7/10/13/16).
+Надёжная схема: прокачка → сохранение → перезапуск игры → `artauto` не включать.
+
+### CoinMod — деньги, город, секта
+| Команда | Что делает |
+|---|---|
+| `coin [N \| set N]` | казна ваших городов (из неё платятся стройки) |
+| `prosper <N>` | добавить процветание городу |
+| `cityup` | поднять уровень города (или показать, чего не хватает) |
+| `slots [N]` | места под постройки в городе |
+| `fcoin [N \| set N]` | монеты игрока (деньги фракции) |
+| `rep <N>` | добавить репутацию секты (нужна для повышения уровня секты) |
+| `pcoin [N \| set N]` | личные деньги персонажей (в интерфейсе не видны) |
+
+### Удаление
+Удалите папки модов из `ue4ss\Mods` (или `dwmapi.dll`, чтобы отключить UE4SS целиком). Делайте резервные копии сохранений.
+
+### Лицензия
+MIT, «как есть» (AS IS) — см. [LICENSE.txt](LICENSE.txt). Автор не несёт ответственности ни за что, включая пожар в помещении, где стоит ПК с этим модом.
+
+---
+
+## English
+
+### Install
+1. Download UE4SS v4.0.0 (`zDEV-UE4SS_v4.0.0.zip`): https://github.com/UE4SS-RE/RE-UE4SS/releases
+2. Extract into `<game>\EasternEra\Binaries\Win64\` (`dwmapi.dll` and the `ue4ss` folder next to the game exe).
+3. Copy this repository's `ue4ss` folder there (merge folders).
+4. Tip: set `Keybinds : 0` in `ue4ss\Mods\mods.txt`.
+5. Start the game, load a save, open the console with `~`.
+
+> Commands with a number **add** it (`rep 4500` at 460 = 4960). Only the `set` variants set an exact value.
+> Avoid huge values (hundreds of thousands and more) — the game may crash.
+
+### Commands
+- **ImmortalSect:** `immortal on|off|status` — own disciples cannot die (sparring included).
+- **SectResources:** `items`; `give <ID|part of name> [count=20]` — resources go to a backpack, books/equipment to the post. IDs: `SectResources\item_catalog.txt`.
+- **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
+- **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money).
+
+### License
+MIT, provided "AS IS" — see [LICENSE.txt](LICENSE.txt). The author is not responsible for anything, including a fire in the room where the PC running this mod is located.

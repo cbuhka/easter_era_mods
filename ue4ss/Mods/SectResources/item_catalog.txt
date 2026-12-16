@@ -1,0 +1,1717 @@
+1001	1	Beggar's Chicken Recipe (叫花鸡秘方)	0
+1002	1	Item 1002	0
+10000	1	Garbage (垃圾)	0
+10101	1	Log (原木)	0
+10102	1	Stick (木条)	0
+10103	1	Hay (干草)	0
+10104	1	Clay (黄泥)	0
+10105	1	Stone (石头)	0
+10106	1	Copper Ore (铜矿石)	0
+10107	1	Iron Ore (铁矿石)	0
+10108	1	Gold Ore (金矿石)	0
+10109	1	Silver Ore (银矿石)	0
+10110	1	Kudzu Vine (葛藤)	0
+10111	1	Cotton (棉花)	0
+10112	1	Hide (兽皮)	0
+10113	1	Item 10113	0
+10114	1	Item 10114	0
+10115	1	Item 10115	0
+10116	1	Item 10116	0
+10117	1	Item 10117	0
+10118	1	Item 10118	0
+10119	1	Item 10119	0
+10201	1	Grain (谷物)	0
+10202	1	Berry (莓果)	0
+10203	1	Mushroom (矮菇)	0
+10204	1	Pumpkin (南瓜)	0
+10205	1	Apricot (杏果)	0
+10206	1	Raw Fish (生鱼肉)	0
+10207	1	Raw Poultry (生禽肉)	0
+10208	1	Raw Red Meat (生红肉)	0
+10209	1	Tea Leaves (茶叶)	0
+10210	1	Ginseng (人参)	0
+10211	1	Astragalus (黄芪)	0
+10212	1	Netherworld Herb (幽冥草)	0
+10213	1	Coconut (椰果)	0
+10214	1	Banana (香蕉)	0
+10215	1	Item 10215	0
+10501	1	Glazed Tile (琉璃瓦)	0
+10502	1	Bluestone Brick (青石砖)	0
+10503	1	Gold Ingot (金锭)	0
+10504	1	Silver Ingot (银锭)	0
+10505	1	Copper Ingot (铜锭)	0
+10506	1	Crude Iron Ingot (生铁锭)	0
+10507	1	Refined Iron Ingot (精铁锭)	0
+10508	1	Simple Cloth (初级布匹)	0
+10509	1	Medium Cloth (中级布匹)	0
+10510	1	Fine Cloth (高级布匹)	0
+10511	1	Green Cotton Cloth (绿色棉布)	0
+10512	1	Item 10512	0
+10513	1	Item 10513	0
+10514	1	Item 10514	0
+10515	1	Supply Pack (物资包)	0
+10601	1	Flour (面粉)	0
+10602	1	Jerky (肉干)	0
+10603	1	Fermented Tea Leaves (发酵茶叶)	0
+10604	1	Dried Fruit (果干)	0
+10605	1	Salted Dried Fish (咸鱼干)	0
+12001	1	Cold Iron Sand (寒铁砂)	0
+12002	1	Dark Ice Whetstone (玄冰磨石)	0
+12003	1	Red Gold Sand (赤金砂)	0
+12004	1	Alpine Ginseng (高山参)	0
+12005	1	Old Ox Sinew Horn (老牛筋角)	0
+12006	1	Snow Rhino Sinew (雪犀筋)	0
+12007	1	Tianhuang Jade (田黄玉)	0
+12008	1	Five Poisons Herb (五毒草)	0
+12009	1	Cinnabar (朱砂)	0
+12010	1	Snow Mountain Fritillary (雪山川贝)	0
+12011	1	Emei Calming Tea (峨眉定心茶)	0
+12012	1	Dark Iron (玄铁)	0
+12013	1	Shushan Rare Ore Sand (蜀山异矿砂)	0
+12014	1	Iron Birch Wood (铁桦木)	0
+12015	1	Spirit Millet (灵粟)	0
+12016	1	Wudang Spirit Spring Water (武当灵泉水)	0
+12017	1	Focus Agarwood (凝神沉香)	0
+12018	1	Green Spirit Bamboo (青灵竹)	0
+12019	1	Biluo Spirit Tea (碧螺灵茶)	0
+12020	1	Tridacna Pearl (砗磲珠)	0
+20001	1	Flatbread (饼)	0
+20002	1	Stewed Flatbread (烩饼)	0
+20003	1	Porridge (粥)	0
+20004	1	Vegetable Soup (素羹)	0
+20005	1	Meat Soup (肉羹)	0
+20006	1	Fruit Soup (水果羹)	0
+20007	1	Charred Meat (炙肉)	0
+20008	1	Tea-Scented Meat (茶香肉)	0
+20009	1	Mixed Stew (大锅烩菜)	0
+20010	1	Soy Stir-Fry (炒酱油水)	0
+20011	1	Charcoal Grilled Ribs (炭炙肉排)	0
+20012	1	Home-Style Four Joys Stew (家常四喜烩)	0
+20013	1	Five-Veg Fragrant Meat (五菜香肉)	0
+20014	1	Kung Pao Poultry (宫保禽丁)	0
+20015	1	Six Treasures Stew (静味六宝烩)	0
+20016	1	Nine-Sauce Braise (九汁焖锅)	0
+20017	1	Braised First Course (酱烧头道)	0
+20018	1	Delicacies Stew (山灵八珍烩)	0
+20019	1	Nether Herb Cake (幽草饼)	0
+20020	1	Banana Cake (香蕉饼)	0
+20021	1	Glowing Pastry (幽光酥)	0
+20022	1	Item 20022	0
+20023	1	Item 20023	0
+20024	1	Fish Sashimi (鱼脍)	0
+20025	1	Item 20025	0
+20026	1	Item 20026	0
+20027	1	Spring Dew Glow Cake (春露幽光糕)	0
+20028	1	Turtle Eight Treasures Soup (甲鱼八珍汤)	0
+21001	1	Tea (茶)	0
+21002	1	Black Tea (红茶)	0
+21003	1	Item 21003	0
+21004	1	Item 21004	0
+23001	1	Kudzu Vine Bandage (葛藤绷带)	0
+23002	1	Wound Powder (金疮药粉)	0
+23005	1	Sinew Elixir (断骨续筋丹)	0
+23006	1	Antidote Balm (清风祛毒膏)	0
+23007	1	Qi Heal Elixir (真气疗愈丹)	0
+23008	1	Item 23008	0
+23009	1	Item 23009	0
+23010	1	Item 23010	0
+24001	1	Minor Progress Pill (初进宝丹)	0
+24002	1	Further Progress Pill (续进宝丹)	0
+24003	1	Grand Progress Pill (千进宝丹)	0
+24004	1	Stellar Crystal (星棱)	0
+24005	1	Yingzao Fashi (Building Manual) (营造法式)	0
+24006	1	Tiangong Kaiwu (Crafting Manual) (天工开物)	0
+24007	1	Book of Lu Ban (鲁班书)	0
+24008	1	Source Opening Pill (开源丹)	0
+24009	1	Great Restoration Pill (大还丹)	0
+24010	1	Puppet Core (傀儡核心)	0
+24011	1	Ink Feather Puppet (inactive) (墨羽傀儡（待激活）)	0
+24012	1	Ink Wall Puppet (inactive) (墨垣傀儡（待激活）)	0
+26001	1	Guardian Wooden Dummy (护元木人)	0
+26002	1	Weighted Stone Lock (负重石锁)	0
+26003	1	Sharpening Stone (砺锋石)	0
+26004	1	Cold Gleam Stone (寒芒石)	0
+26005	1	Wind Step Posts (踏风步桩)	0
+26006	1	Qi Guard Incense (护气香)	0
+26007	1	Cold Feather Wood Target (寒翎木靶)	0
+26008	1	Boxing Wooden Dummy (练拳木人)	0
+26009	1	Willow Piercing Archery Target (穿杨箭靶)	0
+26010	1	Bearskin Punching Target (熊皮拳靶)	0
+26011	1	Cold Iron Whetstone (寒铁砺石)	0
+26012	1	Qi Gathering Incense (聚气香)	0
+26013	1	Antidote Sachet (避毒香囊)	0
+26014	1	Seven Star Dart Target (七星镖靶)	0
+26015	1	Moon Flick Spear Target (挑月枪靶)	0
+26016	1	Frost Edge Sword Post (霜锋剑桩)	0
+26017	1	Mountain Pierce Halberd Target (贯山戟靶)	0
+26018	1	Jade Palm Bag (凝玉掌袋)	0
+26019	1	Snow Treading Clogs (踏雪木履)	0
+26020	1	Iron Cloth Bronze Dummy (铁布铜人)	0
+26021	1	Dark Iron Edge Stone (玄铁锋石)	0
+26022	1	Tridacna Heart Mirror (砗磲护心镜)	0
+26023	1	Hundred Poisons Quench Stone (百毒淬石)	0
+26024	1	Iron Sand Palm Bag (铁砂掌袋)	0
+26025	1	Stone Pierce Spear Target (贯石枪靶)	0
+26026	1	Seasons Target Cloth (寒暑靶帛)	0
+26027	1	Iron Bone Sword Post (铁骨剑桩)	0
+26028	1	Gang Qi Guard Stone (护罡石)	0
+26029	1	Hundred Forge Spear Target (百炼枪靶)	0
+26030	1	Chain Bead Target Board (连珠靶盘)	0
+26031	1	Vajra Post (金刚桩)	0
+26032	1	Three Talents Bronze Dummy (三才铜人)	0
+26033	1	Stele Breaker Stone Lock (裂碑石锁)	0
+30001	1	Item 30001	0
+31001	1	Item 31001	0
+31002	1	Item 31002	0
+31003	1	Item 31003	0
+31004	1	Item 31004	0
+31005	1	Item 31005	0
+31006	1	Item 31006	0
+31007	1	Item 31007	0
+31008	1	Item 31008	0
+31009	1	Item 31009	0
+40001	1	Gilded Patina Armor Plate (鎏纹铜锈甲片)	0
+40002	1	Glowing Warm Core (辉光暖核)	0
+40003	1	Spinning Blade Mech Leg (旋刃机械足)	0
+40004	1	Copper Pivot Shaft (铜枢转轴)	0
+40005	1	Gilded Swirl Foil (鎏金旋纹箔片)	0
+50001	1	Item 50001	0
+50002	1	Item 50002	0
+50003	1	Item 50003	0
+50004	1	Item 50004	0
+50005	1	Item 50005	0
+NewRow	1	Item NewRow	0
+Blade_Base_A	4	Weapon: Blade Base A	0
+Blade_Base_B	4	Weapon: Blade Base B	0
+Spear_Base_A	4	Weapon: Spear Base A	0
+Spear_Base_B	4	Weapon: Spear Base B	0
+Shord_Base_A	4	Weapon: Shord Base A	0
+Shord_Variation_A1	4	Weapon: Shord Variation A1	0
+Shord_Base_B	4	Weapon: Shord Base B	0
+Ax_Base_A	4	Weapon: Ax Base A	0
+Ax_Base_B	4	Weapon: Ax Base B	0
+Hammer_Base_A	4	Weapon: Hammer Base A	0
+Hammer_Base_B	4	Weapon: Hammer Base B	0
+Fist_None	4	Weapon: Fist None	0
+Fist_Base_A	4	Weapon: Fist Base A	0
+Fist_Base_B	4	Weapon: Fist Base B	0
+Arrow_Base_A	4	Weapon: Arrow Base A	0
+Arrow_Base_B	4	Weapon: Arrow Base B	0
+HiddenWeapon_Base_A	4	Weapon: Hidden Weapon Base A	0
+HiddenWeapon_Base_B	4	Weapon: Hidden Weapon Base B	0
+Firearm_Base_A	4	Weapon: Firearm Base A	0
+Blade_Wood	4	Weapon: Blade Wood	0
+Blade_Stone	4	Weapon: Blade Stone	0
+Blade_Iron	4	Weapon: Blade Iron	0
+Blade_Iron_2	4	Weapon: Blade Iron 2	0
+Blade_Copper	4	Weapon: Blade Copper	0
+Blade_Silver	4	Weapon: Blade Silver	0
+Blade_Gold	4	Weapon: Blade Gold	0
+Blade_RiBenWuShi	4	Weapon: Blade Ri Ben Wu Shi	0
+Halberd_Wood	4	Weapon: Halberd Wood	0
+Halberd_Iron	4	Weapon: Halberd Iron	0
+Halberd_Copper	4	Weapon: Halberd Copper	0
+Halberd_Silver	4	Weapon: Halberd Silver	0
+Halberd_Gold	4	Weapon: Halberd Gold	0
+Axe_Jiguanren	4	Weapon: Axe Jiguanren	0
+Axe_YinShi	4	Weapon: Axe Yin Shi	0
+Axe_Stone	4	Weapon: Axe Stone	0
+Axe_Wood	4	Weapon: Axe Wood	0
+Axe_Iron	4	Weapon: Axe Iron	0
+Axe_Copper	4	Weapon: Axe Copper	0
+Axe_Silver	4	Weapon: Axe Silver	0
+Axe_Gold	4	Weapon: Axe Gold	0
+Stick_Wood	4	Weapon: Stick Wood	0
+Stick_Iron	4	Weapon: Stick Iron	0
+Stick_Copper	4	Weapon: Stick Copper	0
+Stick_Silver	4	Weapon: Stick Silver	0
+Stick_Gold	4	Weapon: Stick Gold	0
+Stick_MixedIron	4	Weapon: Stick Mixed Iron	0
+Hammer_Copper	4	Weapon: Hammer Copper	0
+Hammer_Iron	4	Weapon: Hammer Iron	0
+Hammer_MixedIron	4	Weapon: Hammer Mixed Iron	0
+Hammer_Silver	4	Weapon: Hammer Silver	0
+Hammer_Gold	4	Weapon: Hammer Gold	0
+Mace_Iron	4	Weapon: Mace Iron	0
+Mace_Copper	4	Weapon: Mace Copper	0
+Mace_Silver	4	Weapon: Mace Silver	0
+Mace_Gold	4	Weapon: Mace Gold	0
+Knuckle_Iron	4	Weapon: Knuckle Iron	0
+Knuckle_Copper	4	Weapon: Knuckle Copper	0
+Knuckle_Silver	4	Weapon: Knuckle Silver	0
+Knuckle_Gold	4	Weapon: Knuckle Gold	0
+Crossbow_Lite	4	Weapon: Crossbow Lite	0
+Crossbow_Quick	4	Weapon: Crossbow Quick	0
+Crossbow_Composite	4	Weapon: Crossbow Composite	0
+HidderWeapon_Stone	4	Weapon: Hidder Weapon Stone	0
+HidderWeapon_Iron	4	Weapon: Hidder Weapon Iron	0
+HidderWeapon_Copper	4	Weapon: Hidder Weapon Copper	0
+HidderWeapon_Silver	4	Weapon: Hidder Weapon Silver	0
+HidderWeapon_Gold	4	Weapon: Hidder Weapon Gold	0
+HidderWeapon_KongQueling	4	Weapon: Hidder Weapon Kong Queling	0
+Spear_A_Wood	4	Weapon: Spear A Wood	0
+Spear_A_Copper	4	Weapon: Spear A Copper	0
+Spear_A_Brass	4	Weapon: Spear A Brass	0
+Spear_A_Iron	4	Weapon: Spear A Iron	0
+Spear_A_PigIron	4	Weapon: Spear A Pig Iron	0
+Spear_A_RefinedIron	4	Weapon: Spear A Refined Iron	0
+Spear_A_Silver	4	Weapon: Spear A Silver	0
+Spear_A_Gold	4	Weapon: Spear A Gold	0
+Spear_A_TianQue	4	Weapon: Spear A Tian Que	0
+Sword_A_Wood	4	Weapon: Sword A Wood	0
+Sword_A_Stone	4	Weapon: Sword A Stone	0
+Sword_A_Copper	4	Weapon: Sword A Copper	0
+Sword_A_Brass	4	Weapon: Sword A Brass	0
+Sword_A_Iron	4	Weapon: Sword A Iron	0
+Sword_A_PigIron	4	Weapon: Sword A Pig Iron	0
+Sword_A_RefinedIron	4	Weapon: Sword A Refined Iron	0
+Sword_A_Silver	4	Weapon: Sword A Silver	0
+Sword_A_Gold	4	Weapon: Sword A Gold	0
+Sword_A_LuoXia	4	Weapon: Sword A Luo Xia	0
+Sword_A_JingHong	4	Weapon: Sword A Jing Hong	0
+Sword_B_Copper	4	Weapon: Sword B Copper	0
+Sword_B_Brass	4	Weapon: Sword B Brass	0
+Sword_B_Iron	4	Weapon: Sword B Iron	0
+Sword_B_PigIron	4	Weapon: Sword B Pig Iron	0
+Sword_B_RefinedIron	4	Weapon: Sword B Refined Iron	0
+Sword_B_Silver	4	Weapon: Sword B Silver	0
+Sword_B_Gold	4	Weapon: Sword B Gold	0
+Sword_B_GuWu	4	Weapon: Sword B Gu Wu	0
+Sword_B_LengYue	4	Weapon: Sword B Leng Yue	0
+Fist_A_Fabric	4	Weapon: Fist A Fabric	0
+Fist_A_Copper	4	Weapon: Fist A Copper	0
+Fist_A_Brass	4	Weapon: Fist A Brass	0
+Fist_A_Iron	4	Weapon: Fist A Iron	0
+Fist_A_PigIron	4	Weapon: Fist A Pig Iron	0
+Fist_A_RefinedIron	4	Weapon: Fist A Refined Iron	0
+Fist_A_Silver	4	Weapon: Fist A Silver	0
+Fist_A_Gold	4	Weapon: Fist A Gold	0
+Fist_A_BaFangchao	4	Weapon: Fist A Ba Fangchao	0
+Bow_A_Wood	4	Weapon: Bow A Wood	0
+Bow_Hunting_Wood	4	Weapon: Bow Hunting Wood	0
+Bow_A_Copper	4	Weapon: Bow A Copper	0
+Bow_A_Brass	4	Weapon: Bow A Brass	0
+Bow_A_Iron	4	Weapon: Bow A Iron	0
+Bow_A_PigIron	4	Weapon: Bow A Pig Iron	0
+Bow_A_RefinedIron	4	Weapon: Bow A Refined Iron	0
+Bow_A_Silver	4	Weapon: Bow A Silver	0
+Bow_A_Gold	4	Weapon: Bow A Gold	0
+Bow_A_YeHu	4	Weapon: Bow A Ye Hu	0
+Bow_ShanZhei	4	Weapon: Bow Shan Zhei	0
+Sword_Lv01_White	4	Weapon: Sword Lv01 White	0
+Sword_Lv01_Green	4	Weapon: Sword Lv01 Green	0
+Sword_Lv01_Blue	4	Weapon: Sword Lv01 Blue	0
+Sword_Lv01_Purple	4	Weapon: Sword Lv01 Purple	0
+Sword_Lv01_Orange	4	Weapon: Sword Lv01 Orange	0
+Sword_Lv01_Golden	4	Weapon: Sword Lv01 Golden	0
+Sword_Lv02_White	4	Weapon: Sword Lv02 White	0
+Sword_Lv02_Green	4	Weapon: Sword Lv02 Green	0
+Sword_Lv02_Blue	4	Weapon: Sword Lv02 Blue	0
+Sword_Lv02_Purple	4	Weapon: Sword Lv02 Purple	0
+Sword_Lv02_Orange	4	Weapon: Sword Lv02 Orange	0
+Sword_Lv02_Golden	4	Weapon: Sword Lv02 Golden	0
+Sword_Lv03_White	4	Weapon: Sword Lv03 White	0
+Sword_Lv03_Green	4	Weapon: Sword Lv03 Green	0
+Sword_Lv03_Blue	4	Weapon: Sword Lv03 Blue	0
+Sword_Lv03_Purple	4	Weapon: Sword Lv03 Purple	0
+Sword_Lv03_Orange	4	Weapon: Sword Lv03 Orange	0
+Sword_Lv03_Golden	4	Weapon: Sword Lv03 Golden	0
+Sword_Lv04_White	4	Weapon: Sword Lv04 White	0
+Sword_Lv04_Green	4	Weapon: Sword Lv04 Green	0
+Sword_Lv04_Blue	4	Weapon: Sword Lv04 Blue	0
+Sword_Lv04_Purple	4	Weapon: Sword Lv04 Purple	0
+Sword_Lv04_Orange	4	Weapon: Sword Lv04 Orange	0
+Sword_Lv04_Golden	4	Weapon: Sword Lv04 Golden	0
+Spear_Lv01_White	4	Weapon: Spear Lv01 White	0
+Spear_Lv01_Green	4	Weapon: Spear Lv01 Green	0
+Spear_Lv01_Blue	4	Weapon: Spear Lv01 Blue	0
+Spear_Lv01_Purple	4	Weapon: Spear Lv01 Purple	0
+Spear_Lv01_Orange	4	Weapon: Spear Lv01 Orange	0
+Spear_Lv01_Golden	4	Weapon: Spear Lv01 Golden	0
+Spear_Lv02_White	4	Weapon: Spear Lv02 White	0
+Spear_Lv02_Green	4	Weapon: Spear Lv02 Green	0
+Spear_Lv02_Blue	4	Weapon: Spear Lv02 Blue	0
+Spear_Lv02_Purple	4	Weapon: Spear Lv02 Purple	0
+Spear_Lv02_Orange	4	Weapon: Spear Lv02 Orange	0
+Spear_Lv02_Golden	4	Weapon: Spear Lv02 Golden	0
+Spear_Lv03_White	4	Weapon: Spear Lv03 White	0
+Spear_Lv03_Green	4	Weapon: Spear Lv03 Green	0
+Spear_Lv03_Blue	4	Weapon: Spear Lv03 Blue	0
+Spear_Lv03_Purple	4	Weapon: Spear Lv03 Purple	0
+Spear_Lv03_Orange	4	Weapon: Spear Lv03 Orange	0
+Spear_Lv03_Golden	4	Weapon: Spear Lv03 Golden	0
+Spear_Lv04_White	4	Weapon: Spear Lv04 White	0
+Spear_Lv04_Green	4	Weapon: Spear Lv04 Green	0
+Spear_Lv04_Blue	4	Weapon: Spear Lv04 Blue	0
+Spear_Lv04_Purple	4	Weapon: Spear Lv04 Purple	0
+Spear_Lv04_Orange	4	Weapon: Spear Lv04 Orange	0
+Spear_Lv04_Golden	4	Weapon: Spear Lv04 Golden	0
+Bow_Lv01_White	4	Weapon: Bow Lv01 White	0
+Bow_Lv01_Green	4	Weapon: Bow Lv01 Green	0
+Bow_Lv01_Blue	4	Weapon: Bow Lv01 Blue	0
+Bow_Lv01_Purple	4	Weapon: Bow Lv01 Purple	0
+Bow_Lv01_Orange	4	Weapon: Bow Lv01 Orange	0
+Bow_Lv01_Golden	4	Weapon: Bow Lv01 Golden	0
+Bow_Lv02_White	4	Weapon: Bow Lv02 White	0
+Bow_Lv02_Green	4	Weapon: Bow Lv02 Green	0
+Bow_Lv02_Blue	4	Weapon: Bow Lv02 Blue	0
+Bow_Lv02_Purple	4	Weapon: Bow Lv02 Purple	0
+Bow_Lv02_Orange	4	Weapon: Bow Lv02 Orange	0
+Bow_Lv02_Golden	4	Weapon: Bow Lv02 Golden	0
+Bow_Lv03_White	4	Weapon: Bow Lv03 White	0
+Bow_Lv03_Green	4	Weapon: Bow Lv03 Green	0
+Bow_Lv03_Blue	4	Weapon: Bow Lv03 Blue	0
+Bow_Lv03_Purple	4	Weapon: Bow Lv03 Purple	0
+Bow_Lv03_Orange	4	Weapon: Bow Lv03 Orange	0
+Bow_Lv03_Golden	4	Weapon: Bow Lv03 Golden	0
+Bow_Lv04_White	4	Weapon: Bow Lv04 White	0
+Bow_Lv04_Green	4	Weapon: Bow Lv04 Green	0
+Bow_Lv04_Blue	4	Weapon: Bow Lv04 Blue	0
+Bow_Lv04_Purple	4	Weapon: Bow Lv04 Purple	0
+Bow_Lv04_Orange	4	Weapon: Bow Lv04 Orange	0
+Bow_Lv04_Golden	4	Weapon: Bow Lv04 Golden	0
+Fist_Lv01_White	4	Weapon: Fist Lv01 White	0
+Fist_Lv01_Green	4	Weapon: Fist Lv01 Green	0
+Fist_Lv01_Blue	4	Weapon: Fist Lv01 Blue	0
+Fist_Lv01_Purple	4	Weapon: Fist Lv01 Purple	0
+Fist_Lv01_Orange	4	Weapon: Fist Lv01 Orange	0
+Fist_Lv01_Golden	4	Weapon: Fist Lv01 Golden	0
+Fist_Lv02_White	4	Weapon: Fist Lv02 White	0
+Fist_Lv02_Green	4	Weapon: Fist Lv02 Green	0
+Fist_Lv02_Blue	4	Weapon: Fist Lv02 Blue	0
+Fist_Lv02_Purple	4	Weapon: Fist Lv02 Purple	0
+Fist_Lv02_Orange	4	Weapon: Fist Lv02 Orange	0
+Fist_Lv02_Golden	4	Weapon: Fist Lv02 Golden	0
+Fist_Lv03_White	4	Weapon: Fist Lv03 White	0
+Fist_Lv03_Green	4	Weapon: Fist Lv03 Green	0
+Fist_Lv03_Blue	4	Weapon: Fist Lv03 Blue	0
+Fist_Lv03_Purple	4	Weapon: Fist Lv03 Purple	0
+Fist_Lv03_Orange	4	Weapon: Fist Lv03 Orange	0
+Fist_Lv03_Golden	4	Weapon: Fist Lv03 Golden	0
+Fist_Lv04_White	4	Weapon: Fist Lv04 White	0
+Fist_Lv04_Green	4	Weapon: Fist Lv04 Green	0
+Fist_Lv04_Blue	4	Weapon: Fist Lv04 Blue	0
+Fist_Lv04_Purple	4	Weapon: Fist Lv04 Purple	0
+Fist_Lv04_Orange	4	Weapon: Fist Lv04 Orange	0
+Fist_Lv04_Golden	4	Weapon: Fist Lv04 Golden	0
+Hammer_Lv01_White	4	Weapon: Hammer Lv01 White	0
+Hammer_Lv01_Green	4	Weapon: Hammer Lv01 Green	0
+Hammer_Lv01_Blue	4	Weapon: Hammer Lv01 Blue	0
+Hammer_Lv01_Purple	4	Weapon: Hammer Lv01 Purple	0
+Hammer_Lv01_Orange	4	Weapon: Hammer Lv01 Orange	0
+Hammer_Lv01_Golden	4	Weapon: Hammer Lv01 Golden	0
+Hammer_Lv02_White	4	Weapon: Hammer Lv02 White	0
+Hammer_Lv02_Green	4	Weapon: Hammer Lv02 Green	0
+Hammer_Lv02_Blue	4	Weapon: Hammer Lv02 Blue	0
+Hammer_Lv02_Purple	4	Weapon: Hammer Lv02 Purple	0
+Hammer_Lv02_Orange	4	Weapon: Hammer Lv02 Orange	0
+Hammer_Lv02_Golden	4	Weapon: Hammer Lv02 Golden	0
+Hammer_Lv03_White	4	Weapon: Hammer Lv03 White	0
+Hammer_Lv03_Green	4	Weapon: Hammer Lv03 Green	0
+Hammer_Lv03_Blue	4	Weapon: Hammer Lv03 Blue	0
+Hammer_Lv03_Purple	4	Weapon: Hammer Lv03 Purple	0
+Hammer_Lv03_Orange	4	Weapon: Hammer Lv03 Orange	0
+Hammer_Lv03_Golden	4	Weapon: Hammer Lv03 Golden	0
+Hammer_Lv04_White	4	Weapon: Hammer Lv04 White	0
+Hammer_Lv04_Green	4	Weapon: Hammer Lv04 Green	0
+Hammer_Lv04_Blue	4	Weapon: Hammer Lv04 Blue	0
+Hammer_Lv04_Purple	4	Weapon: Hammer Lv04 Purple	0
+Hammer_Lv04_Orange	4	Weapon: Hammer Lv04 Orange	0
+Hammer_Lv04_Golden	4	Weapon: Hammer Lv04 Golden	0
+Puppet_Hand_01	4	Weapon: Puppet Hand 01	0
+NewRow	4	Weapon: New Row	0
+MapSpecialWeapon_Sword_Lv01	4	Weapon: Map Special Weapon Sword Lv01	0
+MapSpecialWeapon_Sword_Lv04	4	Weapon: Map Special Weapon Sword Lv04	0
+MapSpecialWeapon_Spear_Lv01	4	Weapon: Map Special Weapon Spear Lv01	0
+MapSpecialWeapon_Spear_Lv04	4	Weapon: Map Special Weapon Spear Lv04	0
+MapSpecialWeapon_Bow_Lv01	4	Weapon: Map Special Weapon Bow Lv01	0
+MapSpecialWeapon_Bow_Lv04	4	Weapon: Map Special Weapon Bow Lv04	0
+MapSpecialWeapon_Fist_Lv01	4	Weapon: Map Special Weapon Fist Lv01	0
+MapSpecialWeapon_Fist_Lv04	4	Weapon: Map Special Weapon Fist Lv04	0
+MapSpecialWeapon_Hammer_Lv01	4	Weapon: Map Special Weapon Hammer Lv01	0
+MapSpecialWeapon_Hammer_Lv04	4	Weapon: Map Special Weapon Hammer Lv04	0
+TaskSpecialWeapon_Sword_Lv04_Purple	4	Weapon: Task Special Weapon Sword Lv04 Purple	0
+TaskSpecialWeapon_Sword_Lv04_Orange	4	Weapon: Task Special Weapon Sword Lv04 Orange	0
+TaskSpecialWeapon_Sword_Lv04_Golden	4	Weapon: Task Special Weapon Sword Lv04 Golden	0
+NewRow_0	4	Weapon: New Row 0	0
+Monster_Sword_Lv01_White	4	Weapon: Monster Sword Lv01 White	0
+Monster_Sword_Lv02_Purple	4	Weapon: Monster Sword Lv02 Purple	0
+Monster_Spear_Lv01_White	4	Weapon: Monster Spear Lv01 White	0
+Monster_Spear_Lv03_Blue	4	Weapon: Monster Spear Lv03 Blue	0
+Monster_Fist_None	4	Weapon: Monster Fist None	0
+Monster_Fist_Lv01_White	4	Weapon: Monster Fist Lv01 White	0
+Monster_Fist_Lv01_Blue	4	Weapon: Monster Fist Lv01 Blue	0
+Monster_Fist_Lv02_Green	4	Weapon: Monster Fist Lv02 Green	0
+Monster_Bow_Lv01_White	4	Weapon: Monster Bow Lv01 White	0
+Puppet_Hand_Purple_01	4	Weapon: Puppet Hand Purple 01	0
+Puppet_Hand_Orange_01	4	Weapon: Puppet Hand Orange 01	0
+Puppet_Hand_Golden_01	4	Weapon: Puppet Hand Golden 01	0
+Puppet_Hand_JiguanRen_Purple_01	4	Weapon: Puppet Hand Jiguan Ren Purple 01	0
+Puppet_Hand_JiguanRen_Orange_01	4	Weapon: Puppet Hand Jiguan Ren Orange 01	0
+Puppet_Hand_JiguanRen_Golden_01	4	Weapon: Puppet Hand Jiguan Ren Golden 01	0
+Puppet_Hand_JiguanRenBow_Purple_01	4	Weapon: Puppet Hand Jiguan Ren Bow Purple 01	0
+Puppet_Hand_JiguanRenBow_Orange_01	4	Weapon: Puppet Hand Jiguan Ren Bow Orange 01	0
+Puppet_Hand_JiguanRenBow_Golden_01	4	Weapon: Puppet Hand Jiguan Ren Bow Golden 01	0
+Puppet_Hand_JiguanShou_Purple_01	4	Weapon: Puppet Hand Jiguan Shou Purple 01	0
+Puppet_Hand_JiguanShou_Orange_01	4	Weapon: Puppet Hand Jiguan Shou Orange 01	0
+Puppet_Hand_JiguanShou_Golden_01	4	Weapon: Puppet Hand Jiguan Shou Golden 01	0
+Puppet_Hand_KuiLeiZhizhu_Purple_01	4	Weapon: Puppet Hand Kui Lei Zhizhu Purple 01	0
+Puppet_Hand_KuiLeiZhizhu_Orange_01	4	Weapon: Puppet Hand Kui Lei Zhizhu Orange 01	0
+Puppet_Hand_KuiLeiZhizhu_Golden_01	4	Weapon: Puppet Hand Kui Lei Zhizhu Golden 01	0
+Puppet_Hand_KuiLeiYinShi_Purple_01	4	Weapon: Puppet Hand Kui Lei Yin Shi Purple 01	0
+Puppet_Hand_KuiLeiYinShi_Orange_01	4	Weapon: Puppet Hand Kui Lei Yin Shi Orange 01	0
+Puppet_Hand_KuiLeiYinShi_Golden_01	4	Weapon: Puppet Hand Kui Lei Yin Shi Golden 01	0
+Puppet_Hand_KuiLeiXuanOu_Purple_01	4	Weapon: Puppet Hand Kui Lei Xuan Ou Purple 01	0
+Puppet_Hand_KuiLeiXuanOu_Orange_01	4	Weapon: Puppet Hand Kui Lei Xuan Ou Orange 01	0
+Puppet_Hand_KuiLeiXuanOu_Golden_01	4	Weapon: Puppet Hand Kui Lei Xuan Ou Golden 01	0
+Puppet_Hand_KuiLeiLangWang_Purple_01	4	Weapon: Puppet Hand Kui Lei Lang Wang Purple 01	0
+Puppet_Hand_KuiLeiLangWang_Orange_01	4	Weapon: Puppet Hand Kui Lei Lang Wang Orange 01	0
+Puppet_Hand_KuiLeiLangWang_Golden_01	4	Weapon: Puppet Hand Kui Lei Lang Wang Golden 01	0
+KitsuneYuna_Armor_1	4	Apparel: Kitsune Yuna Armor 1	0
+KitsuneYuna_Armor_2	4	Apparel: Kitsune Yuna Armor 2	0
+KitsuneYuna_Armor_3	4	Apparel: Kitsune Yuna Armor 3	0
+KitsuneYuna_Hats_Ear	4	Apparel: Kitsune Yuna Hats Ear	0
+KitsuneYuna_Shoes_1	4	Apparel: Kitsune Yuna Shoes 1	0
+KitsuneYuna_Shoes_2	4	Apparel: Kitsune Yuna Shoes 2	0
+KitsuneYuna_Shoes_3	4	Apparel: Kitsune Yuna Shoes 3	0
+KitsuneYuna_Pants_1	4	Apparel: Kitsune Yuna Pants 1	0
+Bikini_NeiYi_1	4	Apparel: Bikini Nei Yi 1	0
+Bikini_NeiYi_2	4	Apparel: Bikini Nei Yi 2	0
+Bikini_Pants_1	4	Apparel: Bikini Pants 1	0
+Bikini_Shoes_1	4	Apparel: Bikini Shoes 1	0
+WuDang_Armor_01	4	Apparel: Wu Dang Armor 01	0
+WuDang_Armor_02	4	Apparel: Wu Dang Armor 02	0
+WuDang_Armor_03	4	Apparel: Wu Dang Armor 03	0
+WuDang_Pants_01	4	Apparel: Wu Dang Pants 01	0
+WuDang_Pants_02	4	Apparel: Wu Dang Pants 02	0
+WuDang_Pants_03	4	Apparel: Wu Dang Pants 03	0
+WuDang_Shoes_01	4	Apparel: Wu Dang Shoes 01	0
+WuDang_Shoes_02	4	Apparel: Wu Dang Shoes 02	0
+WuDang_Shoes_03	4	Apparel: Wu Dang Shoes 03	0
+HuaShan_Armor_01	4	Apparel: Hua Shan Armor 01	0
+HuaShan_Armor_02	4	Apparel: Hua Shan Armor 02	0
+HuaShan_Armor_03	4	Apparel: Hua Shan Armor 03	0
+HuaShan_Pants_01	4	Apparel: Hua Shan Pants 01	0
+HuaShan_Shoes_01	4	Apparel: Hua Shan Shoes 01	0
+TianXiaHui_Armor_01	4	Apparel: Tian Xia Hui Armor 01	0
+TianXiaHui_Pants_01	4	Apparel: Tian Xia Hui Pants 01	0
+TianXiaHui_Shoes_01	4	Apparel: Tian Xia Hui Shoes 01	0
+DaMo_Armor_01	4	Apparel: Da Mo Armor 01	0
+DaMo_Armor_02	4	Apparel: Da Mo Armor 02	0
+DaMo_Armor_03	4	Apparel: Da Mo Armor 03	0
+DaMo_Pants_01	4	Apparel: Da Mo Pants 01	0
+DaMo_Pants_02	4	Apparel: Da Mo Pants 02	0
+DaMo_Pants_03	4	Apparel: Da Mo Pants 03	0
+DaMo_Shoes_01	4	Apparel: Da Mo Shoes 01	0
+DaMo_Shoes_02	4	Apparel: Da Mo Shoes 02	0
+DaMo_Shoes_03	4	Apparel: Da Mo Shoes 03	0
+TangMen_Armor_01	4	Apparel: Tang Men Armor 01	0
+TangMen_Armor_02	4	Apparel: Tang Men Armor 02	0
+TangMen_Armor_03	4	Apparel: Tang Men Armor 03	0
+TangMen_Pants_01	4	Apparel: Tang Men Pants 01	0
+TangMen_Pants_02	4	Apparel: Tang Men Pants 02	0
+TangMen_Pants_03	4	Apparel: Tang Men Pants 03	0
+TangMen_Shoes_01	4	Apparel: Tang Men Shoes 01	0
+TangMen_Shoes_02	4	Apparel: Tang Men Shoes 02	0
+TangMen_Shoes_03	4	Apparel: Tang Men Shoes 03	0
+MuRong_Armor_01	4	Apparel: Mu Rong Armor 01	0
+MuRong_Armor_02	4	Apparel: Mu Rong Armor 02	0
+MuRong_Armor_03	4	Apparel: Mu Rong Armor 03	0
+MuRong_Pants_01	4	Apparel: Mu Rong Pants 01	0
+MuRong_Pants_02	4	Apparel: Mu Rong Pants 02	0
+MuRong_Pants_03	4	Apparel: Mu Rong Pants 03	0
+MuRong_Shoes_01	4	Apparel: Mu Rong Shoes 01	0
+MuRong_Shoes_02	4	Apparel: Mu Rong Shoes 02	0
+MuRong_Shoes_03	4	Apparel: Mu Rong Shoes 03	0
+GW_NPC_Armor_01	4	Apparel: GW NPC Armor 01	0
+GW_NPC_Armor_02	4	Apparel: GW NPC Armor 02	0
+GW_NPC_Armor_03	4	Apparel: GW NPC Armor 03	0
+GW_NPC_Pants_01	4	Apparel: GW NPC Pants 01	0
+GW_NPC_Pants_02	4	Apparel: GW NPC Pants 02	0
+GW_NPC_Pants_03	4	Apparel: GW NPC Pants 03	0
+GW_NPC_Shoes_01	4	Apparel: GW NPC Shoes 01	0
+GW_NPC_Shoes_02	4	Apparel: GW NPC Shoes 02	0
+GW_NPC_Hats_01	4	Apparel: GW NPC Hats 01	0
+GW_NPC_Hats_02	4	Apparel: GW NPC Hats 02	0
+GW_NPC_Hats_03	4	Apparel: GW NPC Hats 03	0
+NPC_Jianghu_Armor_01	4	Apparel: NPC Jianghu Armor 01	0
+NPC_Jianghu_Pants_01	4	Apparel: NPC Jianghu Pants 01	0
+NPC_Jianghu_Shoes_01	4	Apparel: NPC Jianghu Shoes 01	0
+NPC_KuiJia_Armor_01	4	Apparel: NPC Kui Jia Armor 01	0
+NPC_KuiJia_Pants_01	4	Apparel: NPC Kui Jia Pants 01	0
+NPC_KuiJia_Shoes_01	4	Apparel: NPC Kui Jia Shoes 01	0
+NPC_RiBenWuShi_Armor_01	4	Apparel: NPC Ri Ben Wu Shi Armor 01	0
+NPC_RiBenWuShi_Pants_01	4	Apparel: NPC Ri Ben Wu Shi Pants 01	0
+NPC_RiBenWuShi_Shoes_01	4	Apparel: NPC Ri Ben Wu Shi Shoes 01	0
+NPC_RiBenWuShi_Hat_01	4	Apparel: NPC Ri Ben Wu Shi Hat 01	0
+NPC_XiYuHeshang_Armor_01	4	Apparel: NPC Xi Yu Heshang Armor 01	0
+NPC_XiYuHeshang_Pants_01	4	Apparel: NPC Xi Yu Heshang Pants 01	0
+NPC_XiYuHeshang_Shoes_01	4	Apparel: NPC Xi Yu Heshang Shoes 01	0
+NPC_ZhuoLingzhao_Armor	4	Apparel: NPC Zhuo Lingzhao Armor	0
+NPC_ZhuoLingzhao_Pants	4	Apparel: NPC Zhuo Lingzhao Pants	0
+NPC_ZhuoLingzhao_Shoes	4	Apparel: NPC Zhuo Lingzhao Shoes	0
+NPC_LengWuqing_Armor	4	Apparel: NPC Leng Wuqing Armor	0
+NPC_LengWuqing_Pants	4	Apparel: NPC Leng Wuqing Pants	0
+NPC_LengWuqing_Shoes	4	Apparel: NPC Leng Wuqing Shoes	0
+NPC_HongQigong_Armor	4	Apparel: NPC Hong Qigong Armor	0
+NPC_HongQigong_Pants	4	Apparel: NPC Hong Qigong Pants	0
+NPC_HongQigong_Shoes	4	Apparel: NPC Hong Qigong Shoes	0
+NPC_XiaoLongNv_Armor	4	Apparel: NPC Xiao Long Nv Armor	0
+NPC_XiaoLongNv_Shoes	4	Apparel: NPC Xiao Long Nv Shoes	0
+Armor_bupi_C0	4	Apparel: Armor bupi C0	0
+Armor_bupi_C1	4	Apparel: Armor bupi C1	0
+Armor_bupi_C2	4	Apparel: Armor bupi C2	0
+Armor_bupi_C3	4	Apparel: Armor bupi C3	0
+Armor_bupi_C4	4	Apparel: Armor bupi C4	0
+Armor_bupi_C6	4	Apparel: Armor bupi C6	0
+Armor_bupi_C7	4	Apparel: Armor bupi C7	0
+Armor_bupi_C8	4	Apparel: Armor bupi C8	0
+Armor_bupi_C9	4	Apparel: Armor bupi C9	0
+Armor_bupi_C10	4	Apparel: Armor bupi C10	0
+Armor_bupi_C11	4	Apparel: Armor bupi C11	0
+Armor_bupi_C12	4	Apparel: Armor bupi C12	0
+Armor_bupi_C13	4	Apparel: Armor bupi C13	0
+Armor_bupi_D0	4	Apparel: Armor bupi D0	0
+Armor_bupi_D1	4	Apparel: Armor bupi D1	0
+Armor_bupi_D2	4	Apparel: Armor bupi D2	0
+Armor_bupi_D3	4	Apparel: Armor bupi D3	0
+Armor_bupi_D7	4	Apparel: Armor bupi D7	0
+Armor_bupi_D8	4	Apparel: Armor bupi D8	0
+Armor_bupi_D9	4	Apparel: Armor bupi D9	0
+Armor_Shanzei_01	4	Apparel: Armor Shanzei 01	0
+Armor_Shanzei_02	4	Apparel: Armor Shanzei 02	0
+Armor_Shanzei_03	4	Apparel: Armor Shanzei 03	0
+Armor_Shanzei_04	4	Apparel: Armor Shanzei 04	0
+Armor_shoupi_0	4	Apparel: Armor shoupi 0	0
+Armor_shoupi_1	4	Apparel: Armor shoupi 1	0
+Armor_shoupi_3	4	Apparel: Armor shoupi 3	0
+Armor_GeBu_3	4	Apparel: Armor Ge Bu 3	0
+Armor_Copper_0	4	Apparel: Armor Copper 0	0
+Armor_Brass_0	4	Apparel: Armor Brass 0	0
+Armor_Iron_0	4	Apparel: Armor Iron 0	0
+Armor_PigIron_0	4	Apparel: Armor Pig Iron 0	0
+Armor_RefinedIron_0	4	Apparel: Armor Refined Iron 0	0
+Armor_Heshang_01	4	Apparel: Armor Heshang 01	0
+Armor_Cike_01	4	Apparel: Armor Cike 01	0
+Pants_bupi_C0	4	Apparel: Pants bupi C0	0
+Pants_bupi_C1	4	Apparel: Pants bupi C1	0
+Pants_bupi_C2	4	Apparel: Pants bupi C2	0
+Pants_bupi_C3	4	Apparel: Pants bupi C3	0
+Pants_bupi_C4	4	Apparel: Pants bupi C4	0
+Pants_bupi_C5	4	Apparel: Pants bupi C5	0
+Pants_bupi_C6	4	Apparel: Pants bupi C6	0
+Pants_bupi_C7	4	Apparel: Pants bupi C7	0
+Pants_bupi_C8	4	Apparel: Pants bupi C8	0
+Pants_bupi_C9	4	Apparel: Pants bupi C9	0
+Pants_bupi_C10	4	Apparel: Pants bupi C10	0
+Pants_bupi_C11	4	Apparel: Pants bupi C11	0
+Pants_bupi_C12	4	Apparel: Pants bupi C12	0
+Pants_bupi_C13	4	Apparel: Pants bupi C13	0
+Pants_bupi_D0	4	Apparel: Pants bupi D0	0
+Pants_bupi_D1	4	Apparel: Pants bupi D1	0
+Pants_bupi_D2	4	Apparel: Pants bupi D2	0
+Pants_bupi_D3	4	Apparel: Pants bupi D3	0
+Pants_bupi_D4	4	Apparel: Pants bupi D4	0
+Pants_bupi_D7	4	Apparel: Pants bupi D7	0
+Pants_Shanzei_01	4	Apparel: Pants Shanzei 01	0
+Pants_shoupi_0	4	Apparel: Pants shoupi 0	0
+Pants_shoupi_1	4	Apparel: Pants shoupi 1	0
+Pants_GeBu_2	4	Apparel: Pants Ge Bu 2	0
+Pants_Copper_0	4	Apparel: Pants Copper 0	0
+Pants_Brass_0	4	Apparel: Pants Brass 0	0
+Pants_Iron_0	4	Apparel: Pants Iron 0	0
+Pants_PigIron_0	4	Apparel: Pants Pig Iron 0	0
+Pants_RefinedIron_0	4	Apparel: Pants Refined Iron 0	0
+Pants_Heshang_01	4	Apparel: Pants Heshang 01	0
+Pants_Cike_01	4	Apparel: Pants Cike 01	0
+Shoes_Cao_0	4	Apparel: Shoes Cao 0	0
+Shoes_bupi_0	4	Apparel: Shoes bupi 0	0
+Shoes_bupi_1	4	Apparel: Shoes bupi 1	0
+Shoes_bupi_D4	4	Apparel: Shoes bupi D4	0
+Shoes_bupi_D5	4	Apparel: Shoes bupi D5	0
+Shoes_Shanzei_01	4	Apparel: Shoes Shanzei 01	0
+Shoes_bupi_C5	4	Apparel: Shoes bupi C5	0
+Shoes_bupi_C6	4	Apparel: Shoes bupi C6	0
+Shoes_bupi_C8	4	Apparel: Shoes bupi C8	0
+Shoes_bupi_C9	4	Apparel: Shoes bupi C9	0
+Shoes_bupi_C10	4	Apparel: Shoes bupi C10	0
+Shoes_bupi_C11	4	Apparel: Shoes bupi C11	0
+Shoes_bupi_C12	4	Apparel: Shoes bupi C12	0
+Shoes_shoupi_00	4	Apparel: Shoes shoupi 00	0
+Shoes_shoupi_01	4	Apparel: Shoes shoupi 01	0
+Shoes_Copper_0	4	Apparel: Shoes Copper 0	0
+Shoes_Brass_0	4	Apparel: Shoes Brass 0	0
+Shoes_Iron_0	4	Apparel: Shoes Iron 0	0
+Shoes_PigIron_0	4	Apparel: Shoes Pig Iron 0	0
+Shoes_RefinedIron_0	4	Apparel: Shoes Refined Iron 0	0
+Shoes_Heshang_01	4	Apparel: Shoes Heshang 01	0
+Shoes_Cike_01	4	Apparel: Shoes Cike 01	0
+Hats_Cao_0	4	Apparel: Hats Cao 0	0
+Hats_bupi_0	4	Apparel: Hats bupi 0	0
+Hats_bupi_1	4	Apparel: Hats bupi 1	0
+Hats_Shoupi_0	4	Apparel: Hats Shoupi 0	0
+Hats_Shoupi_1	4	Apparel: Hats Shoupi 1	0
+Hats_Copper_0	4	Apparel: Hats Copper 0	0
+Hats_Brass_0	4	Apparel: Hats Brass 0	0
+Hats_Iron_0	4	Apparel: Hats Iron 0	0
+Hats_PigIron_0	4	Apparel: Hats Pig Iron 0	0
+Hats_RefinedIron_0	4	Apparel: Hats Refined Iron 0	0
+Hats_Heshang_01	4	Apparel: Hats Heshang 01	0
+Hats_Cike_01	4	Apparel: Hats Cike 01	0
+Hats_Cike_02	4	Apparel: Hats Cike 02	0
+Hats_Shanzei_01	4	Apparel: Hats Shanzei 01	0
+Hats_Shanzei_02	4	Apparel: Hats Shanzei 02	0
+Hats_Shanzei_03	4	Apparel: Hats Shanzei 03	0
+Hats_Shanzei_04	4	Apparel: Hats Shanzei 04	0
+Hats_Shanzei_05	4	Apparel: Hats Shanzei 05	0
+Hats_Shanzei_06	4	Apparel: Hats Shanzei 06	0
+Armor_text_01	4	Apparel: Armor text 01	0
+Armor_text_02	4	Apparel: Armor text 02	0
+Armor_text_03	4	Apparel: Armor text 03	0
+Armor_text_04	4	Apparel: Armor text 04	0
+Pants_text_01	4	Apparel: Pants text 01	0
+Pants_text_02	4	Apparel: Pants text 02	0
+Pants_text_03	4	Apparel: Pants text 03	0
+Pants_text_04	4	Apparel: Pants text 04	0
+Shoes_text_01	4	Apparel: Shoes text 01	0
+Shoes_text_02	4	Apparel: Shoes text 02	0
+Shoes_text_03	4	Apparel: Shoes text 03	0
+Armor_Force_Wai_Lv1	4	Apparel: Armor Force Wai Lv1	0
+Armor_Force_Wai_Lv2	4	Apparel: Armor Force Wai Lv2	0
+Armor_Force_Wai_Lv3	4	Apparel: Armor Force Wai Lv3	0
+Armor_Force_Nei_Lv1	4	Apparel: Armor Force Nei Lv1	0
+Armor_Force_Nei_Lv2	4	Apparel: Armor Force Nei Lv2	0
+Armor_Force_Nei_Lv3	4	Apparel: Armor Force Nei Lv3	0
+Pants_Force_Wai_Lv1	4	Apparel: Pants Force Wai Lv1	0
+Pants_Force_Wai_Lv2	4	Apparel: Pants Force Wai Lv2	0
+Pants_Force_Wai_Lv3	4	Apparel: Pants Force Wai Lv3	0
+Pants_Force_Nei_Lv1	4	Apparel: Pants Force Nei Lv1	0
+Pants_Force_Nei_Lv2	4	Apparel: Pants Force Nei Lv2	0
+Pants_Force_Nei_Lv3	4	Apparel: Pants Force Nei Lv3	0
+Shoes_Force_Wai_Lv1	4	Apparel: Shoes Force Wai Lv1	0
+Shoes_Force_Wai_Lv2	4	Apparel: Shoes Force Wai Lv2	0
+Shoes_Force_Wai_Lv3	4	Apparel: Shoes Force Wai Lv3	0
+Shoes_Force_Nei_Lv1	4	Apparel: Shoes Force Nei Lv1	0
+Shoes_Force_Nei_Lv2	4	Apparel: Shoes Force Nei Lv2	0
+Shoes_Force_Nei_Lv3	4	Apparel: Shoes Force Nei Lv3	0
+PuppetHlemet_01	4	Apparel: Puppet Hlemet 01	0
+PuppetArmor_01	4	Apparel: Puppet Armor 01	0
+PuppetPants_01	4	Apparel: Puppet Pants 01	0
+PuppetEyes_01	4	Apparel: Puppet Eyes 01	0
+Armor_Aerith_01	4	Apparel: Armor Aerith 01	0
+Shoes_Aerith_01	4	Apparel: Shoes Aerith 01	0
+~~~~~~~~~~~	4	Apparel: ~~~~~~~~~~~	0
+~~~~~~~~~~~~	4	Apparel: ~~~~~~~~~~~~	0
+Armor_Lv_01_White	4	Apparel: Armor Lv 01 White	0
+Armor_Lv_01_Green	4	Apparel: Armor Lv 01 Green	0
+Armor_Lv_01_Blue	4	Apparel: Armor Lv 01 Blue	0
+Armor_Lv_01_Purple	4	Apparel: Armor Lv 01 Purple	0
+Armor_Lv_01_Orange	4	Apparel: Armor Lv 01 Orange	0
+Armor_Lv_01_Golden	4	Apparel: Armor Lv 01 Golden	0
+Armor_Lv_02_White	4	Apparel: Armor Lv 02 White	0
+Armor_Lv_02_Green	4	Apparel: Armor Lv 02 Green	0
+Armor_Lv_02_Blue	4	Apparel: Armor Lv 02 Blue	0
+Armor_Lv_02_Purple	4	Apparel: Armor Lv 02 Purple	0
+Armor_Lv_02_Orange	4	Apparel: Armor Lv 02 Orange	0
+Armor_Lv_02_Golden	4	Apparel: Armor Lv 02 Golden	0
+Armor_Lv_03_White	4	Apparel: Armor Lv 03 White	0
+Armor_Lv_03_Green	4	Apparel: Armor Lv 03 Green	0
+Armor_Lv_03_Blue	4	Apparel: Armor Lv 03 Blue	0
+Armor_Lv_03_Purple	4	Apparel: Armor Lv 03 Purple	0
+Armor_Lv_03_Orange	4	Apparel: Armor Lv 03 Orange	0
+Armor_Lv_03_Golden	4	Apparel: Armor Lv 03 Golden	0
+Armor_Lv_04_White	4	Apparel: Armor Lv 04 White	0
+Armor_Lv_04_Green	4	Apparel: Armor Lv 04 Green	0
+Armor_Lv_04_Blue	4	Apparel: Armor Lv 04 Blue	0
+Armor_Lv_04_Purple	4	Apparel: Armor Lv 04 Purple	0
+Armor_Lv_04_Orange	4	Apparel: Armor Lv 04 Orange	0
+Armor_Lv_04_Golden	4	Apparel: Armor Lv 04 Golden	0
+Armor_Lv_04_Purple_Special_01	4	Apparel: Armor Lv 04 Purple Special 01	0
+Armor_Lv_04_Orange_Special_01	4	Apparel: Armor Lv 04 Orange Special 01	0
+Armor_Lv_04_Golden_Special_01	4	Apparel: Armor Lv 04 Golden Special 01	0
+Armor_Lv_01_WhiteB	4	Apparel: Armor Lv 01 White B	0
+Armor_Lv_01_GreenB	4	Apparel: Armor Lv 01 Green B	0
+Armor_Lv_01_BlueB	4	Apparel: Armor Lv 01 Blue B	0
+Armor_Lv_01_PurpleB	4	Apparel: Armor Lv 01 Purple B	0
+Armor_Lv_01_OrangeB	4	Apparel: Armor Lv 01 Orange B	0
+Armor_Lv_01_GoldenB	4	Apparel: Armor Lv 01 Golden B	0
+Armor_Lv_02_WhiteB	4	Apparel: Armor Lv 02 White B	0
+Armor_Lv_02_GreenB	4	Apparel: Armor Lv 02 Green B	0
+Armor_Lv_02_BlueB	4	Apparel: Armor Lv 02 Blue B	0
+Armor_Lv_02_PurpleB	4	Apparel: Armor Lv 02 Purple B	0
+Armor_Lv_02_OrangeB	4	Apparel: Armor Lv 02 Orange B	0
+Armor_Lv_02_GoldenB	4	Apparel: Armor Lv 02 Golden B	0
+Armor_Lv_03_WhiteB	4	Apparel: Armor Lv 03 White B	0
+Armor_Lv_03_GreenB	4	Apparel: Armor Lv 03 Green B	0
+Armor_Lv_03_BlueB	4	Apparel: Armor Lv 03 Blue B	0
+Armor_Lv_03_PurpleB	4	Apparel: Armor Lv 03 Purple B	0
+Armor_Lv_03_OrangeB	4	Apparel: Armor Lv 03 Orange B	0
+Armor_Lv_03_GoldenB	4	Apparel: Armor Lv 03 Golden B	0
+Armor_Lv_04_WhiteB	4	Apparel: Armor Lv 04 White B	0
+Armor_Lv_04_GreenB	4	Apparel: Armor Lv 04 Green B	0
+Armor_Lv_04_BlueB	4	Apparel: Armor Lv 04 Blue B	0
+Armor_Lv_04_PurpleB	4	Apparel: Armor Lv 04 Purple B	0
+Armor_Lv_04_OrangeB	4	Apparel: Armor Lv 04 Orange B	0
+Armor_Lv_04_GoldenB	4	Apparel: Armor Lv 04 Golden B	0
+Pants_Lv_01_White	4	Apparel: Pants Lv 01 White	0
+Pants_Lv_01_Green	4	Apparel: Pants Lv 01 Green	0
+Pants_Lv_01_Blue	4	Apparel: Pants Lv 01 Blue	0
+Pants_Lv_01_Purple	4	Apparel: Pants Lv 01 Purple	0
+Pants_Lv_01_Orange	4	Apparel: Pants Lv 01 Orange	0
+Pants_Lv_01_Golden	4	Apparel: Pants Lv 01 Golden	0
+Pants_Lv_02_White	4	Apparel: Pants Lv 02 White	0
+Pants_Lv_02_Green	4	Apparel: Pants Lv 02 Green	0
+Pants_Lv_02_Blue	4	Apparel: Pants Lv 02 Blue	0
+Pants_Lv_02_Purple	4	Apparel: Pants Lv 02 Purple	0
+Pants_Lv_02_Orange	4	Apparel: Pants Lv 02 Orange	0
+Pants_Lv_02_Golden	4	Apparel: Pants Lv 02 Golden	0
+Pants_Lv_03_White	4	Apparel: Pants Lv 03 White	0
+Pants_Lv_03_Green	4	Apparel: Pants Lv 03 Green	0
+Pants_Lv_03_Blue	4	Apparel: Pants Lv 03 Blue	0
+Pants_Lv_03_Purple	4	Apparel: Pants Lv 03 Purple	0
+Pants_Lv_03_Orange	4	Apparel: Pants Lv 03 Orange	0
+Pants_Lv_03_Golden	4	Apparel: Pants Lv 03 Golden	0
+Pants_Lv_04_White	4	Apparel: Pants Lv 04 White	0
+Pants_Lv_04_Green	4	Apparel: Pants Lv 04 Green	0
+Pants_Lv_04_Blue	4	Apparel: Pants Lv 04 Blue	0
+Pants_Lv_04_Purple	4	Apparel: Pants Lv 04 Purple	0
+Pants_Lv_04_Orange	4	Apparel: Pants Lv 04 Orange	0
+Pants_Lv_04_Golden	4	Apparel: Pants Lv 04 Golden	0
+Pants_Lv_04_Purple_Special_01	4	Apparel: Pants Lv 04 Purple Special 01	0
+Pants_Lv_04_Orange_Special_01	4	Apparel: Pants Lv 04 Orange Special 01	0
+Pants_Lv_04_Golden_Special_01	4	Apparel: Pants Lv 04 Golden Special 01	0
+Pants_Lv_01_WhiteB	4	Apparel: Pants Lv 01 White B	0
+Pants_Lv_01_GreenB	4	Apparel: Pants Lv 01 Green B	0
+Pants_Lv_01_BlueB	4	Apparel: Pants Lv 01 Blue B	0
+Pants_Lv_01_PurpleB	4	Apparel: Pants Lv 01 Purple B	0
+Pants_Lv_01_OrangeB	4	Apparel: Pants Lv 01 Orange B	0
+Pants_Lv_01_GoldenB	4	Apparel: Pants Lv 01 Golden B	0
+Pants_Lv_02_WhiteB	4	Apparel: Pants Lv 02 White B	0
+Pants_Lv_02_GreenB	4	Apparel: Pants Lv 02 Green B	0
+Pants_Lv_02_BlueB	4	Apparel: Pants Lv 02 Blue B	0
+Pants_Lv_02_PurpleB	4	Apparel: Pants Lv 02 Purple B	0
+Pants_Lv_02_OrangeB	4	Apparel: Pants Lv 02 Orange B	0
+Pants_Lv_02_GoldenB	4	Apparel: Pants Lv 02 Golden B	0
+Pants_Lv_03_WhiteB	4	Apparel: Pants Lv 03 White B	0
+Pants_Lv_03_GreenB	4	Apparel: Pants Lv 03 Green B	0
+Pants_Lv_03_BlueB	4	Apparel: Pants Lv 03 Blue B	0
+Pants_Lv_03_PurpleB	4	Apparel: Pants Lv 03 Purple B	0
+Pants_Lv_03_OrangeB	4	Apparel: Pants Lv 03 Orange B	0
+Pants_Lv_03_GoldenB	4	Apparel: Pants Lv 03 Golden B	0
+Pants_Lv_04_WhiteB	4	Apparel: Pants Lv 04 White B	0
+Pants_Lv_04_GreenB	4	Apparel: Pants Lv 04 Green B	0
+Pants_Lv_04_BlueB	4	Apparel: Pants Lv 04 Blue B	0
+Pants_Lv_04_PurpleB	4	Apparel: Pants Lv 04 Purple B	0
+Pants_Lv_04_OrangeB	4	Apparel: Pants Lv 04 Orange B	0
+Pants_Lv_04_GoldenB	4	Apparel: Pants Lv 04 Golden B	0
+Shoes_Lv_01_White	4	Apparel: Shoes Lv 01 White	0
+Shoes_Lv_01_Green	4	Apparel: Shoes Lv 01 Green	0
+Shoes_Lv_01_Blue	4	Apparel: Shoes Lv 01 Blue	0
+Shoes_Lv_01_Purple	4	Apparel: Shoes Lv 01 Purple	0
+Shoes_Lv_01_Orange	4	Apparel: Shoes Lv 01 Orange	0
+Shoes_Lv_01_Golden	4	Apparel: Shoes Lv 01 Golden	0
+Shoes_Lv_02_White	4	Apparel: Shoes Lv 02 White	0
+Shoes_Lv_02_Green	4	Apparel: Shoes Lv 02 Green	0
+Shoes_Lv_02_Blue	4	Apparel: Shoes Lv 02 Blue	0
+Shoes_Lv_02_Purple	4	Apparel: Shoes Lv 02 Purple	0
+Shoes_Lv_02_Orange	4	Apparel: Shoes Lv 02 Orange	0
+Shoes_Lv_02_Golden	4	Apparel: Shoes Lv 02 Golden	0
+Shoes_Lv_03_White	4	Apparel: Shoes Lv 03 White	0
+Shoes_Lv_03_Green	4	Apparel: Shoes Lv 03 Green	0
+Shoes_Lv_03_Blue	4	Apparel: Shoes Lv 03 Blue	0
+Shoes_Lv_03_Purple	4	Apparel: Shoes Lv 03 Purple	0
+Shoes_Lv_03_Orange	4	Apparel: Shoes Lv 03 Orange	0
+Shoes_Lv_03_Golden	4	Apparel: Shoes Lv 03 Golden	0
+Shoes_Lv_04_White	4	Apparel: Shoes Lv 04 White	0
+Shoes_Lv_04_Green	4	Apparel: Shoes Lv 04 Green	0
+Shoes_Lv_04_Blue	4	Apparel: Shoes Lv 04 Blue	0
+Shoes_Lv_04_Purple	4	Apparel: Shoes Lv 04 Purple	0
+Shoes_Lv_04_Orange	4	Apparel: Shoes Lv 04 Orange	0
+Shoes_Lv_04_Golden	4	Apparel: Shoes Lv 04 Golden	0
+Shoes_Lv_04_Purple_Special_01	4	Apparel: Shoes Lv 04 Purple Special 01	0
+Shoes_Lv_04_Orange_Special_01	4	Apparel: Shoes Lv 04 Orange Special 01	0
+Shoes_Lv_04_Golden_Special_01	4	Apparel: Shoes Lv 04 Golden Special 01	0
+Shoes_Lv_01_WhiteB	4	Apparel: Shoes Lv 01 White B	0
+Shoes_Lv_01_GreenB	4	Apparel: Shoes Lv 01 Green B	0
+Shoes_Lv_01_BlueB	4	Apparel: Shoes Lv 01 Blue B	0
+Shoes_Lv_01_PurpleB	4	Apparel: Shoes Lv 01 Purple B	0
+Shoes_Lv_01_OrangeB	4	Apparel: Shoes Lv 01 Orange B	0
+Shoes_Lv_01_GoldenB	4	Apparel: Shoes Lv 01 Golden B	0
+Shoes_Lv_02_WhiteB	4	Apparel: Shoes Lv 02 White B	0
+Shoes_Lv_02_GreenB	4	Apparel: Shoes Lv 02 Green B	0
+Shoes_Lv_02_BlueB	4	Apparel: Shoes Lv 02 Blue B	0
+Shoes_Lv_02_PurpleB	4	Apparel: Shoes Lv 02 Purple B	0
+Shoes_Lv_02_OrangeB	4	Apparel: Shoes Lv 02 Orange B	0
+Shoes_Lv_02_GoldenB	4	Apparel: Shoes Lv 02 Golden B	0
+Shoes_Lv_03_WhiteB	4	Apparel: Shoes Lv 03 White B	0
+Shoes_Lv_03_GreenB	4	Apparel: Shoes Lv 03 Green B	0
+Shoes_Lv_03_BlueB	4	Apparel: Shoes Lv 03 Blue B	0
+Shoes_Lv_03_PurpleB	4	Apparel: Shoes Lv 03 Purple B	0
+Shoes_Lv_03_OrangeB	4	Apparel: Shoes Lv 03 Orange B	0
+Shoes_Lv_03_GoldenB	4	Apparel: Shoes Lv 03 Golden B	0
+Shoes_Lv_04_WhiteB	4	Apparel: Shoes Lv 04 White B	0
+Shoes_Lv_04_GreenB	4	Apparel: Shoes Lv 04 Green B	0
+Shoes_Lv_04_BlueB	4	Apparel: Shoes Lv 04 Blue B	0
+Shoes_Lv_04_PurpleB	4	Apparel: Shoes Lv 04 Purple B	0
+Shoes_Lv_04_OrangeB	4	Apparel: Shoes Lv 04 Orange B	0
+Shoes_Lv_04_GoldenB	4	Apparel: Shoes Lv 04 Golden B	0
+Armor_Lv_01_WhiteC	4	Apparel: Armor Lv 01 White C	0
+Armor_Lv_01_GreenC	4	Apparel: Armor Lv 01 Green C	0
+Armor_Lv_01_BlueC	4	Apparel: Armor Lv 01 Blue C	0
+Armor_Lv_01_PurpleC	4	Apparel: Armor Lv 01 Purple C	0
+Armor_Lv_01_OrangeC	4	Apparel: Armor Lv 01 Orange C	0
+Armor_Lv_01_GoldenC	4	Apparel: Armor Lv 01 Golden C	0
+Pants_Lv_01_WhiteC	4	Apparel: Pants Lv 01 White C	0
+Pants_Lv_01_GreenC	4	Apparel: Pants Lv 01 Green C	0
+Pants_Lv_01_BlueC	4	Apparel: Pants Lv 01 Blue C	0
+Pants_Lv_01_PurpleC	4	Apparel: Pants Lv 01 Purple C	0
+Pants_Lv_01_OrangeC	4	Apparel: Pants Lv 01 Orange C	0
+Pants_Lv_01_GoldenC	4	Apparel: Pants Lv 01 Golden C	0
+Shoes_Lv_01_WhiteC	4	Apparel: Shoes Lv 01 White C	0
+Shoes_Lv_01_GreenC	4	Apparel: Shoes Lv 01 Green C	0
+Shoes_Lv_01_BlueC	4	Apparel: Shoes Lv 01 Blue C	0
+Shoes_Lv_01_PurpleC	4	Apparel: Shoes Lv 01 Purple C	0
+Shoes_Lv_01_OrangeC	4	Apparel: Shoes Lv 01 Orange C	0
+Shoes_Lv_01_GoldenC	4	Apparel: Shoes Lv 01 Golden C	0
+Hats_Lv_05_White	4	Apparel: Hats Lv 05 White	0
+Hats_Lv_06_White	4	Apparel: Hats Lv 06 White	0
+~~~~	4	Apparel: ~~~~	0
+Pendant_back_01_White	4	Apparel: Pendant back 01 White	0
+Pendant_back_01_Green	4	Apparel: Pendant back 01 Green	0
+Pendant_back_01_Blue	4	Apparel: Pendant back 01 Blue	0
+Pendant_back_01_Purple	4	Apparel: Pendant back 01 Purple	0
+Pendant_back_01_Orange	4	Apparel: Pendant back 01 Orange	0
+Pendant_back_01_Golden	4	Apparel: Pendant back 01 Golden	0
+Pendant_back_07_White	4	Apparel: Pendant back 07 White	0
+Pendant_back_07_Green	4	Apparel: Pendant back 07 Green	0
+Pendant_back_07_Blue	4	Apparel: Pendant back 07 Blue	0
+Pendant_back_07_Purple	4	Apparel: Pendant back 07 Purple	0
+Pendant_back_07_Orange	4	Apparel: Pendant back 07 Orange	0
+Pendant_back_07_Golden	4	Apparel: Pendant back 07 Golden	0
+Pendant_back_09_White	4	Apparel: Pendant back 09 White	0
+Pendant_back_09_Green	4	Apparel: Pendant back 09 Green	0
+Pendant_back_09_Blue	4	Apparel: Pendant back 09 Blue	0
+Pendant_back_09_Purple	4	Apparel: Pendant back 09 Purple	0
+Pendant_back_09_Orange	4	Apparel: Pendant back 09 Orange	0
+Pendant_back_09_Golden	4	Apparel: Pendant back 09 Golden	0
+Pendant_back_10_White	4	Apparel: Pendant back 10 White	0
+Pendant_back_10_Green	4	Apparel: Pendant back 10 Green	0
+Pendant_back_10_Blue	4	Apparel: Pendant back 10 Blue	0
+Pendant_back_10_Purple	4	Apparel: Pendant back 10 Purple	0
+Pendant_back_10_Orange	4	Apparel: Pendant back 10 Orange	0
+Pendant_back_10_Golden	4	Apparel: Pendant back 10 Golden	0
+Pendant_back_11_White	4	Apparel: Pendant back 11 White	0
+Pendant_back_11_Green	4	Apparel: Pendant back 11 Green	0
+Pendant_back_11_Blue	4	Apparel: Pendant back 11 Blue	0
+Pendant_back_11_Purple	4	Apparel: Pendant back 11 Purple	0
+Pendant_back_11_Orange	4	Apparel: Pendant back 11 Orange	0
+Pendant_back_11_Golden	4	Apparel: Pendant back 11 Golden	0
+Pendant_back_12_White	4	Apparel: Pendant back 12 White	0
+Pendant_back_12_Green	4	Apparel: Pendant back 12 Green	0
+Pendant_back_12_Blue	4	Apparel: Pendant back 12 Blue	0
+Pendant_back_12_Purple	4	Apparel: Pendant back 12 Purple	0
+Pendant_back_12_Orange	4	Apparel: Pendant back 12 Orange	0
+Pendant_back_12_Golden	4	Apparel: Pendant back 12 Golden	0
+Pendant_back_13_White	4	Apparel: Pendant back 13 White	0
+Pendant_back_13_Green	4	Apparel: Pendant back 13 Green	0
+Pendant_back_13_Blue	4	Apparel: Pendant back 13 Blue	0
+Pendant_back_13_Purple	4	Apparel: Pendant back 13 Purple	0
+Pendant_back_13_Orange	4	Apparel: Pendant back 13 Orange	0
+Pendant_back_13_Golden	4	Apparel: Pendant back 13 Golden	0
+Pendant_back_06_White	4	Apparel: Pendant back 06 White	0
+Pendant_back_06_Green	4	Apparel: Pendant back 06 Green	0
+Pendant_back_06_Blue	4	Apparel: Pendant back 06 Blue	0
+Pendant_back_06_Purple	4	Apparel: Pendant back 06 Purple	0
+Pendant_back_06_Orange	4	Apparel: Pendant back 06 Orange	0
+Pendant_back_06_Golden	4	Apparel: Pendant back 06 Golden	0
+Pendant_back_22_White	4	Apparel: Pendant back 22 White	0
+Pendant_back_22_Green	4	Apparel: Pendant back 22 Green	0
+Pendant_back_22_Blue	4	Apparel: Pendant back 22 Blue	0
+Pendant_back_22_Purple	4	Apparel: Pendant back 22 Purple	0
+Pendant_back_22_Orange	4	Apparel: Pendant back 22 Orange	0
+Pendant_back_22_Golden	4	Apparel: Pendant back 22 Golden	0
+Pendant_back_23_White	4	Apparel: Pendant back 23 White	0
+Pendant_back_23_Green	4	Apparel: Pendant back 23 Green	0
+Pendant_back_23_Blue	4	Apparel: Pendant back 23 Blue	0
+Pendant_back_23_Purple	4	Apparel: Pendant back 23 Purple	0
+Pendant_back_23_Orange	4	Apparel: Pendant back 23 Orange	0
+Pendant_back_23_Golden	4	Apparel: Pendant back 23 Golden	0
+Pendant_back_24_White	4	Apparel: Pendant back 24 White	0
+Pendant_back_24_Green	4	Apparel: Pendant back 24 Green	0
+Pendant_back_24_Blue	4	Apparel: Pendant back 24 Blue	0
+Pendant_back_24_Purple	4	Apparel: Pendant back 24 Purple	0
+Pendant_back_24_Orange	4	Apparel: Pendant back 24 Orange	0
+Pendant_back_24_Golden	4	Apparel: Pendant back 24 Golden	0
+Pendant_back_25_White	4	Apparel: Pendant back 25 White	0
+Pendant_back_25_Green	4	Apparel: Pendant back 25 Green	0
+Pendant_back_25_Blue	4	Apparel: Pendant back 25 Blue	0
+Pendant_back_25_Purple	4	Apparel: Pendant back 25 Purple	0
+Pendant_back_25_Orange	4	Apparel: Pendant back 25 Orange	0
+Pendant_back_25_Golden	4	Apparel: Pendant back 25 Golden	0
+Pendant_back_02_White	4	Apparel: Pendant back 02 White	0
+Pendant_back_02_Green	4	Apparel: Pendant back 02 Green	0
+Pendant_back_02_Blue	4	Apparel: Pendant back 02 Blue	0
+Pendant_back_02_Purple	4	Apparel: Pendant back 02 Purple	0
+Pendant_back_02_Orange	4	Apparel: Pendant back 02 Orange	0
+Pendant_back_02_Golden	4	Apparel: Pendant back 02 Golden	0
+Pendant_back_15_White	4	Apparel: Pendant back 15 White	0
+Pendant_back_15_Green	4	Apparel: Pendant back 15 Green	0
+Pendant_back_15_Blue	4	Apparel: Pendant back 15 Blue	0
+Pendant_back_15_Purple	4	Apparel: Pendant back 15 Purple	0
+Pendant_back_15_Orange	4	Apparel: Pendant back 15 Orange	0
+Pendant_back_15_Golden	4	Apparel: Pendant back 15 Golden	0
+Pendant_back_16_White	4	Apparel: Pendant back 16 White	0
+Pendant_back_16_Green	4	Apparel: Pendant back 16 Green	0
+Pendant_back_16_Blue	4	Apparel: Pendant back 16 Blue	0
+Pendant_back_16_Purple	4	Apparel: Pendant back 16 Purple	0
+Pendant_back_16_Orange	4	Apparel: Pendant back 16 Orange	0
+Pendant_back_16_Golden	4	Apparel: Pendant back 16 Golden	0
+Pendant_back_17_White	4	Apparel: Pendant back 17 White	0
+Pendant_back_17_Green	4	Apparel: Pendant back 17 Green	0
+Pendant_back_17_Blue	4	Apparel: Pendant back 17 Blue	0
+Pendant_back_17_Purple	4	Apparel: Pendant back 17 Purple	0
+Pendant_back_17_Orange	4	Apparel: Pendant back 17 Orange	0
+Pendant_back_17_Golden	4	Apparel: Pendant back 17 Golden	0
+Pendant_back_18_White	4	Apparel: Pendant back 18 White	0
+Pendant_back_18_Green	4	Apparel: Pendant back 18 Green	0
+Pendant_back_18_Blue	4	Apparel: Pendant back 18 Blue	0
+Pendant_back_18_Purple	4	Apparel: Pendant back 18 Purple	0
+Pendant_back_18_Orange	4	Apparel: Pendant back 18 Orange	0
+Pendant_back_18_Golden	4	Apparel: Pendant back 18 Golden	0
+Pendant_back_19_White	4	Apparel: Pendant back 19 White	0
+Pendant_back_19_Green	4	Apparel: Pendant back 19 Green	0
+Pendant_back_19_Blue	4	Apparel: Pendant back 19 Blue	0
+Pendant_back_19_Purple	4	Apparel: Pendant back 19 Purple	0
+Pendant_back_19_Orange	4	Apparel: Pendant back 19 Orange	0
+Pendant_back_19_Golden	4	Apparel: Pendant back 19 Golden	0
+Pendant_back_20_White	4	Apparel: Pendant back 20 White	0
+Pendant_back_20_Green	4	Apparel: Pendant back 20 Green	0
+Pendant_back_20_Blue	4	Apparel: Pendant back 20 Blue	0
+Pendant_back_20_Purple	4	Apparel: Pendant back 20 Purple	0
+Pendant_back_20_Orange	4	Apparel: Pendant back 20 Orange	0
+Pendant_back_20_Golden	4	Apparel: Pendant back 20 Golden	0
+Pendant_back_03_White	4	Apparel: Pendant back 03 White	0
+Pendant_back_03_Green	4	Apparel: Pendant back 03 Green	0
+Pendant_back_03_Blue	4	Apparel: Pendant back 03 Blue	0
+Pendant_back_03_Purple	4	Apparel: Pendant back 03 Purple	0
+Pendant_back_03_Orange	4	Apparel: Pendant back 03 Orange	0
+Pendant_back_03_Golden	4	Apparel: Pendant back 03 Golden	0
+Pendant_back_04_White	4	Apparel: Pendant back 04 White	0
+Pendant_back_04_Green	4	Apparel: Pendant back 04 Green	0
+Pendant_back_04_Blue	4	Apparel: Pendant back 04 Blue	0
+Pendant_back_04_Purple	4	Apparel: Pendant back 04 Purple	0
+Pendant_back_04_Orange	4	Apparel: Pendant back 04 Orange	0
+Pendant_back_04_Golden	4	Apparel: Pendant back 04 Golden	0
+Pendant_back_05_White	4	Apparel: Pendant back 05 White	0
+Pendant_back_05_Green	4	Apparel: Pendant back 05 Green	0
+Pendant_back_05_Blue	4	Apparel: Pendant back 05 Blue	0
+Pendant_back_05_Purple	4	Apparel: Pendant back 05 Purple	0
+Pendant_back_05_Orange	4	Apparel: Pendant back 05 Orange	0
+Pendant_back_05_Golden	4	Apparel: Pendant back 05 Golden	0
+Pendant_back_08_White	4	Apparel: Pendant back 08 White	0
+Pendant_back_08_Green	4	Apparel: Pendant back 08 Green	0
+Pendant_back_08_Blue	4	Apparel: Pendant back 08 Blue	0
+Pendant_back_08_Purple	4	Apparel: Pendant back 08 Purple	0
+Pendant_back_08_Orange	4	Apparel: Pendant back 08 Orange	0
+Pendant_back_08_Golden	4	Apparel: Pendant back 08 Golden	0
+Pendant_back_14_White	4	Apparel: Pendant back 14 White	0
+Pendant_back_14_Green	4	Apparel: Pendant back 14 Green	0
+Pendant_back_14_Blue	4	Apparel: Pendant back 14 Blue	0
+Pendant_back_14_Purple	4	Apparel: Pendant back 14 Purple	0
+Pendant_back_14_Orange	4	Apparel: Pendant back 14 Orange	0
+Pendant_back_14_Golden	4	Apparel: Pendant back 14 Golden	0
+Pendant_back_21_White	4	Apparel: Pendant back 21 White	0
+Pendant_back_21_Green	4	Apparel: Pendant back 21 Green	0
+Pendant_back_21_Blue	4	Apparel: Pendant back 21 Blue	0
+Pendant_back_21_Purple	4	Apparel: Pendant back 21 Purple	0
+Pendant_back_21_Orange	4	Apparel: Pendant back 21 Orange	0
+Pendant_back_21_Golden	4	Apparel: Pendant back 21 Golden	0
+Pendant_back_26_White	4	Apparel: Pendant back 26 White	0
+Pendant_back_26_Green	4	Apparel: Pendant back 26 Green	0
+Pendant_back_26_Blue	4	Apparel: Pendant back 26 Blue	0
+Pendant_back_26_Purple	4	Apparel: Pendant back 26 Purple	0
+Pendant_back_26_Orange	4	Apparel: Pendant back 26 Orange	0
+Pendant_back_26_Golden	4	Apparel: Pendant back 26 Golden	0
+Pendant_back_27_White	4	Apparel: Pendant back 27 White	0
+Pendant_back_27_Green	4	Apparel: Pendant back 27 Green	0
+Pendant_back_27_Blue	4	Apparel: Pendant back 27 Blue	0
+Pendant_back_27_Purple	4	Apparel: Pendant back 27 Purple	0
+Pendant_back_27_Orange	4	Apparel: Pendant back 27 Orange	0
+Pendant_back_27_Golden	4	Apparel: Pendant back 27 Golden	0
+Hats_Lv_01_White	4	Apparel: Hats Lv 01 White	0
+Hats_Lv_01_Green	4	Apparel: Hats Lv 01 Green	0
+Hats_Lv_01_Blue	4	Apparel: Hats Lv 01 Blue	0
+Hats_Lv_01_Purple	4	Apparel: Hats Lv 01 Purple	0
+Hats_Lv_01_Orange	4	Apparel: Hats Lv 01 Orange	0
+Hats_Lv_01_Golden	4	Apparel: Hats Lv 01 Golden	0
+Hats_Lv_02_White	4	Apparel: Hats Lv 02 White	0
+Hats_Lv_02_Green	4	Apparel: Hats Lv 02 Green	0
+Hats_Lv_02_Blue	4	Apparel: Hats Lv 02 Blue	0
+Hats_Lv_02_Purple	4	Apparel: Hats Lv 02 Purple	0
+Hats_Lv_02_Orange	4	Apparel: Hats Lv 02 Orange	0
+Hats_Lv_02_Golden	4	Apparel: Hats Lv 02 Golden	0
+Hats_Lv_03_White	4	Apparel: Hats Lv 03 White	0
+Hats_Lv_03_Green	4	Apparel: Hats Lv 03 Green	0
+Hats_Lv_03_Blue	4	Apparel: Hats Lv 03 Blue	0
+Hats_Lv_03_Purple	4	Apparel: Hats Lv 03 Purple	0
+Hats_Lv_03_Orange	4	Apparel: Hats Lv 03 Orange	0
+Hats_Lv_03_Golden	4	Apparel: Hats Lv 03 Golden	0
+Hats_Lv_04_White	4	Apparel: Hats Lv 04 White	0
+Hats_Lv_04_Green	4	Apparel: Hats Lv 04 Green	0
+Hats_Lv_04_Blue	4	Apparel: Hats Lv 04 Blue	0
+Hats_Lv_04_Purple	4	Apparel: Hats Lv 04 Purple	0
+Hats_Lv_04_Orange	4	Apparel: Hats Lv 04 Orange	0
+Hats_Lv_04_Golden	4	Apparel: Hats Lv 04 Golden	0
+Hats_Lv_01_WhiteB	4	Apparel: Hats Lv 01 White B	0
+Hats_Lv_01_GreenB	4	Apparel: Hats Lv 01 Green B	0
+Hats_Lv_01_BlueB	4	Apparel: Hats Lv 01 Blue B	0
+Hats_Lv_01_PurpleB	4	Apparel: Hats Lv 01 Purple B	0
+Hats_Lv_01_OrangeB	4	Apparel: Hats Lv 01 Orange B	0
+Hats_Lv_01_GoldenB	4	Apparel: Hats Lv 01 Golden B	0
+Hats_Lv_02_WhiteB	4	Apparel: Hats Lv 02 White B	0
+Hats_Lv_02_GreenB	4	Apparel: Hats Lv 02 Green B	0
+Hats_Lv_02_BlueB	4	Apparel: Hats Lv 02 Blue B	0
+Hats_Lv_02_PurpleB	4	Apparel: Hats Lv 02 Purple B	0
+Hats_Lv_02_OrangeB	4	Apparel: Hats Lv 02 Orange B	0
+Hats_Lv_02_GoldenB	4	Apparel: Hats Lv 02 Golden B	0
+Hats_Lv_03_WhiteB	4	Apparel: Hats Lv 03 White B	0
+Hats_Lv_03_GreenB	4	Apparel: Hats Lv 03 Green B	0
+Hats_Lv_03_BlueB	4	Apparel: Hats Lv 03 Blue B	0
+Hats_Lv_03_PurpleB	4	Apparel: Hats Lv 03 Purple B	0
+Hats_Lv_03_OrangeB	4	Apparel: Hats Lv 03 Orange B	0
+Hats_Lv_03_GoldenB	4	Apparel: Hats Lv 03 Golden B	0
+Hats_Lv_04_WhiteB	4	Apparel: Hats Lv 04 White B	0
+Hats_Lv_04_GreenB	4	Apparel: Hats Lv 04 Green B	0
+Hats_Lv_04_BlueB	4	Apparel: Hats Lv 04 Blue B	0
+Hats_Lv_04_PurpleB	4	Apparel: Hats Lv 04 Purple B	0
+Hats_Lv_04_OrangeB	4	Apparel: Hats Lv 04 Orange B	0
+Hats_Lv_04_GoldenB	4	Apparel: Hats Lv 04 Golden B	0
+~~~~~~	4	Apparel: ~~~~~~	0
+~~~~~	4	Apparel: ~~~~~	0
+Armor_Lv_01_White_old	4	Apparel: Armor Lv 01 White old	0
+Armor_Lv_01_Green_old	4	Apparel: Armor Lv 01 Green old	0
+Armor_Lv_01_Blue_old	4	Apparel: Armor Lv 01 Blue old	0
+Armor_Lv_01_Purple_old	4	Apparel: Armor Lv 01 Purple old	0
+Armor_Lv_01_Orange_old	4	Apparel: Armor Lv 01 Orange old	0
+Armor_Lv_01_Golden_old	4	Apparel: Armor Lv 01 Golden old	0
+Armor_Lv_01_WhiteB_old	4	Apparel: Armor Lv 01 White B old	0
+Armor_Lv_01_GreenB_old	4	Apparel: Armor Lv 01 Green B old	0
+Armor_Lv_01_BlueB_old	4	Apparel: Armor Lv 01 Blue B old	0
+Armor_Lv_01_PurpleB_old	4	Apparel: Armor Lv 01 Purple B old	0
+Armor_Lv_01_OrangeB_old	4	Apparel: Armor Lv 01 Orange B old	0
+Armor_Lv_01_GoldenB_old	4	Apparel: Armor Lv 01 Golden B old	0
+Armor_Lv_02_White_old	4	Apparel: Armor Lv 02 White old	0
+Armor_Lv_02_Green_old	4	Apparel: Armor Lv 02 Green old	0
+Armor_Lv_02_Blue_old	4	Apparel: Armor Lv 02 Blue old	0
+Armor_Lv_02_Purple_old	4	Apparel: Armor Lv 02 Purple old	0
+Armor_Lv_02_Orange_old	4	Apparel: Armor Lv 02 Orange old	0
+Armor_Lv_02_Golden_old	4	Apparel: Armor Lv 02 Golden old	0
+Armor_Lv_03_White_old	4	Apparel: Armor Lv 03 White old	0
+Armor_Lv_03_Green_old	4	Apparel: Armor Lv 03 Green old	0
+Armor_Lv_03_Blue_old	4	Apparel: Armor Lv 03 Blue old	0
+Armor_Lv_03_Purple_old	4	Apparel: Armor Lv 03 Purple old	0
+Armor_Lv_03_Orange_old	4	Apparel: Armor Lv 03 Orange old	0
+Armor_Lv_03_Golden_old	4	Apparel: Armor Lv 03 Golden old	0
+Pants_Lv_01_White_old	4	Apparel: Pants Lv 01 White old	0
+Pants_Lv_01_Green_old	4	Apparel: Pants Lv 01 Green old	0
+Pants_Lv_01_Blue_old	4	Apparel: Pants Lv 01 Blue old	0
+Pants_Lv_01_Purple_old	4	Apparel: Pants Lv 01 Purple old	0
+Pants_Lv_01_Orange_old	4	Apparel: Pants Lv 01 Orange old	0
+Pants_Lv_01_Golden_old	4	Apparel: Pants Lv 01 Golden old	0
+Pants_Lv_01_WhiteB_old	4	Apparel: Pants Lv 01 White B old	0
+Pants_Lv_01_GreenB_old	4	Apparel: Pants Lv 01 Green B old	0
+Pants_Lv_01_BlueB_old	4	Apparel: Pants Lv 01 Blue B old	0
+Pants_Lv_01_PurpleB_old	4	Apparel: Pants Lv 01 Purple B old	0
+Pants_Lv_01_OrangeB_old	4	Apparel: Pants Lv 01 Orange B old	0
+Pants_Lv_01_GoldenB_old	4	Apparel: Pants Lv 01 Golden B old	0
+Pants_Lv_02_White_old	4	Apparel: Pants Lv 02 White old	0
+Pants_Lv_02_Green_old	4	Apparel: Pants Lv 02 Green old	0
+Pants_Lv_02_Blue_old	4	Apparel: Pants Lv 02 Blue old	0
+Pants_Lv_02_Purple_old	4	Apparel: Pants Lv 02 Purple old	0
+Pants_Lv_02_Orange_old	4	Apparel: Pants Lv 02 Orange old	0
+Pants_Lv_02_Golden_old	4	Apparel: Pants Lv 02 Golden old	0
+Pants_Lv_03_White_old	4	Apparel: Pants Lv 03 White old	0
+Pants_Lv_03_Green_old	4	Apparel: Pants Lv 03 Green old	0
+Pants_Lv_03_Blue_old	4	Apparel: Pants Lv 03 Blue old	0
+Pants_Lv_03_Purple_old	4	Apparel: Pants Lv 03 Purple old	0
+Pants_Lv_03_Orange_old	4	Apparel: Pants Lv 03 Orange old	0
+Pants_Lv_03_Golden_old	4	Apparel: Pants Lv 03 Golden old	0
+Shoes_Lv_01_White_old	4	Apparel: Shoes Lv 01 White old	0
+Shoes_Lv_01_Green_old	4	Apparel: Shoes Lv 01 Green old	0
+Shoes_Lv_01_Blue_old	4	Apparel: Shoes Lv 01 Blue old	0
+Shoes_Lv_01_Purple_old	4	Apparel: Shoes Lv 01 Purple old	0
+Shoes_Lv_01_Orange_old	4	Apparel: Shoes Lv 01 Orange old	0
+Shoes_Lv_01_Golden_old	4	Apparel: Shoes Lv 01 Golden old	0
+Shoes_Lv_02_White_old	4	Apparel: Shoes Lv 02 White old	0
+Shoes_Lv_02_Green_old	4	Apparel: Shoes Lv 02 Green old	0
+Shoes_Lv_02_Blue_old	4	Apparel: Shoes Lv 02 Blue old	0
+Shoes_Lv_02_Purple_old	4	Apparel: Shoes Lv 02 Purple old	0
+Shoes_Lv_02_Orange_old	4	Apparel: Shoes Lv 02 Orange old	0
+Shoes_Lv_02_Golden_old	4	Apparel: Shoes Lv 02 Golden old	0
+Shoes_Lv_03_White_old	4	Apparel: Shoes Lv 03 White old	0
+Shoes_Lv_03_Green_old	4	Apparel: Shoes Lv 03 Green old	0
+Shoes_Lv_03_Blue_old	4	Apparel: Shoes Lv 03 Blue old	0
+Shoes_Lv_03_Purple_old	4	Apparel: Shoes Lv 03 Purple old	0
+Shoes_Lv_03_Orange_old	4	Apparel: Shoes Lv 03 Orange old	0
+Shoes_Lv_03_Golden_old	4	Apparel: Shoes Lv 03 Golden old	0
+Hats_Lv_01_White_old	4	Apparel: Hats Lv 01 White old	0
+Hats_Lv_02_White_old	4	Apparel: Hats Lv 02 White old	0
+Hats_Lv_03_White_old	4	Apparel: Hats Lv 03 White old	0
+Hats_Lv_04_White_old	4	Apparel: Hats Lv 04 White old	0
+Pendant_back_01_Blue_old	4	Apparel: Pendant back 01 Blue old	0
+Pendant_back_01_Purple_old	4	Apparel: Pendant back 01 Purple old	0
+Pendant_back_01_Orange_old	4	Apparel: Pendant back 01 Orange old	0
+Pendant_back_02_Blue_old	4	Apparel: Pendant back 02 Blue old	0
+Pendant_back_02_Purple_old	4	Apparel: Pendant back 02 Purple old	0
+Pendant_back_02_Orange_old	4	Apparel: Pendant back 02 Orange old	0
+Pendant_back_03_Blue_old	4	Apparel: Pendant back 03 Blue old	0
+Pendant_back_03_Purple_old	4	Apparel: Pendant back 03 Purple old	0
+Pendant_back_03_Orange_old	4	Apparel: Pendant back 03 Orange old	0
+Pendant_back_04_Blue_old	4	Apparel: Pendant back 04 Blue old	0
+Pendant_back_04_Purple_old	4	Apparel: Pendant back 04 Purple old	0
+Pendant_back_04_Orange_old	4	Apparel: Pendant back 04 Orange old	0
+Pendant_back_05_Blue_old	4	Apparel: Pendant back 05 Blue old	0
+Pendant_back_05_Purple_old	4	Apparel: Pendant back 05 Purple old	0
+Pendant_back_05_Orange_old	4	Apparel: Pendant back 05 Orange old	0
+Pendant_back_06_Blue_old	4	Apparel: Pendant back 06 Blue old	0
+Pendant_back_06_Purple_old	4	Apparel: Pendant back 06 Purple old	0
+Pendant_back_06_Orange_old	4	Apparel: Pendant back 06 Orange old	0
+Pendant_back_07_Blue_old	4	Apparel: Pendant back 07 Blue old	0
+Pendant_back_07_Purple_old	4	Apparel: Pendant back 07 Purple old	0
+Pendant_back_07_Orange_old	4	Apparel: Pendant back 07 Orange old	0
+Pendant_back_08_Blue_old	4	Apparel: Pendant back 08 Blue old	0
+Pendant_back_08_Purple_old	4	Apparel: Pendant back 08 Purple old	0
+Pendant_back_08_Orange_old	4	Apparel: Pendant back 08 Orange old	0
+Pendant_back_09_Blue_old	4	Apparel: Pendant back 09 Blue old	0
+Pendant_back_09_Purple_old	4	Apparel: Pendant back 09 Purple old	0
+Pendant_back_09_Orange_old	4	Apparel: Pendant back 09 Orange old	0
+Pendant_back_10_Blue_old	4	Apparel: Pendant back 10 Blue old	0
+Pendant_back_10_Purple_old	4	Apparel: Pendant back 10 Purple old	0
+Pendant_back_10_Orange_old	4	Apparel: Pendant back 10 Orange old	0
+Pendant_back_11_Blue_old	4	Apparel: Pendant back 11 Blue old	0
+Pendant_back_11_Purple_old	4	Apparel: Pendant back 11 Purple old	0
+Pendant_back_11_Orange_old	4	Apparel: Pendant back 11 Orange old	0
+Pendant_back_12_Blue_old	4	Apparel: Pendant back 12 Blue old	0
+Pendant_back_12_Purple_old	4	Apparel: Pendant back 12 Purple old	0
+Pendant_back_12_Orange_old	4	Apparel: Pendant back 12 Orange old	0
+Pendant_back_13_Blue_old	4	Apparel: Pendant back 13 Blue old	0
+Pendant_back_13_Purple_old	4	Apparel: Pendant back 13 Purple old	0
+Pendant_back_13_Orange_old	4	Apparel: Pendant back 13 Orange old	0
+Pendant_back_14_Blue_old	4	Apparel: Pendant back 14 Blue old	0
+Pendant_back_14_Purple_old	4	Apparel: Pendant back 14 Purple old	0
+Pendant_back_14_Orange_old	4	Apparel: Pendant back 14 Orange old	0
+Pendant_back_15_Blue_old	4	Apparel: Pendant back 15 Blue old	0
+Pendant_back_15_Purple_old	4	Apparel: Pendant back 15 Purple old	0
+Pendant_back_15_Orange_old	4	Apparel: Pendant back 15 Orange old	0
+Pendant_back_16_Blue_old	4	Apparel: Pendant back 16 Blue old	0
+Pendant_back_16_Purple_old	4	Apparel: Pendant back 16 Purple old	0
+Pendant_back_16_Orange_old	4	Apparel: Pendant back 16 Orange old	0
+Pendant_back_17_Blue_old	4	Apparel: Pendant back 17 Blue old	0
+Pendant_back_17_Purple_old	4	Apparel: Pendant back 17 Purple old	0
+Pendant_back_17_Orange_old	4	Apparel: Pendant back 17 Orange old	0
+Pendant_back_18_Blue_old	4	Apparel: Pendant back 18 Blue old	0
+Pendant_back_18_Purple_old	4	Apparel: Pendant back 18 Purple old	0
+Pendant_back_18_Orange_old	4	Apparel: Pendant back 18 Orange old	0
+Pendant_back_19_Blue_old	4	Apparel: Pendant back 19 Blue old	0
+Pendant_back_19_Purple_old	4	Apparel: Pendant back 19 Purple old	0
+Pendant_back_19_Orange_old	4	Apparel: Pendant back 19 Orange old	0
+Pendant_back_20_Blue_old	4	Apparel: Pendant back 20 Blue old	0
+Pendant_back_20_Purple_old	4	Apparel: Pendant back 20 Purple old	0
+Pendant_back_20_Orange_old	4	Apparel: Pendant back 20 Orange old	0
+Pendant_back_21_Blue_old	4	Apparel: Pendant back 21 Blue old	0
+Pendant_back_21_Purple_old	4	Apparel: Pendant back 21 Purple old	0
+Pendant_back_21_Orange_old	4	Apparel: Pendant back 21 Orange old	0
+Pendant_back_22_Blue_old	4	Apparel: Pendant back 22 Blue old	0
+Pendant_back_22_Purple_old	4	Apparel: Pendant back 22 Purple old	0
+Pendant_back_22_Orange_old	4	Apparel: Pendant back 22 Orange old	0
+Pendant_back_23_Blue_old	4	Apparel: Pendant back 23 Blue old	0
+Pendant_back_23_Purple_old	4	Apparel: Pendant back 23 Purple old	0
+Pendant_back_23_Orange_old	4	Apparel: Pendant back 23 Orange old	0
+Pendant_back_24_Blue_old	4	Apparel: Pendant back 24 Blue old	0
+Pendant_back_24_Purple_old	4	Apparel: Pendant back 24 Purple old	0
+Pendant_back_24_Orange_old	4	Apparel: Pendant back 24 Orange old	0
+Pendant_back_25_Blue_old	4	Apparel: Pendant back 25 Blue old	0
+Pendant_back_25_Purple_old	4	Apparel: Pendant back 25 Purple old	0
+Pendant_back_25_Orange_old	4	Apparel: Pendant back 25 Orange old	0
+Pendant_back_26_Blue_old	4	Apparel: Pendant back 26 Blue old	0
+Pendant_back_26_Purple_old	4	Apparel: Pendant back 26 Purple old	0
+Pendant_back_26_Orange_old	4	Apparel: Pendant back 26 Orange old	0
+Pendant_back_27_Blue_old	4	Apparel: Pendant back 27 Blue old	0
+Pendant_back_27_Purple_old	4	Apparel: Pendant back 27 Purple old	0
+Pendant_back_27_Orange_old	4	Apparel: Pendant back 27 Orange old	0
+Puppet_Body_Purple_01	4	Apparel: Puppet Body Purple 01	0
+Puppet_Eye_Purple_01	4	Apparel: Puppet Eye Purple 01	0
+Puppet_Head_Purple_01	4	Apparel: Puppet Head Purple 01	0
+Puppet_Leg_Purple_01	4	Apparel: Puppet Leg Purple 01	0
+Puppet_Body_Orange_01	4	Apparel: Puppet Body Orange 01	0
+Puppet_Eye_Orange_01	4	Apparel: Puppet Eye Orange 01	0
+Puppet_Head_Orange_01	4	Apparel: Puppet Head Orange 01	0
+Puppet_Leg_Orange_01	4	Apparel: Puppet Leg Orange 01	0
+Puppet_Body_Golden_01	4	Apparel: Puppet Body Golden 01	0
+Puppet_Eye_Golden_01	4	Apparel: Puppet Eye Golden 01	0
+Puppet_Head_Golden_01	4	Apparel: Puppet Head Golden 01	0
+Puppet_Leg_Golden_01	4	Apparel: Puppet Leg Golden 01	0
+C_JiChu_Internal	6	Book: Ji Chu (C-tier internal)	0
+C_MangNiu_Internal	6	Book: Mang Niu (C-tier internal)	0
+C_ZiWuGong_Internal	6	Book: Zi Wu Gong (C-tier internal)	0
+C_LieYuXinFa_Internal	6	Book: Lie Yu Xin Fa (C-tier internal)	0
+C_HuangLongQiangJue_Internal	6	Book: Huang Long Qiang Jue (C-tier internal)	0
+B_NeiDan_Internal	6	Book: Nei Dan (B-tier internal)	0
+A_ChunYang_Internal	6	Book: Chun Yang (A-tier internal)	0
+A_LuoHanFuMoGong_Internal	6	Book: Luo Han Fu Mo Gong (A-tier internal)	0
+A_HeHuanGong_Internal	6	Book: He Huan Gong (A-tier internal)	0
+A_BingPoShenGong_Internal	6	Book: Bing Po Shen Gong (A-tier internal)	0
+A_JianQiJue_Internal	6	Book: Jian Qi Jue (A-tier internal)	0
+A_BiXieJianPu_Internal	6	Book: Bi Xie Jian Pu (A-tier internal)	0
+S_ShengLing_Internal	6	Book: Sheng Ling (S-tier internal)	0
+S_TaiJi_Internal	6	Book: Tai Ji (S-tier internal)	0
+S_YiJinJing_Internal	6	Book: Yi Jin Jing (S-tier internal)	0
+S_SanFenGuiYuan_Internal	6	Book: San Fen Gui Yuan (S-tier internal)	0
+S_DouZhuanXingYi_Internal	6	Book: Dou Zhuan Xing Yi (S-tier internal)	0
+S_TianMoGong_Internal	6	Book: Tian Mo Gong (S-tier internal)	0
+S_QiJueJing_Internal	6	Book: Qi Jue Jing (S-tier internal)	0
+S_ZiXiaGong_Internal	6	Book: Zi Xia Gong (S-tier internal)	0
+S_YuNvXinJing_Internal	6	Book: Yu Nv Xin Jing (S-tier internal)	0
+S_KuiHuaBaoDian_Internal	6	Book: Kui Hua Bao Dian (S-tier internal)	0
+S_XiangLongShiBaZhang_Internal	6	Book: Xiang Long Shi Ba Zhang (S-tier internal)	0
+S_DuGuXinFa_Internal	6	Book: Du Gu Xin Fa (S-tier internal)	0
+A_LanQueWei_Moves	6	Book: Lan Que Wei (A-tier moves)	0
+A_JiaoLongChuhai_Moves	6	Book: Jiao Long Chuhai (A-tier moves)	0
+S_KaiTaiJi_Moves	6	Book: Kai Tai Ji (S-tier moves)	0
+C_ZhengChong_Moves	6	Book: Zheng Chong (C-tier moves)	0
+C_ShuaiBei_Moves	6	Book: Shuai Bei (C-tier moves)	0
+C_JinZhong_Moves	6	Book: Jin Zhong (C-tier moves)	0
+C_XuLi_Moves	6	Book: Xu Li (C-tier moves)	0
+C_TongBi_Passive	6	Book: Tong Bi (C-tier passive)	0
+C_TieBu_Passive	6	Book: Tie Bu (C-tier passive)	0
+C_NuHou_Passive	6	Book: Nu Hou (C-tier passive)	0
+B_NiuWang_Passive	6	Book: Niu Wang (B-tier passive)	0
+B_FengSao_Moves	6	Book: Feng Sao (B-tier moves)	0
+B_JiZhuo_Moves	6	Book: Ji Zhuo (B-tier moves)	0
+B_TaiJi_Moves	6	Book: Tai Ji (B-tier moves)	0
+B_SanHuan_Moves	6	Book: San Huan (B-tier moves)	0
+A_YinYang_Moves	6	Book: Yin Yang (A-tier moves)	0
+A_JinYan_Passive	6	Book: Jin Yan (A-tier passive)	0
+S_KaiJianJue_Moves	6	Book: Kai Jian Jue (S-tier moves)	0
+S_ShengJianJue_Moves	6	Book: Sheng Jian Jue (S-tier moves)	0
+S_YiJianJue_Moves	6	Book: Yi Jian Jue (S-tier moves)	0
+A_ZhuXiePiyi_Moves	6	Book: Zhu Xie Piyi (A-tier moves)	0
+A_FeiYanChuanLiu_Moves	6	Book: Fei Yan Chuan Liu (A-tier moves)	0
+S_FeiLongZaiTian_Moves	6	Book: Fei Long Zai Tian (S-tier moves)	0
+S_LongZhanYuYe_Moves	6	Book: Long Zhan Yu Ye (S-tier moves)	0
+S_JianLongZaiTian_Moves	6	Book: Jian Long Zai Tian (S-tier moves)	0
+S_KangLongYouHui_Moves	6	Book: Kang Long You Hui (S-tier moves)	0
+S_PoJianShiSword_Moves	6	Book: Po Jian Shi Sword (S-tier moves)	0
+S_ZongJueShi_Moves	6	Book: Zong Jue Shi (S-tier moves)	0
+S_PoJianShiArror_Moves	6	Book: Po Jian Shi Arror (S-tier moves)	0
+S_BeiTongMoMing_Moves	6	Book: Bei Tong Mo Ming (S-tier moves)	0
+S_JianHuoWuMing_Moves	6	Book: Jian Huo Wu Ming (S-tier moves)	0
+S_TianJian_Moves	6	Book: Tian Jian (S-tier moves)	0
+S_WanJianGuiZong_Moves	6	Book: Wan Jian Gui Zong (S-tier moves)	0
+B_Knowledge	6	Book: B Knowledge	0
+B_Insight	6	Book: B Insight	0
+B_Construction_Lv1	6	Book: B Construction Lv1	0
+B_Construction_Lv2	6	Book: B Construction Lv2	0
+B_Construction_Lv3	6	Book: B Construction Lv3	0
+B_Construction_Lv4	6	Book: B Construction Lv4	0
+B_Construction_Lv5	6	Book: B Construction Lv5	0
+B_Mining_Lv1	6	Book: B Mining Lv1	0
+B_Mining_Lv2	6	Book: B Mining Lv2	0
+B_Mining_Lv3	6	Book: B Mining Lv3	0
+B_Mining_Lv4	6	Book: B Mining Lv4	0
+B_Mining_Lv5	6	Book: B Mining Lv5	0
+B_Cooking_Lv1	6	Book: B Cooking Lv1	0
+B_Cooking_Lv2	6	Book: B Cooking Lv2	0
+B_Cooking_Lv3	6	Book: B Cooking Lv3	0
+B_Cooking_Lv4	6	Book: B Cooking Lv4	0
+B_Cooking_Lv5	6	Book: B Cooking Lv5	0
+B_Farming_Lv1	6	Book: B Farming Lv1	0
+B_Farming_Lv2	6	Book: B Farming Lv2	0
+B_Farming_Lv3	6	Book: B Farming Lv3	0
+B_Farming_Lv4	6	Book: B Farming Lv4	0
+B_Farming_Lv5	6	Book: B Farming Lv5	0
+B_Animal_Lv1	6	Book: B Animal Lv1	0
+B_Animal_Lv2	6	Book: B Animal Lv2	0
+B_Animal_Lv3	6	Book: B Animal Lv3	0
+B_Animal_Lv4	6	Book: B Animal Lv4	0
+B_Animal_Lv5	6	Book: B Animal Lv5	0
+B_Making_Lv1	6	Book: B Making Lv1	0
+B_Making_Lv2	6	Book: B Making Lv2	0
+B_Making_Lv3	6	Book: B Making Lv3	0
+B_Making_Lv4	6	Book: B Making Lv4	0
+B_Making_Lv5	6	Book: B Making Lv5	0
+B_Art_Lv1	6	Book: B Art Lv1	0
+B_Art_Lv2	6	Book: B Art Lv2	0
+B_Art_Lv3	6	Book: B Art Lv3	0
+B_Art_Lv4	6	Book: B Art Lv4	0
+B_Art_Lv5	6	Book: B Art Lv5	0
+B_Cure_Lv1	6	Book: B Cure Lv1	0
+B_Cure_Lv2	6	Book: B Cure Lv2	0
+B_Cure_Lv3	6	Book: B Cure Lv3	0
+B_Cure_Lv4	6	Book: B Cure Lv4	0
+B_Cure_Lv5	6	Book: B Cure Lv5	0
+B_SocialContact_Lv1	6	Book: B Social Contact Lv1	0
+B_SocialContact_Lv2	6	Book: B Social Contact Lv2	0
+B_SocialContact_Lv3	6	Book: B Social Contact Lv3	0
+B_SocialContact_Lv4	6	Book: B Social Contact Lv4	0
+B_SocialContact_Lv5	6	Book: B Social Contact Lv5	0
+B_Intelligence_Lv1	6	Book: B Intelligence Lv1	0
+B_Intelligence_Lv2	6	Book: B Intelligence Lv2	0
+B_Intelligence_Lv3	6	Book: B Intelligence Lv3	0
+B_Intelligence_Lv4	6	Book: B Intelligence Lv4	0
+B_Intelligence_Lv5	6	Book: B Intelligence Lv5	0
+Formula_TaskSpecial01_01	6	Book: Formula Task Special01 01	0
+Formula_TaskSpecial01_02	6	Book: Formula Task Special01 02	0
+Formula_TaskSpecial01_03	6	Book: Formula Task Special01 03	0
+Formula_TaskSpecial01_04	6	Book: Formula Task Special01 04	0
+Formula_PharmacyTable_26001	6	Book: Formula Pharmacy Table 26001	0
+Formula_PharmacyTable_26002	6	Book: Formula Pharmacy Table 26002	0
+Formula_PharmacyTable_26003	6	Book: Formula Pharmacy Table 26003	0
+Formula_PharmacyTable_26004	6	Book: Formula Pharmacy Table 26004	0
+Formula_PharmacyTable_26005	6	Book: Formula Pharmacy Table 26005	0
+Formula_PharmacyTable_26006	6	Book: Formula Pharmacy Table 26006	0
+Formula_PharmacyTable_26007	6	Book: Formula Pharmacy Table 26007	0
+Formula_PharmacyTable_26008	6	Book: Formula Pharmacy Table 26008	0
+Formula_PharmacyTable_26009	6	Book: Formula Pharmacy Table 26009	0
+Formula_PharmacyTable_26010	6	Book: Formula Pharmacy Table 26010	0
+Formula_PharmacyTable_26011	6	Book: Formula Pharmacy Table 26011	0
+Formula_PharmacyTable_26012	6	Book: Formula Pharmacy Table 26012	0
+Formula_PharmacyTable_26013	6	Book: Formula Pharmacy Table 26013	0
+Formula_PharmacyTable_26014	6	Book: Formula Pharmacy Table 26014	0
+Formula_PharmacyTable_26015	6	Book: Formula Pharmacy Table 26015	0
+Formula_PharmacyTable_26016	6	Book: Formula Pharmacy Table 26016	0
+Formula_PharmacyTable_26017	6	Book: Formula Pharmacy Table 26017	0
+Formula_PharmacyTable_26018	6	Book: Formula Pharmacy Table 26018	0
+Formula_PharmacyTable_26019	6	Book: Formula Pharmacy Table 26019	0
+Formula_PharmacyTable_26020	6	Book: Formula Pharmacy Table 26020	0
+Formula_PharmacyTable_26021	6	Book: Formula Pharmacy Table 26021	0
+Formula_PharmacyTable_26022	6	Book: Formula Pharmacy Table 26022	0
+Formula_PharmacyTable_26023	6	Book: Formula Pharmacy Table 26023	0
+Formula_PharmacyTable_26024	6	Book: Formula Pharmacy Table 26024	0
+Formula_PharmacyTable_26025	6	Book: Formula Pharmacy Table 26025	0
+Formula_PharmacyTable_26026	6	Book: Formula Pharmacy Table 26026	0
+Formula_PharmacyTable_26027	6	Book: Formula Pharmacy Table 26027	0
+Formula_PharmacyTable_26028	6	Book: Formula Pharmacy Table 26028	0
+Formula_PharmacyTable_26029	6	Book: Formula Pharmacy Table 26029	0
+Formula_PharmacyTable_26030	6	Book: Formula Pharmacy Table 26030	0
+Formula_PharmacyTable_26031	6	Book: Formula Pharmacy Table 26031	0
+Formula_PharmacyTable_26032	6	Book: Formula Pharmacy Table 26032	0
+Formula_PharmacyTable_26033	6	Book: Formula Pharmacy Table 26033	0
+B_YeMaZhuiFeng_Moves	6	Book: Ye Ma Zhui Feng (B-tier moves)	0
+B_RuLaiNianHua_Moves	6	Book: Ru Lai Nian Hua (B-tier moves)	0
+B_MengHuPuShi_Moves	6	Book: Meng Hu Pu Shi (B-tier moves)	0
+A_DaShengDaoDan_Moves	6	Book: Da Sheng Dao Dan (A-tier moves)	0
+A_LingHouYueJian_Moves	6	Book: Ling Hou Yue Jian (A-tier moves)	0
+A_ShiHouZuiJiu_Moves	6	Book: Shi Hou Zui Jiu (A-tier moves)	0
+B_KaiShanLieShi_Moves	6	Book: Kai Shan Lie Shi (B-tier moves)	0
+B_PoZhenJue_Moves	6	Book: Po Zhen Jue (B-tier moves)	0
+B_HengSaoQianJun_Moves	6	Book: Heng Sao Qian Jun (B-tier moves)	0
+A_HaoYueQianLi_Moves	6	Book: Hao Yue Qian Li (A-tier moves)	0
+A_YueGuangFenShui_Moves	6	Book: Yue Guang Fen Shui (A-tier moves)	0
+A_YueHeiFengGao_Moves	6	Book: Yue Hei Feng Gao (A-tier moves)	0
+B_LiQuanPoZhen_Moves	6	Book: Li Quan Po Zhen (B-tier moves)	0
+B_JingZhongHuZhu_Moves	6	Book: Jing Zhong Hu Zhu (B-tier moves)	0
+B_ManJiangHong_Moves	6	Book: Man Jiang Hong (B-tier moves)	0
+A_WuYaTaZhen_Moves	6	Book: Wu Ya Ta Zhen (A-tier moves)	0
+A_ChuGeSiQi_Moves	6	Book: Chu Ge Si Qi (A-tier moves)	0
+A_WuJiangDuanLiu_Moves	6	Book: Wu Jiang Duan Liu (A-tier moves)	0
+S_FengShuangBaoXue_Moves	6	Book: Feng Shuang Bao Xue (S-tier moves)	0
+S_HangShuangPuMian_Moves	6	Book: Hang Shuang Pu Mian (S-tier moves)	0
+S_ShuangXueWu_Moves	6	Book: Shuang Xue Wu (S-tier moves)	0
+S_TianLeiJiDang_Moves	6	Book: Tian Lei Ji Dang (S-tier moves)	0
+S_DaoZhuanQianKun_Moves	6	Book: Dao Zhuan Qian Kun (S-tier moves)	0
+S_HaoRanQiGong_Moves	6	Book: Hao Ran Qi Gong (S-tier moves)	0
+S_ShaoShangJian_Moves	6	Book: Shao Shang Jian (S-tier moves)	0
+S_ShaoYangJian_Moves	6	Book: Shao Yang Jian (S-tier moves)	0
+S_LiuMaiQiFa_Moves	6	Book: Liu Mai Qi Fa (S-tier moves)	0
+S_SanJingTie_Moves	6	Book: San Jing Tie (S-tier moves)	0
+S_WuJingTie_Moves	6	Book: Wu Jing Tie (S-tier moves)	0
+S_YanWangLing_Moves	6	Book: Yan Wang Ling (S-tier moves)	0
+S_TianWaiFeiXian_Moves	6	Book: Tian Wai Fei Xian (S-tier moves)	0
+S_HuoYanDao_Moves	6	Book: Huo Yan Dao (S-tier moves)	0
+S_CanHeZhi_Moves	6	Book: Can He Zhi (S-tier moves)	0
+S_BaoYuLiHuaZhen_Moves	6	Book: Bao Yu Li Hua Zhen (S-tier moves)	0
+B_LianHuanSanDao_Moves	6	Book: Lian Huan San Dao (B-tier moves)	0
+B_XuanFengSaoYe_Moves	6	Book: Xuan Feng Sao Ye (B-tier moves)	0
+B_SiFangPanZhan_Moves	6	Book: Si Fang Pan Zhan (B-tier moves)	0
+B_HuiFengSaoYe_Moves	6	Book: Hui Feng Sao Ye (B-tier moves)	0
+B_FeiXianJianJue_Moves	6	Book: Fei Xian Jian Jue (B-tier moves)	0
+B_QingChengHuaXuanJian_Moves	6	Book: Qing Cheng Hua Xuan Jian (B-tier moves)	0
+B_ZhuiYueLiuXing_Moves	6	Book: Zhui Yue Liu Xing (B-tier moves)	0
+B_GouHunShePo_Moves	6	Book: Gou Hun She Po (B-tier moves)	0
+B_ZhuiHunDuoMing_Moves	6	Book: Zhui Hun Duo Ming (B-tier moves)	0
+S_ChuanYunJian_Moves	6	Book: Chuan Yun Jian (S-tier moves)	0
+S_PoYueJian_Moves	6	Book: Po Yue Jian (S-tier moves)	0
+S_LuoYanJian_Moves	6	Book: Luo Yan Jian (S-tier moves)	0
+A_QingRenJian_Moves	6	Book: Qing Ren Jian (A-tier moves)	0
+A_BaFangCangDaoShi_Moves	6	Book: Ba Fang Cang Dao Shi (A-tier moves)	0
+S_XiaoLiFeiDao_Moves	6	Book: Xiao Li Fei Dao (S-tier moves)	0
+A_LiHuaDianXue_Moves	6	Book: Li Hua Dian Xue (A-tier moves)	0
+A_BaiHongGuanRi_Moves	6	Book: Bai Hong Guan Ri (A-tier moves)	0
+S_JianErShiSan_Moves	6	Book: Jian Er Shi San (S-tier moves)	0
+S_BingFengSanChi_Moves	6	Book: Bing Feng San Chi (S-tier moves)	0
+A_TaYueLiuXiang_Light	6	Book: A Ta Yue Liu Xiang Light	0
+A_TianLuoBu_Light	6	Book: A Tian Luo Bu Light	0
+A_ShenXingBaiBian_Light	6	Book: A Shen Xing Bai Bian Light	0
+A_LingBoWeiBu_Light	6	Book: A Ling Bo Wei Bu Light	0
+S_HaMaGong_Moves	6	Book: Ha Ma Gong (S-tier moves)	0
+S_HanBingShenZhang_Moves	6	Book: Han Bing Shen Zhang (S-tier moves)	0
+S_BingPoShenJian_Moves	6	Book: Bing Po Shen Jian (S-tier moves)	0
+S_ShaXinChengFen_Moves	6	Book: Sha Xin Cheng Fen (S-tier moves)	0
+S_LieYanFenCheng_Moves	6	Book: Lie Yan Fen Cheng (S-tier moves)	0
+S_ShiHouGong_Moves	6	Book: Shi Hou Gong (S-tier moves)	0
+S_NaYun_Moves	6	Book: Na Yun (S-tier moves)	0
+S_BaoCan_Moves	6	Book: Bao Can (S-tier moves)	0
+S_PiKang_Moves	6	Book: Pi Kang (S-tier moves)	0
+S_HuanJianJue_Moves	6	Book: Huan Jian Jue (S-tier moves)	0
+B_HuiHunSuo_Moves	6	Book: Hui Hun Suo (B-tier moves)	0
+A_QianKunYiZhi_Moves	6	Book: Qian Kun Yi Zhi (A-tier moves)	0
+A_ShenLongTuHuo_Moves	6	Book: Shen Long Tu Huo (A-tier moves)	0
+A_LianSuoZhuiHun_Moves	6	Book: Lian Suo Zhui Hun (A-tier moves)	0
+A_PiLiDiYan_Moves	6	Book: Pi Li Di Yan (A-tier moves)	0
+S_BiHaiChaoSheng_Moves	6	Book: Bi Hai Chao Sheng (S-tier moves)	0
+S_ZuoYouHuBo_Moves	6	Book: Zuo You Hu Bo (S-tier moves)	0
+S_ChenLeiDiYu_Moves	6	Book: Chen Lei Di Yu (S-tier moves)	0
+NewRow	6	Book: New Row	0
+NewRow_0	6	Book: New Row 0	0
+BM_S_BangDaShuangQuan	6	Book: BM S Bang Da Shuang Quan	0
+BM_S_BoGouChaoTian	6	Book: BM S Bo Gou Chao Tian	0
+BM_S_TianXiaWuGou	6	Book: BM S Tian Xia Wu Gou	0
+BM_A_JianLongZaiTian	6	Book: BM A Jian Long Zai Tian	0
+BM_A_ZhenJingBaiLi	6	Book: BM A Zhen Jing Bai Li	0
+BM_A_FeiLongZaiTian	6	Book: BM A Fei Long Zai Tian	0
+BM_B_TieSuoHengJiang	6	Book: BM B Tie Suo Heng Jiang	0
+BM_B_TongChuiZhongJi	6	Book: BM B Tong Chui Zhong Ji	0
+BM_B_TaiShanYaDing	6	Book: BM B Tai Shan Ya Ding	0
+BM_S_DuanYuFenJin	6	Book: BM S Duan Yu Fen Jin	0
+BM_S_SanFenShenZhi	6	Book: BM S San Fen Shen Zhi	0
+BM_S_GuiYuanYiJi	6	Book: BM S Gui Yuan Yi Ji	0
+BM_A_LiuYunWuDing	6	Book: BM A Liu Yun Wu Ding	0
+BM_A_PiYunDaiYue	6	Book: BM A Pi Yun Dai Yue	0
+BM_A_SiTianPaiYun	6	Book: BM A Si Tian Pai Yun	0
+BM_B_BuFengZhuoYing	6	Book: BM B Bu Feng Zhuo Ying	0
+BM_B_FengZhongJingCao	6	Book: BM B Feng Zhong Jing Cao	0
+BM_B_ShenFengNuHao	6	Book: BM B Shen Feng Nu Hao	0
+BM_S_LiHuaChuZhan	6	Book: BM S Li Hua Chu Zhan	0
+BM_S_YuDaFeiHua	6	Book: BM S Yu Da Fei Hua	0
+BM_S_BaoYuQingCheng	6	Book: BM S Bao Yu Qing Cheng	0
+BM_A_ManTianXing	6	Book: BM A Man Tian Xing	0
+BM_A_LiuXingZhuYue	6	Book: BM A Liu Xing Zhu Yue	0
+BM_A_ZhuiHunDuoMing	6	Book: BM A Zhui Hun Duo Ming	0
+BM_B_DuMangCi	6	Book: BM B Du Mang Ci	0
+BM_B_LianHuanDing	6	Book: BM B Lian Huan Ding	0
+BM_B_TouGuDa	6	Book: BM B Tou Gu Da	0
+BM_S_ZhuDuFuTi	6	Book: BM S Zhu Du Fu Ti	0
+BM_S_DuQiGongXin	6	Book: BM S Du Qi Gong Xin	0
+BM_S_WanDuGuiZong	6	Book: BM S Wan Du Gui Zong	0
+BM_A_SheChuDong	6	Book: BM A She Chu Dong	0
+BM_A_LingSheTuXin	6	Book: BM A Ling She Tu Xin	0
+BM_A_KuangSheLuanWu	6	Book: BM A Kuang She Luan Wu	0
+BM_B_FeiWuGou	6	Book: BM B Fei Wu Gou	0
+BM_B_DuGouLianHuan	6	Book: BM B Du Gou Lian Huan	0
+BM_B_BaiZuZhiJiang	6	Book: BM B Bai Zu Zhi Jiang	0
+BM_S_TanZhiJingLei	6	Book: BM S Tan Zhi Jing Lei	0
+BM_S_FeiHuaZhaiYe	6	Book: BM S Fei Hua Zhai Ye	0
+BM_S_CangHaiYiShengXiao	6	Book: BM S Cang Hai Yi Sheng Xiao	0
+BM_A_XiaoShiChengLong	6	Book: BM A Xiao Shi Cheng Long	0
+BM_A_ShanWaiQingYin	6	Book: BM A Shan Wai Qing Yin	0
+BM_A_FengQuChangMing	6	Book: BM A Feng Qu Chang Ming	0
+BM_B_LuoYingBinFen	6	Book: BM B Luo Ying Bin Fen	0
+BM_B_TaoLinFeiWu	6	Book: BM B Tao Lin Fei Wu	0
+BM_B_ShenJianFeiHua	6	Book: BM B Shen Jian Fei Hua	0
+BM_S_JianShengTaiJi	6	Book: BM S Jian Sheng Tai Ji	0
+BM_S_YinYangGeHunXiao	6	Book: BM S Yin Yang Ge Hun Xiao	0
+BM_S_ZhenWuQiJieZhen	6	Book: BM S Zhen Wu Qi Jie Zhen	0
+BM_A_RouFengFuLiu	6	Book: BM A Rou Feng Fu Liu	0
+BM_A_JianHuaQianSi	6	Book: BM A Jian Hua Qian Si	0
+BM_A_RaoZhiChanXin	6	Book: BM A Rao Zhi Chan Xin	0
+BM_B_TuiChuangWangYue	6	Book: BM B Tui Chuang Wang Yue	0
+BM_B_TieZhangKaiBei	6	Book: BM B Tie Zhang Kai Bei	0
+BM_B_ZhenShanJi	6	Book: BM B Zhen Shan Ji	0
+BM_S_FoGuangPuZhao	6	Book: BM S Fo Guang Pu Zhao	0
+BM_S_JinGangNuMu	6	Book: BM S Jin Gang Nu Mu	0
+BM_S_BoReJiangMo	6	Book: BM S Bo Re Jiang Mo	0
+BM_A_KuMuShengHuo	6	Book: BM A Ku Mu Sheng Huo	0
+BM_A_LieYanFenTian	6	Book: BM A Lie Yan Fen Tian	0
+BM_A_RanMuChengHui	6	Book: BM A Ran Mu Cheng Hui	0
+BM_B_LongZhuaShou	6	Book: BM B Long Zhua Shou	0
+BM_B_NianHuaZhi	6	Book: BM B Nian Hua Zhi	0
+BM_B_QinLongKongHe	6	Book: BM B Qin Long Kong He	0
+BM_S_JianZouPianFeng	6	Book: BM S Jian Zou Pian Feng	0
+BM_S_MieJueYiQie	6	Book: BM S Mie Jue Yi Qie	0
+BM_S_FoGuangJianYing	6	Book: BM S Fo Guang Jian Ying	0
+BM_A_LiangYiShengSiXiang	6	Book: BM A Liang Yi Sheng Si Xiang	0
+BM_A_XiangTaLianYing	6	Book: BM A Xiang Ta Lian Ying	0
+BM_A_WanXiangGuiYi	6	Book: BM A Wan Xiang Gui Yi	0
+BM_B_ChuanYunCi	6	Book: BM B Chuan Yun Ci	0
+BM_B_YanShuangFei	6	Book: BM B Yan Shuang Fei	0
+BM_B_ManTianXingYu	6	Book: BM B Man Tian Xing Yu	0
+BM_S_XianRenZhiLu	6	Book: BM S Xian Ren Zhi Lu	0
+BM_S_FeiXianDunYing	6	Book: BM S Fei Xian Dun Ying	0
+BM_S_DuoMingLianHuan	6	Book: BM S Duo Ming Lian Huan	0
+BM_A_ZiQiDongLai	6	Book: BM A Zi Qi Dong Lai	0
+BM_A_XiaGuangWanDao	6	Book: BM A Xia Guang Wan Dao	0
+BM_A_ZiXiaManTian	6	Book: BM A Zi Xia Man Tian	0
+BM_B_PiShiJi	6	Book: BM B Pi Shi Ji	0
+BM_B_PoYuQuan	6	Book: BM B Po Yu Quan	0
+BM_B_LuanShiChuanKong	6	Book: BM B Luan Shi Chuan Kong	0
+BM_S_BingHuoLiangChongTian	6	Book: BM S Bing Huo Liang Chong Tian	0
+BM_S_HunDunChuKai	6	Book: BM S Hun Dun Chu Kai	0
+BM_S_QianKunDaoZhuan	6	Book: BM S Qian Kun Dao Zhuan	0
+BM_A_PingShaLuoYan	6	Book: BM A Ping Sha Luo Yan	0
+BM_A_YanGuoBaMao	6	Book: BM A Yan Guo Ba Mao	0
+BM_A_BaiNiaoChaoFeng	6	Book: BM A Bai Niao Chao Feng	0
+BM_B_TaXueFeiTi	6	Book: BM B Ta Xue Fei Ti	0
+BM_B_LianHuanXuanFeng	6	Book: BM B Lian Huan Xuan Feng	0
+BM_B_BingShuangJianTa	6	Book: BM B Bing Shuang Jian Ta	0
+BM_S_JianTuBingMang	6	Book: BM S Jian Tu Bing Mang	0
+BM_S_AoXueLingShuang	6	Book: BM S Ao Xue Ling Shuang	0
+BM_S_TianShanJueJian	6	Book: BM S Tian Shan Jue Jian	0
+BM_A_XiuLuoQiXue	6	Book: BM A Xiu Luo Qi Xue	0
+BM_A_ShiShanXueHai	6	Book: BM A Shi Shan Xue Hai	0
+BM_A_XiuLuoJiangShi	6	Book: BM A Xiu Luo Jiang Shi	0
+BM_B_NingBingZhang	6	Book: BM B Ning Bing Zhang	0
+BM_B_SuiBingQuan	6	Book: BM B Sui Bing Quan	0
+BM_B_BingBaoZhenJi	6	Book: BM B Bing Bao Zhen Ji	0
+BM_S_JieLiDaLi	6	Book: BM S Jie Li Da Li	0
+BM_S_QianKunNiuZhuan	6	Book: BM S Qian Kun Niu Zhuan	0
+BM_S_NuoYiWanWu	6	Book: BM S Nuo Yi Wan Wu	0
+BM_A_ShengHuoChuRan	6	Book: BM A Sheng Huo Chu Ran	0
+BM_A_LieYanHuiXuan	6	Book: BM A Lie Yan Hui Xuan	0
+BM_A_ShengHuoLiaoYuan	6	Book: BM A Sheng Huo Liao Yuan	0
+BM_B_FengHuoLianTian	6	Book: BM B Feng Huo Lian Tian	0
+BM_B_SaoDangQunMo	6	Book: BM B Sao Dang Qun Mo	0
+BM_B_XingHuoLiaoYuan	6	Book: BM B Xing Huo Liao Yuan	0
+BM_S_KunPengTunHai	6	Book: BM S Kun Peng Tun Hai	0
+BM_S_WuXiangJieZhi	6	Book: BM S Wu Xiang Jie Zhi	0
+BM_S_BeiMingQiChang	6	Book: BM S Bei Ming Qi Chang	0
+BM_A_QuZhiRuYi	6	Book: BM A Qu Zhi Ru Yi	0
+BM_A_ChangHongGuanRi	6	Book: BM A Chang Hong Guan Ri	0
+BM_A_HongGuangWanDao	6	Book: BM A Hong Guang Wan Dao	0
+BM_B_ChengFengPoLang	6	Book: BM B Cheng Feng Po Lang	0
+BM_B_FuYaoZhiShang	6	Book: BM B Fu Yao Zhi Shang	0
+BM_B_XiaoYaoZiZai	6	Book: BM B Xiao Yao Zi Zai	0
+BM_S_BingQingYuJie	6	Book: BM S Bing Qing Yu Jie	0
+BM_S_ShuangJianHeBi	6	Book: BM S Shuang Jian He Bi	0
+BM_S_AnRanXiaoHun	6	Book: BM S An Ran Xiao Hun	0
+BM_A_ZhangYingChongChong	6	Book: BM A Zhang Ying Chong Chong	0
+BM_A_TianLuoDiWang	6	Book: BM A Tian Luo Di Wang	0
+BM_A_LveYingQinFeng	6	Book: BM A Lve Ying Qin Feng	0
+BM_B_LingSheChuDong	6	Book: BM B Ling She Chu Dong	0
+BM_B_LingYinDuoPo	6	Book: BM B Ling Yin Duo Po	0
+BM_B_YinLongKuangWu	6	Book: BM B Yin Long Kuang Wu	0
+BM_S_JinFengZhan	6	Book: BM S Jin Feng Zhan	0
+BM_S_LieHuoJian	6	Book: BM S Lie Huo Jian	0
+BM_S_WuXingGuiYi	6	Book: BM S Wu Xing Gui Yi	0
+BM_A_DianXueJieMai	6	Book: BM A Dian Xue Jie Mai	0
+BM_A_TieHuaYinGou	6	Book: BM A Tie Hua Yin Gou	0
+BM_A_ShengSiLiPan	6	Book: BM A Sheng Si Li Pan	0
+BM_B_FeiTuoZaDi	6	Book: BM B Fei Tuo Za Di	0
+BM_B_LiuXingGanYue	6	Book: BM B Liu Xing Gan Yue	0
+BM_B_SuoLianHengJiang	6	Book: BM B Suo Lian Heng Jiang	0
+BM_S_YouYingYiShan	6	Book: BM S You Ying Yi Shan	0
+BM_S_GuiMeiWuXing	6	Book: BM S Gui Mei Wu Xing	0
+BM_S_BiXieJueSha	6	Book: BM S Bi Xie Jue Sha	0
+BM_A_DuZhenManTian	6	Book: BM A Du Zhen Man Tian	0
+BM_A_HeiXueBaoFa	6	Book: BM A Hei Xue Bao Fa	0
+BM_A_FuGuShiXin	6	Book: BM A Fu Gu Shi Xin	0
+BM_B_XianYueZhan	6	Book: BM B Xian Yue Zhan	0
+BM_B_JiaoYangLieYan	6	Book: BM B Jiao Yang Lie Yan	0
+BM_B_RiYueTongHui	6	Book: BM B Ri Yue Tong Hui	0
+BM_S_XiaoLiFeiDao	6	Book: BM S Xiao Li Fei Dao	0
+BM_S_TianWaiFeiXian	6	Book: BM S Tian Wai Fei Xian	0
+BM_S_ShenDaoZhan	6	Book: BM S Shen Dao Zhan	0
+BM_S_LingXiYiZhi	6	Book: BM S Ling Xi Yi Zhi	0
+BM_S_HaMaGong	6	Book: BM S Ha Ma Gong	0
+BM_S_LiuMaiJianQi	6	Book: BM S Liu Mai Jian Qi	0
+BM_S_DuoMingShiWuJian	6	Book: BM S Duo Ming Shi Wu Jian	0
+BM_S_DouZhuanXingYi	6	Book: BM S Dou Zhuan Xing Yi	0
+BM_S_KongQueLing	6	Book: BM S Kong Que Ling	0
+BM_S_XiangLongYiJi	6	Book: BM S Xiang Long Yi Ji	0
+BM_A_ShiZiHou	6	Book: BM A Shi Zi Hou	0
+BM_A_HuJiaKuaiDao	6	Book: BM A Hu Jia Kuai Dao	0
+BM_A_XueDaoZhan	6	Book: BM A Xue Dao Zhan	0
+BM_A_LianChengJianFa	6	Book: BM A Lian Cheng Jian Fa	0
+BM_A_HuanYinZhi	6	Book: BM A Huan Yin Zhi	0
+BM_A_HanBingMianZhang	6	Book: BM A Han Bing Mian Zhang	0
+BM_A_LongXiangYiJi	6	Book: BM A Long Xiang Yi Ji	0
+BM_A_ManTianHuaYuSaJinQian	6	Book: BM A Man Tian Hua Yu Sa Jin Qian	0
+BM_A_TieShaZhang	6	Book: BM A Tie Sha Zhang	0
+BM_A_ShenXingBianBai	6	Book: BM A Shen Xing Bian Bai	0
+BM_B_WuHuDuanMenDao	6	Book: BM B Wu Hu Duan Men Dao	0
+BM_B_TaiZuChangQuan	6	Book: BM B Tai Zu Chang Quan	0
+BM_B_TieBuShan	6	Book: BM B Tie Bu Shan	0
+BM_B_YanZiSanChaoShui	6	Book: BM B Yan Zi San Chao Shui	0
+BM_B_BaGuaDaoFa	6	Book: BM B Ba Gua Dao Fa	0
+BM_B_YuanYangLianHuanTui	6	Book: BM B Yuan Yang Lian Huan Tui	0
+BM_B_ChuanYunJian	6	Book: BM B Chuan Yun Jian	0
+BM_B_SaoTangTui	6	Book: BM B Sao Tang Tui	0
+BM_B_FengMoZhangFa	6	Book: BM B Feng Mo Zhang Fa	0
+BM_B_ShuaiBeiShou	6	Book: BM B Shuai Bei Shou	0
+A_QingGong_FuBenUsed_01	6	Book: A Qing Gong Fu Ben Used 01	0
+B_HunYuanGong_Internal	6	Book: Hun Yuan Gong (B-tier internal)	0
+C_TieBuShan_Internal	6	Book: Tie Bu Shan (C-tier internal)	0
+C_GuiXiGong_Internal	6	Book: Gui Xi Gong (C-tier internal)	0
+C_QiLinBi_Internal	6	Book: Qi Lin Bi (C-tier internal)	0
+C_CaoShangFei_Internal	6	Book: Cao Shang Fei (C-tier internal)	0
+B_ShenZhaoJing_Internal	6	Book: Shen Zhao Jing (B-tier internal)	0
+B_MoHeWuLiang_Internal	6	Book: Mo He Wu Liang (B-tier internal)	0
+B_ManTianHuaYu_Internal	6	Book: Man Tian Hua Yu (B-tier internal)	0
+B_JiaYiShenGong_Internal	6	Book: Jia Yi Shen Gong (B-tier internal)	0
+B_LongXingMoQiao_Internal	6	Book: Long Xing Mo Qiao (B-tier internal)	0
+B_XiaoWuXiangGong_Internal	6	Book: Xiao Wu Xiang Gong (B-tier internal)	0
+A_XianTianGong_Internal	6	Book: Xian Tian Gong (A-tier internal)	0
+A_XiXingDaFa_Internal	6	Book: Xi Xing Da Fa (A-tier internal)	0
+A_SheHunJing_Internal	6	Book: She Hun Jing (A-tier internal)	0
+A_YinXueMoGong_Internal	6	Book: Yin Xue Mo Gong (A-tier internal)	0
+A_ChuanYunPoKong_Internal	6	Book: Chuan Yun Po Kong (A-tier internal)	0
+A_ShenJiHuoLong_Internal	6	Book: Shen Ji Huo Long (A-tier internal)	0
+S_BuSiYinFa_Internal	6	Book: Bu Si Yin Fa (S-tier internal)	0
+S_DaoXinZhongMo_Internal	6	Book: Dao Xin Zhong Mo (S-tier internal)	0
+S_TaiQingShenYan_Internal	6	Book: Tai Qing Shen Yan (S-tier internal)	0
+S_HuanRiDaFa_Internal	6	Book: Huan Ri Da Fa (S-tier internal)	0
+BM_B_GaoShanLiuShui	6	Book: BM B Gao Shan Liu Shui	0
+BM_A_YangChunBaiXue	6	Book: BM A Yang Chun Bai Xue	0
+BM_B_MeiHuaSanNong	6	Book: BM B Mei Hua San Nong	0
+BM_B_QingFengXuLai	6	Book: BM B Qing Feng Xu Lai	0
+BM_B_ChunJiangHuaYue	6	Book: BM B Chun Jiang Hua Yue	0
+BM_A_YunShuiChanXin	6	Book: BM A Yun Shui Chan Xin	0
+BM_B_FeiPuLiuQuan	6	Book: BM B Fei Pu Liu Quan	0
+BM_B_ShuYingHengXie	6	Book: BM B Shu Ying Heng Xie	0
+BM_B_LuoMuXiaoXiao	6	Book: BM B Luo Mu Xiao Xiao	0
+BM_A_YuHuBingXin	6	Book: BM A Yu Hu Bing Xin	0
+BM_B_CangLangZhuoYing	6	Book: BM B Cang Lang Zhuo Ying	0
+BM_B_HuiFengFuLiu	6	Book: BM B Hui Feng Fu Liu	0
+BM_S_TianNvSanHua	6	Book: BM S Tian Nv San Hua	0
+BM_A_WanXiangGengXin	6	Book: BM A Wan Xiang Geng Xin	0
+BM_S_HaiNaBaiChuan	6	Book: BM S Hai Na Bai Chuan	0
+BM_B_BuDongRuShan	6	Book: BM B Bu Dong Ru Shan	0
+BM_A_GuRuoJinTang	6	Book: BM A Gu Ruo Jin Tang	0
+BM_B_TongQiangTieBi	6	Book: BM B Tong Qiang Tie Bi	0
+BM_B_BaoYuanShouYi	6	Book: BM B Bao Yuan Shou Yi	0
+BM_A_YunChuiHaiLi	6	Book: BM A Yun Chui Hai Li	0
+BM_A_LiangYiHuShen	6	Book: BM A Liang Yi Hu Shen	0
+BM_B_TianGangBeiDou	6	Book: BM B Tian Gang Bei Dou	0
+BM_S_JinGangFuMo	6	Book: BM S Jin Gang Fu Mo	0
+BM_S_ZhouTianXingDou	6	Book: BM S Zhou Tian Xing Dou	0
+BM_S_QianKunJieFa	6	Book: BM S Qian Kun Jie Fa	0
+BM_S_QinLongZhuoHu	6	Book: BM S Qin Long Zhuo Hu	0
+BM_B_ChangHeLuoRi	6	Book: BM B Chang He Luo Ri	0
+BM_A_FengJiangDuanLiu	6	Book: BM A Feng Jiang Duan Liu	0
+BM_B_FengJuanCanYun	6	Book: BM B Feng Juan Can Yun	0
+BM_A_BaFangZhenSha	6	Book: BM A Ba Fang Zhen Sha	0
+Blueprint_10014	6	Book: Blueprint 10014	0
+Blueprint_10023	6	Book: Blueprint 10023	0
+Blueprint_10012	6	Book: Blueprint 10012	0
+Blueprint_10029	6	Book: Blueprint 10029	0
+Blueprint_10019	6	Book: Blueprint 10019	0
+Blueprint_10035	6	Book: Blueprint 10035	0
+Blueprint_10028	6	Book: Blueprint 10028	0
+Blueprint_10033	6	Book: Blueprint 10033	0
+Blueprint_10030	6	Book: Blueprint 10030	0
+Blueprint_10032	6	Book: Blueprint 10032	0
+Blueprint_10025	6	Book: Blueprint 10025	0
+Blueprint_10031	6	Book: Blueprint 10031	0
+Blueprint_10034	6	Book: Blueprint 10034	0
+Blueprint_10015	6	Book: Blueprint 10015	0
+Blueprint_10024	6	Book: Blueprint 10024	0

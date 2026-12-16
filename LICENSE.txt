@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 the author of "Eastern Era Console Mods"
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Additionally, and just to be completely clear: the author is not responsible
+for corrupted saves, lost disciples, angry sect elders, game crashes, burnt-out
+SSDs, or a fire in the room where the PC running this mod is located.
+Use at your own risk. Keep a fire extinguisher and a save backup nearby.
+
+---------------------------------------------------------------------
+
+Лицензия MIT (неофициальный перевод, юридическую силу имеет английский текст выше)
+
+Программа предоставляется «КАК ЕСТЬ» (AS IS), без каких-либо гарантий.
+Её можно свободно использовать, копировать, изменять и распространять
+при условии сохранения этого уведомления.
+
+Автор не несёт ответственности за испорченные сохранения, погибших учеников,
+недовольных старейшин секты, вылеты игры, сгоревшие SSD, а также за пожар
+в помещении, где находится ПК, на котором запускают данный мод.
+Используйте на свой страх и риск. Держите рядом огнетушитель и резервную копию сейвов.
