@@ -30,7 +30,7 @@ Everything is controlled by commands in the game console (`~`). No hotkeys.
 | `items` | список предметов секты с количеством |
 | `give <ID или часть названия> [кол-во=20]` | ресурсы — в рюкзак ученика, книги и снаряжение — на почту. Пример: `give 10106 800` (медная руда) |
 
-ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt` (тип 1 — ресурс, 4 — снаряжение, 6 — книга).
+ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt` (тип 1 — ресурс, 4 — снаряжение, 6 — книга). Этого файла нет ни в игре, ни в UE4SS: он собран из таблиц данных игры версии 1.3.8 и идёт только в этом репозитории. Без него `give` работает только по точному ID. После обновления игры ID могут измениться.
 
 ### QiMod — развитие персонажа
 | Команда | Что делает |
@@ -80,7 +80,7 @@ MIT, «как есть» (AS IS) — см. [LICENSE.txt](LICENSE.txt). Авто�
 
 ### Commands
 - **ImmortalSect:** `immortal on|off|status` — own disciples cannot die (sparring included).
-- **SectResources:** `items`; `give <ID|part of name> [count=20]` — resources go to a backpack, books/equipment to the post. IDs: `SectResources\item_catalog.txt`.
+- **SectResources:** `items`; `give <ID|part of name> [count=20]` — resources go to a backpack, books/equipment to the post. IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
 - **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money).
 
