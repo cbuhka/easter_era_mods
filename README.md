@@ -22,7 +22,7 @@ Everything is controlled by commands in the game console (`~`). No hotkeys.
 ### ImmortalSect — бессмертие
 | Команда | Что делает |
 |---|---|
-| `immortal on` / `off` / `status` | свои ученики не умирают (и в спарринге) |
+| `immortal on` / `off` / `status` | свои ученики не умирают (и в спарринге, и на соревнованиях) |
 
 ### SectResources — предметы
 | Команда | Что делает |
@@ -106,7 +106,7 @@ MIT, «как есть» (AS IS) — см. [LICENSE.txt](LICENSE.txt). Авто�
 > Avoid huge values (hundreds of thousands and more) — the game may crash.
 
 ### Commands
-- **ImmortalSect:** `immortal on|off|status` — own disciples cannot die (sparring included).
+- **ImmortalSect:** `immortal on|off|status` — own disciples cannot die (sparring and tournaments included).
 - **SectResources:** `items`; `give <ID|part of name> [count=20]` — resources go to a backpack, books/equipment to the post (or to your own trading area, if you have one). IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
 - **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22), `needs [on|off]` (fullness, rest, relaxation, insight, happiness).
