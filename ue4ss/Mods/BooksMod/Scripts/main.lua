@@ -1,7 +1,7 @@
 -- BooksMod: martial art books by tier, console only (open the game console with ~)
---   books <S|A|B|C> [n=30] [internal|moves]
+--   books <S|A|B|C> [n=1] [internal|moves]
 --        send every book of that tier (n copies each) to the post
---        e.g.  books S            all 66 S-tier books, 30 each
+--        e.g.  books S            all 66 S-tier books, 1 each (more is useless, one copy is enough)
 --              books S 5 internal only S-tier internal techniques, 5 each
 --   booksdel <S|A|B|C|ID> <n> [internal|moves]
 --        remove n copies of each book of that tier (or of one book ID) from the sect
@@ -40,10 +40,10 @@ end
 RegisterConsoleCommandHandler("books", function(FullCommand, Parameters, Ar)
     local tier = string.upper(Parameters[1] or "")
     if not tier:match("^[SABC]$") then
-        Out(Ar, "usage: books <S|A|B|C> [count=30] [internal|moves]")
+        Out(Ar, "usage: books <S|A|B|C> [count=1] [internal|moves]")
         return true
     end
-    local count = tonumber(Parameters[2] or "") or 30
+    local count = tonumber(Parameters[2] or "") or 1
     if count < 1 then count = 1 elseif count > 99 then count = 99 end
     local kind = Parameters[3] and string.lower(Parameters[3]) or nil
     if kind and kind ~= "internal" and kind ~= "moves" then kind = nil end
