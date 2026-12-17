@@ -60,6 +60,8 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 |---|---|
 | `books <S\|A\|B\|C> [кол-во=30] [internal\|moves]` | отправить на почту все книги ранга (по кол-ву каждой); `internal` — только внутренние техники, `moves` — только приёмы |
 
+| `booksdel <S\|A\|B\|C\|ID книги> <кол-во> [internal\|moves]` | убрать из секты по кол-ву каждой книги ранга (или одной книги по ID) |
+
 Пример: `books S 1` — по одной всех 66 книг ранга S. Нужен `SectResources\item_catalog.txt`.
 
 ### WorkMod — рабочие статы (центральный столбец трейнера)
@@ -108,7 +110,7 @@ MIT, «как есть» (AS IS) — см. [LICENSE.txt](LICENSE.txt). Авто�
 - **SectResources:** `items`; `give <ID|part of name> [count=20]` — resources go to a backpack, books/equipment to the post. IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
 - **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22), `needs [on|off]` (fullness, rest, relaxation, insight, happiness).
-- **BooksMod:** `books <S|A|B|C> [count=30] [internal|moves]` — every martial art book of that tier to the post (needs `SectResources\item_catalog.txt`).
+- **BooksMod:** `books <S|A|B|C> [count=30] [internal|moves]` — every martial art book of that tier to the post; `booksdel <S|A|B|C|book ID> <count> [internal|moves]` removes copies (needs `SectResources\item_catalog.txt`).
 - **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on <N>|off`, `work reset`.
 - **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money).
 
