@@ -55,6 +55,16 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 | `needs` | один раз заполнить сытость, отдых, развлечение, озарение и настроение |
 | `needs on` / `off` | держать их на максимуме (раз в 5 с); настроение держится только так — игра его быстро пересчитывает |
 
+### WorkMod — рабочие статы (центральный столбец трейнера)
+| Команда | Что делает |
+|---|---|
+| `work [#номер или имя]` | показать скорости, бонусы и шансы работ |
+| `work <N> [#номер или имя]` | поднять все рабочие статы до N (скорости в %, напр. 999 = 999%); бонусы выхода не выше 999 |
+| `work on <N>` / `work off` | держать статы не ниже N (раз в 5 с) |
+| `work reset` | вернуть значения, бывшие до изменений (в пределах текущего запуска игры) |
+
+Стройка, добыча, готовка, разделка, ремесло, ферма, лечение, хирургия, эликсиры, варка, плавка, исследования, чтение, животные, искусство, ремонт, разборка, переговоры, торг, общение. Токсичность готовки не трогается.
+
 ### CoinMod — деньги, город, секта
 | Команда | Что делает |
 |---|---|
@@ -91,6 +101,7 @@ MIT, «как есть» (AS IS) — см. [LICENSE.txt](LICENSE.txt). Авто�
 - **SectResources:** `items`; `give <ID|part of name> [count=20]` — resources go to a backpack, books/equipment to the post. IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
 - **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22), `needs [on|off]` (fullness, rest, relaxation, insight, happiness).
+- **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on <N>|off`, `work reset`.
 - **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money).
 
 ### License
