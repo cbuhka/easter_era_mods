@@ -7,7 +7,7 @@
 --                              (only for changes made since the game was started)
 -- Numbers from 'qiinfo list' (QiMod) work here as #n.
 -- Cooking toxicity is never raised (higher = worse).
--- Bonus output stats are capped at 999, so 'work 9999' matches the FLiNG trainer.
+-- Bonus output stats are capped at 999 (higher values are not needed).
 
 local function Out(Ar, msg)
     if Ar then pcall(function() Ar:Log(msg) end) end
@@ -100,7 +100,7 @@ end
 -- originals[charName][attribute] = BaseValue before the first change
 local Originals = {}
 
--- bonus output stats stay at most 999 (as the FLiNG trainer does)
+-- bonus output stats stay at most 999
 local BONUS_CAP = 999
 local function IsBonus(name) return string.find(name, "Bonus", 1, true) ~= nil end
 
