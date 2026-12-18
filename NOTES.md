@@ -61,4 +61,5 @@
 ## 18.12 — покрытие трейнера FLiNG
 - Не нужно делать: No Injury, Fast Heal Injuries, Infinite Health (покрывает `immortal`); Items Won't Decrease, Shelf Life (покрывает `give` — выдать новые); скорость игры (не нужна).
 - Центральный столбец — `work`, правый — `skills 20`, левый — immortal / qimax / qifill / artauto / fcoin / rep / give.
-- Осталось: `needs` (не держится), XpMod (не проверен), разделение модов (клан / город / личное), в конце — «морда» (GUI).
+- Осталось: `needs` (не держится), разделение модов (клан / город / личное), в конце — «морда» (GUI).
+- XpMod удалён: множитель опыта не нужен — есть artauto/artfill/skills (сразу максимум).
