@@ -62,15 +62,16 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 | `booksdel <тип> <ранги> <кол-во>` | убрать из секты по кол-ву каждой такой книги |
 | `booksdel <ID книги> <кол-во>` | убрать одну книгу |
 
-Типы: `internal` (внутренние техники), `moves` (приёмы), `passive` (пассивки), `light` (лёгкость шага), `skill` (книги навыков), `all` (все). Ранги: `s a b c`, можно несколько.
+Типы: `internal` (внутренние техники), `moves` (приёмы), `passive` (пассивки), `light` (лёгкость шага), `skill` (книги навыков), `all` (все). Ранг: `s`, `a`, `b` или `c`; количество — последним числом (по умолчанию 1). Можно указать и несколько рангов сразу: `books moves s a`.
 
 | Пример | Книг |
 |---|---|
 | `books internal s` / `a` / `b` / `c` | 16 / 12 / 8 / 9 |
-| `books moves s a b c` | 99 |
-| `books passive a b c` | 5 |
-| `books light a b c` | 4 |
+| `books moves s` / `a` / `b` / `c` | 50 / 22 / 23 / 4 |
+| `books passive a` / `b` / `c` | 1 / 1 / 3 |
+| `books light a` | 4 |
 | `books skill b` | 52 |
+| `books internal s 2` | 16 книг по 2 штуки |
 
 Больше одной книги каждого вида не нужно — используется всё равно одна. Старый вариант `books S [кол-во] [internal|moves]` тоже работает. Список книг берётся из `SectResources\item_catalog.txt` — он уже лежит в этом репозитории.
 
@@ -121,7 +122,7 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 - **SectResources:** `items`; `give <ID|part of name> [count=20]` — resources go to a backpack, books/equipment to the post (or to your own trading area, if you have one). IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
 - **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22). *In progress (not working yet):* `needs [on|off]` — needs (rest, fullness, etc.) are not kept in game.
-- **BooksMod:** `books <internal|moves|passive|light|skill|all> <s a b c> [count=1]` — every book of that type and tiers to the post (or your own trading area), e.g. `books internal s`, `books moves s a b c`, `books skill b`; `booksdel <type> <tiers> <count>` or `booksdel <book ID> <count>` removes copies. One copy per book is enough. Uses `SectResources\item_catalog.txt` (ships with this repository).
+- **BooksMod:** `books <internal|moves|passive|light|skill|all> <s a b c> [count=1]` — every book of that type and tiers to the post (or your own trading area), e.g. `books internal s`, `books moves a 2`, `books skill b`; `booksdel <type> <tiers> <count>` or `booksdel <book ID> <count>` removes copies. One copy per book is enough. Uses `SectResources\item_catalog.txt` (ships with this repository).
 - **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on <N>|off`, `work reset`.
 - **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money).
 
