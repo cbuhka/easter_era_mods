@@ -62,7 +62,7 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 
 | `booksdel <S\|A\|B\|C\|ID книги> <кол-во> [internal\|moves]` | убрать из секты по кол-ву каждой книги ранга (или одной книги по ID) |
 
-Пример: `books S 1` — по одной всех 66 книг ранга S. Нужен `SectResources\item_catalog.txt`.
+Пример: `books S 1` — по одной всех 66 книг ранга S. Список книг берётся из `SectResources\item_catalog.txt` — он уже лежит в этом репозитории и ставится вместе с папкой `ue4ss`, отдельно ничего вытаскивать не нужно.
 
 ### WorkMod — рабочие статы (центральный столбец трейнера)
 | Команда | Что делает |
@@ -110,7 +110,7 @@ MIT, «как есть» (AS IS) — см. [LICENSE.txt](LICENSE.txt). Авто�
 - **SectResources:** `items`; `give <ID|part of name> [count=20]` — resources go to a backpack, books/equipment to the post (or to your own trading area, if you have one). IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
 - **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22). *In progress (not working yet):* `needs [on|off]` — needs (rest, fullness, etc.) are not kept in game.
-- **BooksMod:** `books <S|A|B|C> [count=1] [internal|moves]` — every martial art book of that tier to the post (or your own trading area); `booksdel <S|A|B|C|book ID> <count> [internal|moves]` removes copies (needs `SectResources\item_catalog.txt`).
+- **BooksMod:** `books <S|A|B|C> [count=1] [internal|moves]` — every martial art book of that tier to the post (or your own trading area); `booksdel <S|A|B|C|book ID> <count> [internal|moves]` removes copies (uses `SectResources\item_catalog.txt`, which ships with this repository — nothing to extract).
 - **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on <N>|off`, `work reset`.
 - **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money).
 
