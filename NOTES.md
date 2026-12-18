@@ -57,3 +57,8 @@
    Проверка: `fcoin`, `fcoin 10000`, снова открыть Bazaar. Учесть: Construction 3/3 — может, просто нет места.
 2. Разбор трейнера на 1.2 (сигнатура FLiNG сохранена в чате).
 3. Публикация: архив `EasternEra_ConsoleMods.zip` устарел (нет CoinMod, artauto и т.д.) — пересобрать.
+
+## 18.12 — покрытие трейнера FLiNG
+- Не нужно делать: No Injury, Fast Heal Injuries, Infinite Health (покрывает `immortal`); Items Won't Decrease, Shelf Life (покрывает `give` — выдать новые); скорость игры (не нужна).
+- Центральный столбец — `work`, правый — `skills 20`, левый — immortal / qimax / qifill / artauto / fcoin / rep / give.
+- Осталось: `needs` (не держится), XpMod (не проверен), разделение модов (клан / город / личное), в конце — «морда» (GUI).
