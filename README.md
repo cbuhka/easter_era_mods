@@ -25,7 +25,7 @@ Everything is controlled by commands in the game console (`~`). No hotkeys.
 | Команда | Что делает |
 |---|---|
 | `items` | список предметов секты с количеством |
-| `give <ID или часть названия> [кол-во=20]` | ресурсы — в рюкзак ученика, книги и снаряжение — на почту или на свою торговую площадку, если она есть. Пример: `give 10106 800` (медная руда) |
+| `give <ID или часть названия> [кол-во=20] [имя ученика]` | всё приходит на почту или на свою торговую площадку, если она есть; с именем ученика ресурсы кладутся ему в рюкзак |
 
 ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt` (тип 1 — ресурс, 4 — снаряжение, 6 — книга). Этого файла нет ни в игре, ни в UE4SS: он собран из таблиц данных игры версии 1.3.8 и идёт только в этом репозитории. Без него `give` работает только по точному ID. После обновления игры ID могут измениться.
 
@@ -116,7 +116,7 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 
 ### Commands
 - **ImmortalSect:** `immortal on|off|status` — own disciples cannot die (sparring and tournaments included).
-- **SectResources:** `items`; `give <ID|part of name> [count=20]` — resources go to a backpack, books/equipment to the post (or to your own trading area, if you have one). IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
+- **SectResources:** `items`; `give <ID|part of name> [count=20] [disciple]` — everything arrives at the post (or your own trading area, if you have one); with a disciple name, resources go to that disciple's backpack. IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
 - **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22). *In progress (not working yet):* `needs [on|off]` — needs (rest, fullness, etc.) are not kept in game.
 - **BooksMod:** `books <internal|moves|passive|light|skill|all> <s a b c> [count=1]` — every book of that type and tiers to the post (or your own trading area), e.g. `books internal s`, `books moves a 2`, `books skill b`; `booksdel <type> <tiers> <count>` or `booksdel <book ID> <count>` removes copies. One copy per book is enough. Uses `SectResources\item_catalog.txt` (ships with this repository).

@@ -1,8 +1,9 @@
--- SectResources v7: console commands only (open the game console with ~)
+-- SectResources v8: console commands only (open the game console with ~)
 --   items                          list all items in the sect with total counts
 --   give <ID|part of name> [n=20] [disciple]
---                                  resources go to a disciple's backpack,
---                                  books and equipment arrive at the post
+--                                  everything arrives at the post (or your own trading
+--                                  area, if you have one); with a disciple name
+--                                  resources go to that disciple's backpack instead
 -- Output goes to the console only, nothing is written to UE4SS.log.
 
 local function Out(Ar, msg)
@@ -112,7 +113,8 @@ local function Give(Ar, items, count, who)
     local carrier, wd = nil, nil
     local okN, failed = 0, 0
     for _, it in ipairs(items) do
-        local bag = (it.type or 1) == 1
+        -- resources go to a backpack only when a disciple was named
+        local bag = (it.type or 1) == 1 and who ~= nil and who ~= ""
         if bag and not carrier then
             carrier = PickCarrier(who)
             if not carrier then Out(Ar, "no own character found - load a save first") return end
@@ -126,7 +128,7 @@ local function Give(Ar, items, count, who)
             if bag then
                 carrier:AddItemToBackpackByID(FName(it.id), count, true)
             else
-                wd:AddItemBySimpleData({ ID = FName(it.id), Type = it.type, Num = count, bRandomAttribute = false })
+                wd:AddItemBySimpleData({ ID = FName(it.id), Type = it.type or 1, Num = count, bRandomAttribute = false })
             end
         end)
         if ok then okN = okN + 1 else failed = failed + 1 end
