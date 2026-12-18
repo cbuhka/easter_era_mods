@@ -5,6 +5,9 @@ Everything is controlled by commands in the game console (`~`). No hotkeys.
 
 [Русский](#русский) · [English](#english)
 
+### Ответственность
+Всё «как есть». Автор не несёт ответственности ни за что, включая пожар в помещении, где стоит ПК с этим модом.
+
 ---
 
 ## Русский
@@ -110,3 +113,6 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 - **BooksMod:** `books <S|A|B|C> [count=1] [internal|moves]` — every martial art book of that tier to the post (or your own trading area); `booksdel <S|A|B|C|book ID> <count> [internal|moves]` removes copies (uses `SectResources\item_catalog.txt`, which ships with this repository — nothing to extract).
 - **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on <N>|off`, `work reset`.
 - **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money).
+
+### Disclaimer
+Everything is provided "as is". The author is not responsible for anything, including a fire in the room where the PC running this mod is located.
