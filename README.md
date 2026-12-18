@@ -16,9 +16,6 @@ Everything is controlled by commands in the game console (`~`). No hotkeys.
 4. Совет: в `ue4ss\Mods\mods.txt` поставьте `Keybinds : 0`.
 5. Запустите игру, загрузите сохранение, откройте консоль `~`.
 
-> Команды с числом **прибавляют** его (`rep 4500` при 460 = 4960). Точное значение ставят только варианты с `set`.
-> Не ставьте огромные значения (сотни тысяч и больше) — игра может падать.
-
 ### ImmortalSect — бессмертие
 | Команда | Что делает |
 |---|---|
@@ -96,6 +93,9 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 | `rep <N>` | добавить репутацию секты (нужна для повышения уровня секты) |
 | `pcoin [N \| set N]` | личные деньги персонажей (в интерфейсе не видны) |
 
+> Команды с числом **прибавляют** его (`rep 4500` при 460 = 4960). Точное значение ставят только варианты с `set`.
+> Не ставьте огромные значения (сотни тысяч и больше) — игра может падать.
+
 ### Удаление
 Удалите папки модов из `ue4ss\Mods` (или `dwmapi.dll`, чтобы отключить UE4SS целиком). Делайте резервные копии сохранений.
 
@@ -114,9 +114,6 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 4. Tip: set `Keybinds : 0` in `ue4ss\Mods\mods.txt`.
 5. Start the game, load a save, open the console with `~`.
 
-> Commands with a number **add** it (`rep 4500` at 460 = 4960). Only the `set` variants set an exact value.
-> Avoid huge values (hundreds of thousands and more) — the game may crash.
-
 ### Commands
 - **ImmortalSect:** `immortal on|off|status` — own disciples cannot die (sparring and tournaments included).
 - **SectResources:** `items`; `give <ID|part of name> [count=20]` — resources go to a backpack, books/equipment to the post (or to your own trading area, if you have one). IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
@@ -124,7 +121,7 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 - **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22). *In progress (not working yet):* `needs [on|off]` — needs (rest, fullness, etc.) are not kept in game.
 - **BooksMod:** `books <internal|moves|passive|light|skill|all> <s a b c> [count=1]` — every book of that type and tiers to the post (or your own trading area), e.g. `books internal s`, `books moves a 2`, `books skill b`; `booksdel <type> <tiers> <count>` or `booksdel <book ID> <count>` removes copies. One copy per book is enough. Uses `SectResources\item_catalog.txt` (ships with this repository).
 - **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on <N>|off`, `work reset`.
-- **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money).
+- **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money). Commands with a number **add** it (`rep 4500` at 460 = 4960). Only the `set` variants set an exact value. Avoid huge values (hundreds of thousands and more) — the game may crash.
 
 ### Disclaimer
 Everything is provided "as is". The author is not responsible for anything, including a fire in the room where the PC running this mod is located.
