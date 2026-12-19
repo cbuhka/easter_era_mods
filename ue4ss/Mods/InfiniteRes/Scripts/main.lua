@@ -6,6 +6,9 @@
 -- Only resources (type 1 in SectResources\item_catalog.txt) are kept.
 -- Spent amounts go back into an existing stack of the sect; if the whole stack is
 -- gone, the missing amount is sent to the post (or your own trading area).
+--   infres freeze on | off   (experimental) block resource spending right inside the game's
+--                   own functions, so nothing leaves the storage and nothing is mailed;
+--                   'infres status' shows how many spendings were seen / blocked
 -- New resources and bigger amounts (gathered, crafted, 'give') are picked up
 -- automatically: the kept amount only goes up, never down.
 
@@ -138,6 +141,66 @@ local function Tick()
     end
 end
 
+
+---------------------------------------------------------------------------
+-- freeze: block spending in the game's own functions
+---------------------------------------------------------------------------
+local Freeze = false
+local Hooked = false
+local Seen = {}       -- [function] = calls seen with a decrease
+local Blocked = {}    -- [function] = decreases blocked
+
+local function IsRes(id)
+    return Resources and id and Resources[id] == true
+end
+
+local function Count(t, k) t[k] = (t[k] or 0) + 1 end
+
+local function InstallHooks(Ar)
+    if Hooked then return end
+    local ok1 = pcall(function()
+        RegisterHook("/Script/EastRimWorld.InventoryItemInstance:ChangeItemCount", function(self, num, shelf)
+            pcall(function()
+                local n = num:get()
+                if n < 0 then
+                    local id = self:get().ItemId:ToString()
+                    if IsRes(id) then
+                        Count(Seen, "ChangeItemCount")
+                        if Freeze then num:set(0) Count(Blocked, "ChangeItemCount") end
+                    end
+                end
+            end)
+        end)
+    end)
+    local ok2 = pcall(function()
+        RegisterHook("/Script/EastRimWorld.InventoryManagerComponent:RemoveInventoryItemInstance", function(self, id, cnt)
+            pcall(function()
+                local name = id:get():ToString()
+                if IsRes(name) and cnt:get() > 0 then
+                    Count(Seen, "RemoveInventoryItemInstance")
+                    if Freeze then cnt:set(0) Count(Blocked, "RemoveInventoryItemInstance") end
+                end
+            end)
+        end)
+    end)
+    local ok3 = pcall(function()
+        RegisterHook("/Script/EastRimWorld.InventoryManagerComponent:ConsumeInventoryItemInstance", function(self, items, enough)
+            pcall(function() Count(Seen, "ConsumeInventoryItemInstance") end)
+        end)
+    end)
+    Hooked = true
+    Out(Ar, string.format("infres hooks: ChangeItemCount %s, RemoveInventoryItemInstance %s, ConsumeInventoryItemInstance %s",
+        ok1 and "ok" or "FAILED", ok2 and "ok" or "FAILED", ok3 and "ok" or "FAILED"))
+end
+
+local function HookReport()
+    local bits = {}
+    for _, f in ipairs({ "ChangeItemCount", "RemoveInventoryItemInstance", "ConsumeInventoryItemInstance" }) do
+        bits[#bits + 1] = string.format("%s seen %d blocked %d", f, Seen[f] or 0, Blocked[f] or 0)
+    end
+    return table.concat(bits, "; ")
+end
+
 LoopAsync(5000, function()
     if On and not Busy then
         Busy = true
@@ -156,6 +219,15 @@ RegisterConsoleCommandHandler("infres", function(FullCommand, Parameters, Ar)
         Out(Ar, "infres OFF")
         return true
     end
+    if cmd == "freeze" then
+        local arg = string.lower(Parameters[2] or "on")
+        if not LoadResources() then Out(Ar, "item_catalog.txt not found (SectResources)") return true end
+        InstallHooks(Ar)
+        Freeze = (arg ~= "off")
+        if Freeze then On = false end   -- no mailing while freezing
+        Out(Ar, "infres freeze " .. (Freeze and "ON (mail refill off)" or "OFF"))
+        return true
+    end
     if cmd == "on" then
         if not LoadResources() then Out(Ar, "item_catalog.txt not found (SectResources)") return true end
         local inv = PlayerInventory()
@@ -170,5 +242,6 @@ RegisterConsoleCommandHandler("infres", function(FullCommand, Parameters, Ar)
     for _, v in pairs(Pending) do pend = pend + v end
     Out(Ar, string.format("infres %s: %d kinds kept, %d put back into stacks, %d sent to the post (%d still on the way)",
         On and "ON" or "OFF", KeepCount, Restored, Mailed, pend))
+    if Hooked then Out(Ar, "freeze " .. (Freeze and "ON" or "OFF") .. ": " .. HookReport()) end
     return true
 end)
