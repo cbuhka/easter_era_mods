@@ -55,12 +55,11 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 ### InfiniteRes — ресурсы не тратятся
 | Команда | Что делает |
 |---|---|
-| `infres on` | запомнить, сколько каждого ресурса сейчас в секте, и держать это количество (раз в 5 с потраченное возвращается) |
-| `infres off` | выключить |
-| `infres status` | сколько видов держится, сколько возвращено |
 | `infres freeze on` / `off` | **основной режим:** ресурсы не тратятся (счётчик не падает), без почты. Строители по-прежнему носят материалы со склада — как Unlimited Item Use у Cheat Happens |
+| `infres on` / `infres off` | запасной режим: потраченное раз в 5 с возвращается через почту (или на свою торговую площадку), без повторов |
+| `infres status` | что включено, сколько возвращено / заблокировано |
 
-Потраченное возвращается через почту (или на свою торговую площадку), без повторов: пока отправленное не дошло, второй раз не шлётся. Новые ресурсы и выросшие количества (добыто, сделано, `give`) подхватываются сами: запомненный уровень только растёт.
+Для `infres on`: запоминается текущее количество ресурсов; новые ресурсы и выросшие количества (добыто, сделано, `give`) подхватываются сами — запомненный уровень только растёт.
 
 ### NewGameMod — настройки начала новой игры
 Порядок: нажать **New Game** → открыть консоль и ввести `newgame max` → выйти в главное меню → снова **New Game**. Экран создания считывает очки при открытии, поэтому нужен повторный вход.
@@ -141,7 +140,7 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 - **SectResources:** `items`; `give <ID|part of name> [count=20] [disciple]` — everything arrives at the post (or your own trading area, if you have one); with a disciple name, resources go to that disciple's backpack. IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
 - **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22), `needs` (fill needs once), `needs on|off` (keep them full every 5 s — disciples work around the clock; turn it on before they go to sleep, those already asleep finish sleeping).
-- **InfiniteRes:** `infres on` (remember current resource amounts and keep them, checked every 5 s; new resources and higher amounts are picked up automatically; what was spent comes back by post, never sent twice), `infres off`, `infres status`; **main mode:** `infres freeze on|off` — resources are not spent (the counter does not drop), no mail; builders still carry materials from storage, like Unlimited Item Use in Cheat Happens. `infres on` (refill by post) is the fallback.
+- **InfiniteRes:** `infres freeze on|off` — **main mode:** resources are not spent (the counter does not drop), no mail; builders still carry materials from storage, like Unlimited Item Use in Cheat Happens. Fallback: `infres on|off` — what was spent comes back by post every 5 s (never sent twice; new resources and higher amounts are picked up automatically). `infres status`.
 - **NewGameMod:** order: press **New Game** → `newgame max` in the console → back to the main menu → **New Game** again (the creation screen reads the points when it opens) — `newgame` (show), `newgame max` (resource 9999, script 9999, skill points 500, team 15, traits 5), `newgame <res|script|skill|team|traits> <n> ...`.
 - **BooksMod:** `books <internal|moves|passive|light|skill|all> <s a b c> [count=1]` — every book of that type and tiers to the post (or your own trading area), e.g. `books internal s`, `books moves a 2`, `books skill b`; `booksdel <type> <tiers> <count>` or `booksdel <book ID> <count>` removes copies. One copy per book is enough. Uses `SectResources\item_catalog.txt` (ships with this repository).
 - **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on [N=9999]|off` (refreshed every second — the game keeps recalculating speeds), `work reset`. With very fast construction a disciple can end up inside a new wall — use the game's **Respawn** button in the character window.
