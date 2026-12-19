@@ -2,7 +2,7 @@
 -- console only (open the game console with ~)
 --   work [#n | name]           show the work stats (first 3 characters, or one)
 --   work <N> [#n | name]       raise every work stat below N to N (all own characters, or one)
---   work on <N> | work off     keep all work stats at least N (refreshed every 5 s) / stop
+--   work on <N> | work off     keep all work stats at least N (refreshed every second) / stop
 --   work reset                 put back the values remembered before the first change
 --                              (only for changes made since the game was started)
 -- Numbers from 'qiinfo list' (QiMod) work here as #n.
@@ -143,7 +143,7 @@ local function Show(ch)
 end
 
 local KeepOn, KeepLevel, KeepBusy = false, 0, false
-LoopAsync(5000, function()
+LoopAsync(1000, function()
     if KeepOn and not KeepBusy then
         KeepBusy = true
         ExecuteInGameThread(function()
