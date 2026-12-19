@@ -1,7 +1,7 @@
 -- NewGameMod: new game start settings, console only (open the console with ~ in the main menu,
 -- BEFORE you start creating a new game)
 --   newgame                       show the current values
---   newgame max                   resources 9999, script points 9999, skill points 50,
+--   newgame max                   resources 9999, script points 9999, skill points 500,
 --                                 starting team 15, traits 5
 --   newgame <key> <n> [<key> <n> ...]
 --        keys: res (resource points), script (script/story points), skill (protagonist skill points),
@@ -22,7 +22,7 @@ local KEYS = {
     traits = { nil,                          "SelectFeatureNum" },
 }
 local ORDER = { "res", "script", "skill", "team", "traits" }
-local MAX = { res = 9999, script = 9999, skill = 50, team = 15, traits = 5 }
+local MAX = { res = 9999, script = 9999, skill = 500, team = 15, traits = 5 }
 
 local function Assets()
     local list = {}

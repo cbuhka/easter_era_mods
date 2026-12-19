@@ -66,7 +66,7 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 | Команда | Что делает |
 |---|---|
 | `newgame` | показать текущие значения |
-| `newgame max` | очки ресурсов 9999, очки сценария 9999, очки навыков 50, стартовая команда 15, черт 5 |
+| `newgame max` | очки ресурсов 9999, очки сценария 9999, очки навыков 500, стартовая команда 15, черт 5 |
 | `newgame <ключ> <n> ...` | задать вручную: `res` (ресурсы), `script` (сценарий), `skill` (навыки героя), `team` (команда), `traits` (черты); напр. `newgame res 5000 skill 40` |
 
 Значения держатся только до закрытия игры.
@@ -141,7 +141,7 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
 - **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22), `needs` (fill needs once), `needs on|off` (keep them full every 5 s — disciples work around the clock; turn it on before they go to sleep, those already asleep finish sleeping).
 - **InfiniteRes:** `infres on` (remember current resource amounts and keep them, checked every 5 s; new resources and higher amounts are picked up automatically; what was spent comes back by post, never sent twice), `infres off`, `infres status`.
-- **NewGameMod** *(in progress, untested)*: in the main menu before creating a new game — `newgame` (show), `newgame max` (resource 9999, script 9999, skill points 50, team 15, traits 5), `newgame <res|script|skill|team|traits> <n> ...`.
+- **NewGameMod** *(in progress, untested)*: in the main menu before creating a new game — `newgame` (show), `newgame max` (resource 9999, script 9999, skill points 500, team 15, traits 5), `newgame <res|script|skill|team|traits> <n> ...`.
 - **BooksMod:** `books <internal|moves|passive|light|skill|all> <s a b c> [count=1]` — every book of that type and tiers to the post (or your own trading area), e.g. `books internal s`, `books moves a 2`, `books skill b`; `booksdel <type> <tiers> <count>` or `booksdel <book ID> <count>` removes copies. One copy per book is enough. Uses `SectResources\item_catalog.txt` (ships with this repository).
 - **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on <N>|off` (refreshed every second — the game keeps recalculating speeds), `work reset`. With very fast construction a disciple can end up inside a new wall — use the game's **Respawn** button in the character window.
 - **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money). Commands with a number **add** it (`rep 4500` at 460 = 4960). Only the `set` variants set an exact value. Avoid huge values (hundreds of thousands and more) — the game may crash.
