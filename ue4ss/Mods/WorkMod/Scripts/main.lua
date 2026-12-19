@@ -2,7 +2,7 @@
 -- console only (open the game console with ~)
 --   work [#n | name]           show the work stats (first 3 characters, or one)
 --   work <N> [#n | name]       raise every work stat below N to N (all own characters, or one)
---   work on <N> | work off     keep all work stats at least N (refreshed every second) / stop
+--   work on [N=9999] | work off  keep all work stats at least N (refreshed every second) / stop
 --   work reset                 put back the values remembered before the first change
 --                              (only for changes made since the game was started)
 -- Numbers from 'qiinfo list' (QiMod) work here as #n.
@@ -164,8 +164,7 @@ RegisterConsoleCommandHandler("work", function(FullCommand, Parameters, Ar)
     end
 
     if first == "on" then
-        local n = tonumber(Parameters[2] or "")
-        if not n then Out(Ar, "usage: work on <N>   (look at the values with 'work' first)") return true end
+        local n = tonumber(Parameters[2] or "") or 9999
         KeepLevel, KeepOn = n, true
         local list, changed = OwnList(), 0
         for _, ch in ipairs(list) do changed = changed + Raise(ch, n) end
