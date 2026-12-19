@@ -7,6 +7,7 @@
 --        keys: res (resource points), script (script/story points), skill (protagonist skill points),
 --              team (starting team members), traits (selectable traits)
 --        e.g.  newgame res 5000 skill 40
+--   newgame diag                  (on the new game screens) list number fields of the new-game widgets
 -- Values live only in memory: they are lost when the game is closed; run the command again.
 
 local function Out(Ar, msg)
@@ -93,11 +94,43 @@ local function Apply(Ar, values)
     Show(Ar)
 end
 
+
+-- diagnostics: number fields of widgets/objects whose class name looks like the new game screens
+local DIAG_WORDS = { "newgame", "creat", "startgame", "selectdifficulty", "resource", "script", "story", "skillpoint", "protagonist", "ally", "allies" }
+local function Diag(Ar)
+    local seen, shown = {}, 0
+    for _, w in ipairs(FindAllOf("UserWidget") or {}) do
+        pcall(function()
+            if not w:IsValid() then return end
+            local cls = w:GetClass():GetFName():ToString()
+            local lc = string.lower(cls)
+            local hit = false
+            for _, word in ipairs(DIAG_WORDS) do if string.find(lc, word, 1, true) then hit = true break end end
+            if not hit or seen[cls] then return end
+            seen[cls] = true
+            local bits = {}
+            w:GetClass():ForEachProperty(function(prop)
+                pcall(function()
+                    local n = prop:GetFName():ToString()
+                    local v = w[n]
+                    if type(v) == "number" or type(v) == "boolean" then
+                        bits[#bits + 1] = n .. "=" .. tostring(v)
+                    end
+                end)
+            end)
+            shown = shown + 1
+            Out(Ar, "  " .. cls .. ": " .. table.concat(bits, " "))
+        end)
+    end
+    Out(Ar, "newgame diag: " .. shown .. " widget classes")
+end
+
 RegisterConsoleCommandHandler("newgame", function(FullCommand, Parameters, Ar)
     local p = {}
     for _, v in ipairs(Parameters) do p[#p + 1] = string.lower(v) end
     if #p == 0 then Show(Ar) return true end
     if p[1] == "max" then Apply(Ar, MAX) return true end
+    if p[1] == "diag" then Diag(Ar) return true end
     local values, i = {}, 1
     while i <= #p do
         local k, n = p[i], tonumber(p[i + 1] or "")
