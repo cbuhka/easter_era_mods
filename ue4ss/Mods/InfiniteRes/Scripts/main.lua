@@ -1,0 +1,149 @@
+-- InfiniteRes: resources are not used up, console only (open the game console with ~)
+--   infres on       remember how much of every resource the sect has now and keep it
+--                   (checked every 5 s; what was spent is put back)
+--   infres off      stop
+--   infres status   show what is being kept and how much was put back
+-- Only resources (type 1 in SectResources\item_catalog.txt) are kept.
+-- Spent amounts go back into an existing stack of the sect; if the whole stack is
+-- gone, the missing amount is sent to the post (or your own trading area).
+-- Run 'infres on' again to remember new amounts (e.g. after 'give').
+
+local function Out(Ar, msg)
+    if Ar then pcall(function() Ar:Log(msg) end) end
+end
+
+local CATALOG_PATHS = {
+    "ue4ss\\Mods\\SectResources\\item_catalog.txt",
+    "Mods\\SectResources\\item_catalog.txt",
+}
+
+local Resources = nil -- set of resource IDs
+local function LoadResources()
+    if Resources then return true end
+    for _, p in ipairs(CATALOG_PATHS) do
+        local f = io.open(p, "r")
+        if f then
+            Resources = {}
+            for line in f:lines() do
+                local id, typ = line:match("^([^\t]+)\t(%d+)\t")
+                if id and typ == "1" then Resources[id] = true end
+            end
+            f:close()
+            return true
+        end
+    end
+    return false
+end
+
+local function PlayerInventory()
+    for _, m in ipairs(FindAllOf("InventoryManagerComponent") or {}) do
+        local ok, full = pcall(function() return m:IsValid() and m:GetFullName() end)
+        if ok and full and string.find(full, "PlayerController", 1, true) then return m end
+    end
+    return nil
+end
+
+local function Total(inv, id)
+    local n = nil
+    pcall(function() n = inv:GetItemTotalNum(FName(id)) end)
+    return n
+end
+
+local Keep = nil          -- [id] = amount to keep
+local KeepCount = 0
+local Restored = 0
+local Mailed = 0
+local On, Busy = false, false
+local BadInst = {}        -- instances whose change does not count for the sect
+
+local function Snapshot(inv)
+    Keep, KeepCount, BadInst = {}, 0, {}
+    for id in pairs(Resources) do
+        local n = Total(inv, id)
+        if n and n > 0 then Keep[id] = n KeepCount = KeepCount + 1 end
+    end
+end
+
+local function Tick()
+    local inv = PlayerInventory()
+    if not inv or not Keep then return end
+    local need = {}
+    local any = false
+    for id, want in pairs(Keep) do
+        local cur = Total(inv, id)
+        if cur and cur < want then need[id] = want - cur any = true end
+    end
+    if not any then return end
+
+    -- put it back into an existing stack of the sect
+    for _, inst in ipairs(FindAllOf("InventoryItemInstance") or {}) do
+        if not next(need) then break end
+        pcall(function()
+            if not inst:IsValid() then return end
+            local id = inst.ItemId:ToString()
+            local miss = need[id]
+            if not miss then return end
+            local key = inst:GetFullName()
+            if BadInst[key] then return end
+            local cnt = inst.ItemCount
+            if not cnt or cnt <= 0 then return end
+            local before = Total(inv, id) or 0
+            inst.ItemCount = cnt + miss
+            local after = Total(inv, id) or before
+            if after > before then
+                Restored = Restored + (after - before)
+                local left = Keep[id] - after
+                if left > 0 then need[id] = left else need[id] = nil end
+            else
+                inst.ItemCount = cnt      -- not a sect stack (e.g. a trader's) - undo
+                BadInst[key] = true
+            end
+        end)
+    end
+
+    -- whole stack gone: send the rest to the post
+    if next(need) then
+        local wd = FindFirstOf("WorldDirector")
+        if wd and wd:IsValid() then
+            for id, miss in pairs(need) do
+                pcall(function()
+                    wd:AddItemBySimpleData({ ID = FName(id), Type = 1, Num = miss, bRandomAttribute = false })
+                    Mailed = Mailed + miss
+                end)
+            end
+        end
+    end
+end
+
+LoopAsync(5000, function()
+    if On and not Busy then
+        Busy = true
+        ExecuteInGameThread(function()
+            pcall(Tick)
+            Busy = false
+        end)
+    end
+    return false
+end)
+
+RegisterConsoleCommandHandler("infres", function(FullCommand, Parameters, Ar)
+    local cmd = string.lower(Parameters[1] or "status")
+    if cmd == "off" then
+        On = false
+        Out(Ar, "infres OFF")
+        return true
+    end
+    if cmd == "on" then
+        if not LoadResources() then Out(Ar, "item_catalog.txt not found (SectResources)") return true end
+        local inv = PlayerInventory()
+        if not inv then Out(Ar, "sect inventory not found - load a save first") return true end
+        Snapshot(inv)
+        Restored, Mailed = 0, 0
+        On = true
+        Out(Ar, string.format("infres ON: keeping %d kinds of resources at their current amounts", KeepCount))
+        return true
+    end
+    Out(Ar, string.format("infres %s: %d kinds kept, %d put back into stacks, %d sent to the post",
+        On and "ON" or "OFF", KeepCount, Restored, Mailed))
+    return true
+end)

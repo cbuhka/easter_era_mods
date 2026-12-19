@@ -52,6 +52,15 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 
 > **В процессе (не работает):** `needs` / `needs on` — потребности (усталость, сытость и т.п.) в игре не держатся. Команда пока есть в моде, но рассчитывать на неё нельзя.
 
+### InfiniteRes — ресурсы не тратятся (в процессе, не проверено)
+| Команда | Что делает |
+|---|---|
+| `infres on` | запомнить, сколько каждого ресурса сейчас в секте, и держать это количество (раз в 5 с потраченное возвращается) |
+| `infres off` | выключить |
+| `infres status` | сколько видов держится, сколько возвращено |
+
+Потраченное возвращается в существующую стопку на складе; если стопка исчезла целиком — недостающее приходит на почту. После `give` выполните `infres on` ещё раз, чтобы запомнить новые количества.
+
 ### BooksMod — книги по типу и рангу
 | Команда | Что делает |
 |---|---|
@@ -119,6 +128,7 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 - **SectResources:** `items`; `give <ID|part of name> [count=20] [disciple]` — everything arrives at the post (or your own trading area, if you have one); with a disciple name, resources go to that disciple's backpack. IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
 - **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22). *In progress (not working yet):* `needs [on|off]` — needs (rest, fullness, etc.) are not kept in game.
+- **InfiniteRes** *(in progress, untested)*: `infres on` (remember current resource amounts and keep them, checked every 5 s), `infres off`, `infres status`.
 - **BooksMod:** `books <internal|moves|passive|light|skill|all> <s a b c> [count=1]` — every book of that type and tiers to the post (or your own trading area), e.g. `books internal s`, `books moves a 2`, `books skill b`; `booksdel <type> <tiers> <count>` or `booksdel <book ID> <count>` removes copies. One copy per book is enough. Uses `SectResources\item_catalog.txt` (ships with this repository).
 - **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on <N>|off`, `work reset`.
 - **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money). Commands with a number **add** it (`rep 4500` at 460 = 4960). Only the `set` variants set an exact value. Avoid huge values (hundreds of thousands and more) — the game may crash.
