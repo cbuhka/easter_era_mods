@@ -6,7 +6,8 @@
 -- Only resources (type 1 in SectResources\item_catalog.txt) are kept.
 -- Spent amounts go back into an existing stack of the sect; if the whole stack is
 -- gone, the missing amount is sent to the post (or your own trading area).
--- Run 'infres on' again to remember new amounts (e.g. after 'give').
+-- New resources and bigger amounts (gathered, crafted, 'give') are picked up
+-- automatically: the kept amount only goes up, never down.
 
 local function Out(Ar, msg)
     if Ar then pcall(function() Ar:Log(msg) end) end
@@ -71,6 +72,14 @@ local function Tick()
     if not inv or not Keep then return end
     local need = {}
     local any = false
+    -- pick up new resources and raised amounts
+    for id in pairs(Resources) do
+        local cur = Total(inv, id)
+        if cur and cur > 0 then
+            if not Keep[id] then KeepCount = KeepCount + 1 end
+            if cur > (Keep[id] or 0) then Keep[id] = cur end
+        end
+    end
     for id, want in pairs(Keep) do
         local cur = Total(inv, id)
         if cur then
