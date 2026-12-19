@@ -55,9 +55,11 @@ local Restored = 0
 local Mailed = 0
 local On, Busy = false, false
 local BadInst = {}        -- instances whose change does not count for the sect
+local Pending = {}        -- [id] = amount sent to the post and not yet counted
+local LastTotal = {}      -- [id] = sect total at the previous check
 
 local function Snapshot(inv)
-    Keep, KeepCount, BadInst = {}, 0, {}
+    Keep, KeepCount, BadInst, Pending, LastTotal = {}, 0, {}, {}, {}
     for id in pairs(Resources) do
         local n = Total(inv, id)
         if n and n > 0 then Keep[id] = n KeepCount = KeepCount + 1 end
@@ -71,7 +73,17 @@ local function Tick()
     local any = false
     for id, want in pairs(Keep) do
         local cur = Total(inv, id)
-        if cur and cur < want then need[id] = want - cur any = true end
+        if cur then
+            -- what arrived from the post since the last check is no longer pending
+            local last = LastTotal[id]
+            if Pending[id] and last and cur > last then
+                Pending[id] = Pending[id] - (cur - last)
+                if Pending[id] <= 0 then Pending[id] = nil end
+            end
+            LastTotal[id] = cur
+            local miss = want - cur - (Pending[id] or 0)
+            if miss > 0 then need[id] = miss any = true end
+        end
     end
     if not any then return end
 
@@ -88,14 +100,15 @@ local function Tick()
             local cnt = inst.ItemCount
             if not cnt or cnt <= 0 then return end
             local before = Total(inv, id) or 0
-            inst.ItemCount = cnt + miss
+            pcall(function() inst:ChangeItemCount(miss, inst.ResidueItemShelfLife or 0) end)
             local after = Total(inv, id) or before
             if after > before then
                 Restored = Restored + (after - before)
-                local left = Keep[id] - after
+                LastTotal[id] = after
+                local left = Keep[id] - after - (Pending[id] or 0)
                 if left > 0 then need[id] = left else need[id] = nil end
             else
-                inst.ItemCount = cnt      -- not a sect stack (e.g. a trader's) - undo
+                if (inst.ItemCount or cnt) ~= cnt then inst.ItemCount = cnt end -- undo
                 BadInst[key] = true
             end
         end)
@@ -109,6 +122,7 @@ local function Tick()
                 pcall(function()
                     wd:AddItemBySimpleData({ ID = FName(id), Type = 1, Num = miss, bRandomAttribute = false })
                     Mailed = Mailed + miss
+                    Pending[id] = (Pending[id] or 0) + miss
                 end)
             end
         end
@@ -143,7 +157,9 @@ RegisterConsoleCommandHandler("infres", function(FullCommand, Parameters, Ar)
         Out(Ar, string.format("infres ON: keeping %d kinds of resources at their current amounts", KeepCount))
         return true
     end
-    Out(Ar, string.format("infres %s: %d kinds kept, %d put back into stacks, %d sent to the post",
-        On and "ON" or "OFF", KeepCount, Restored, Mailed))
+    local pend = 0
+    for _, v in pairs(Pending) do pend = pend + v end
+    Out(Ar, string.format("infres %s: %d kinds kept, %d put back into stacks, %d sent to the post (%d still on the way)",
+        On and "ON" or "OFF", KeepCount, Restored, Mailed, pend))
     return true
 end)
