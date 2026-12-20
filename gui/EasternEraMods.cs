@@ -1,6 +1,6 @@
 // Eastern Era mods window (GUI for the UE4SS console commands)
 // Build on Windows without installing anything:
-//   C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /out:EasternEraMods.exe EasternEraMods.cs
+//   C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /win32icon:EasternEraMods.ico /out:EasternEraMods.exe EasternEraMods.cs
 // Put EasternEraMods.exe into ...\EasternEra\Binaries\Win64 (next to the game exe) or anywhere:
 // if the mods folder is not found next to it, the window asks for the game's Win64 folder once
 // (remembered in the registry, HKCU\Software\EasternEraModsGUI - no files are created).
@@ -99,6 +99,7 @@ namespace EasternEraMods
             FormBorderStyle = FormBorderStyle.FixedSingle; MaximizeBox = false;
             ClientSize = new Size(760, 576);
             StartPosition = FormStartPosition.Manual;
+            try { Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch { }
 
             FindPaths();
             BuildUi();
