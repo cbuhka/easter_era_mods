@@ -227,7 +227,7 @@ namespace EasternEraMods
             Tog("QIFILL", c2, y + 2 * dy, null, () => "qifill");
             Tog("FASTBREAK", c2, y + 3 * dy, on => on ? "fastbreak" : "fastbreak off", null);
             // column 3
-            Tog("INFRES FREEZE", c3, y, on => on ? "infres freeze on" : "infres freeze off", null);
+            Tog("NO SPEND", c3, y, on => on ? "infres freeze on" : "infres freeze off", null);
 
             // money
             y = 230;
