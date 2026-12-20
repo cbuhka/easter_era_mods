@@ -78,3 +78,4 @@
 - 19.12: из QiMod удалены fasttrain, artbonus, realmfix, realmset (бесполезные/опасные).
 - 19.12: NewGameMod проверен: New Game → newgame max → меню → New Game — ресурсы, сценарий, навыки, команда, черты работают.
 - 19.12: infres freeze работает (блок RemoveInventoryItemInstance): счётчик не падает, строители носят со склада — как у Cheat Happens. Основной режим; infres on (почта) — запасной.
+- 20.12: GuiBridge проверен: bridge <cmd> и cmd.txt → ExecuteConsoleCommand доходит до обработчиков других модов (immortal on/off); out.txt пишет "ok <cmd>".
