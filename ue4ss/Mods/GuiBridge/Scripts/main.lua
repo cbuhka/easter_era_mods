@@ -1,6 +1,6 @@
 -- GuiBridge (spike): runs commands written by the GUI window into a file
 --   cmd.txt  - one console command per line, written by the window
---   out.txt  - what the bridge did (only the last 50 lines are kept)
+--   out.txt  - what the bridge did (only the last 10 lines are kept)
 -- Test from the console:  bridge immortal status
 --   (runs 'immortal status' the same way the window will)
 
@@ -16,7 +16,7 @@ local function FindDir()
 end
 
 -- out.txt keeps only the last MAX_LINES lines (rewritten each time)
-local MAX_LINES = 50
+local MAX_LINES = 10
 local Lines = nil
 local function Append(line)
     local d = FindDir()
