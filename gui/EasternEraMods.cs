@@ -192,7 +192,7 @@ namespace EasternEraMods
             Tog("IMMORTAL", c1, y, on => on ? "immortal on" : "immortal off", null);
             Tog("NEEDS ON", c1, y + dy, on => on ? "needs on" : "needs off", null);
             Tog("WORK ON", c1, y + 2 * dy, on => on ? "work on" : "work off", null);
-            var sk = Tog("SKILLS", c1, y + 3 * dy, null, () => "skills " + N("skills", 20));
+            Tog("SKILLS", c1, y + 3 * dy, null, () => "skills " + N("skills", 20));
             Num("skills", "20", c1 + 100, y + 3 * dy - 2, 50);
             Add(new Btn("=", delegate { Send("skills " + N("skills", 20)); }), c1 + 156, y + 3 * dy - 3);
             // column 2
@@ -256,7 +256,7 @@ namespace EasternEraMods
             {
                 foreach (var line in File.ReadAllLines(catalogPath, Encoding.UTF8))
                 {
-                    var p = line.Split('\t');
+                    var p = line.Split(new[] { '\t' });
                     if (p.Length < 3) continue;
                     if (p[1] == "6") continue; // books have their own row
                     itemIds.Add(p[0]);
@@ -328,9 +328,9 @@ namespace EasternEraMods
 
         void ShowValues(string body)
         {
-            foreach (var part in body.Split(' '))
+            foreach (var part in body.Split(new[] { ' ' }))
             {
-                var kv = part.Split('=');
+                var kv = part.Split(new[] { '=' });
                 if (kv.Length != 2) continue;
                 if (kv[0] == "rep") repVal.Text = "[" + kv[1] + "]";
                 if (kv[0] == "prosper") prosperVal.Text = "[" + kv[1] + "]";
@@ -401,11 +401,23 @@ namespace EasternEraMods
             catch { }
         }
 
+        static void ShowError(Exception e)
+        {
+            MessageBox.Show(e.ToString(), "Eastern Era mods - error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+
         [STAThread]
         static void Main()
         {
-            Application.EnableVisualStyles();
-            Application.Run(new MainForm());
+            Application.SetUnhandledExceptionMode(UnhandledExceptionMode.CatchException);
+            Application.ThreadException += (s, a) => ShowError(a.Exception);
+            AppDomain.CurrentDomain.UnhandledException += (s, a) => ShowError(a.ExceptionObject as Exception ?? new Exception("unknown error"));
+            try
+            {
+                Application.EnableVisualStyles();
+                Application.Run(new MainForm());
+            }
+            catch (Exception e) { ShowError(e); }
         }
     }
 }
