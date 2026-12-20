@@ -360,6 +360,12 @@ namespace EasternEraMods
                 string rest = l.Substring(sp + 1);
                 string body = rest.Length > 9 ? rest.Substring(9) : rest; // drop "HH:MM:SS "
                 if (body == "pong") lastPong = DateTime.Now;
+                else if (body.StartsWith("map change"))
+                {
+                    Log(body);
+                    foreach (var t in toggles) if (t != newgameToggle) t.Checked = false;
+                    SaveSettings();
+                }
                 else if (body.StartsWith("val ")) ShowValues(body);
                 else Log(body);
             }
@@ -410,14 +416,7 @@ namespace EasternEraMods
             if (connected && inWorld && !applied && (DateTime.Now - worldSince).TotalSeconds >= 15)
             {
                 applied = true;
-                Log("world loaded - switching ticked modes on");
-                foreach (var t in toggles)
-                    if (t.Checked && t != newgameToggle)
-                    {
-                        Func<bool, string> c; Func<string> r;
-                        if (toggleCmd.TryGetValue(t, out c)) Send(c(true));
-                        else if (repeatCmd.TryGetValue(t, out r)) Send(r());
-                    }
+                Log("world loaded");
             }
             status.Text = !running ? "GAME: OFF" : connected ? "GAME: CONNECTED" : "GAME: ON // BRIDGE: NO";
             status.ForeColor = connected ? Theme.Green : Theme.Dim;
@@ -453,7 +452,8 @@ namespace EasternEraMods
             else StartPosition = FormStartPosition.CenterScreen;
             TopMost = RegGet("TopMost", "1") == "1";
             foreach (var kv in numbers) kv.Value.Text = RegGet("n_" + kv.Key, kv.Value.Text);
-            foreach (var t in toggles) t.Checked = RegGet("t_" + t.Text.Substring(4), "0") == "1";
+            foreach (var t in toggles)
+                t.Checked = t == newgameToggle && RegGet("t_" + t.Text.Substring(4), "0") == "1";
         }
 
         void SaveSettings()
