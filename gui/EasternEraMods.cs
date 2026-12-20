@@ -107,7 +107,7 @@ namespace EasternEraMods
             var timer = new Timer { Interval = 500 };
             timer.Tick += delegate { OnTick(); };
             timer.Start();
-            FormClosing += delegate { SaveSettings(); };
+            FormClosing += delegate { AllOffOnClose(); SaveSettings(); };
         }
 
         // ---------- paths ----------
@@ -330,6 +330,16 @@ namespace EasternEraMods
             try { File.AppendAllText(Path.Combine(bridgeDir, "cmd.txt"), cmd + "\r\n"); }
             catch (Exception e) { Log("write failed: " + e.Message); return; }
             if (cmd != "ping" && cmd != "get") Log("> " + cmd);
+        }
+
+        // closing the window switches every mode off in the game (written straight to the bridge)
+        void AllOffOnClose()
+        {
+            if (Process.GetProcessesByName(GameProcess).Length == 0) return;
+            var off = new[] { "immortal off", "needs off", "work off", "qimax off", "artauto off",
+                              "fastbreak off", "infres freeze off", "infres off" };
+            try { File.AppendAllText(Path.Combine(bridgeDir, "cmd.txt"), string.Join("\r\n", off) + "\r\n"); }
+            catch { }
         }
 
         void Log(string s)
