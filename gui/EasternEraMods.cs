@@ -94,10 +94,10 @@ namespace EasternEraMods
 
         public MainForm()
         {
-            Text = "Eastern Era mods";
+            Text = "Eastern Era mods - powered by Claude AI";
             BackColor = Theme.Back; ForeColor = Theme.Green; Font = Theme.Mono;
             FormBorderStyle = FormBorderStyle.FixedSingle; MaximizeBox = false;
-            ClientSize = new Size(760, 560);
+            ClientSize = new Size(760, 576);
             StartPosition = FormStartPosition.Manual;
 
             FindPaths();
@@ -274,6 +274,9 @@ namespace EasternEraMods
                 BackColor = Color.FromArgb(2, 10, 2), ForeColor = Theme.Green, BorderStyle = BorderStyle.FixedSingle,
                 Font = Theme.Small, ScrollBars = ScrollBars.Vertical };
             Controls.Add(log);
+
+            var credit = Text0("POWERED BY CLAUDE AI", 0, 553, Theme.Dim, Theme.Small);
+            credit.AutoSize = false; credit.Width = ClientSize.Width - 14; credit.TextAlign = ContentAlignment.MiddleRight;
         }
 
         void LoadCatalog()
