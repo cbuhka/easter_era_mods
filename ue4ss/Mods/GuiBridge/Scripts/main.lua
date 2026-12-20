@@ -1,6 +1,6 @@
 -- GuiBridge (spike): runs commands written by the GUI window into a file
 --   cmd.txt  - one console command per line, written by the window
---   out.txt  - what the bridge did (appended)
+--   out.txt  - what the bridge did (only the last 50 lines are kept)
 -- Test from the console:  bridge immortal status
 --   (runs 'immortal status' the same way the window will)
 
@@ -15,11 +15,21 @@ local function FindDir()
     return nil
 end
 
+-- out.txt keeps only the last MAX_LINES lines (rewritten each time)
+local MAX_LINES = 50
+local Lines = nil
 local function Append(line)
     local d = FindDir()
     if not d then return end
-    local f = io.open(d .. "out.txt", "a")
-    if f then f:write(os.date("%H:%M:%S ") .. line .. "\n") f:close() end
+    if not Lines then
+        Lines = {}
+        local f = io.open(d .. "out.txt", "r")
+        if f then for l in f:lines() do Lines[#Lines + 1] = l end f:close() end
+    end
+    Lines[#Lines + 1] = os.date("%H:%M:%S ") .. line
+    while #Lines > MAX_LINES do table.remove(Lines, 1) end
+    local f = io.open(d .. "out.txt", "w")
+    if f then f:write(table.concat(Lines, "\n") .. "\n") f:close() end
 end
 
 local KSL = nil
