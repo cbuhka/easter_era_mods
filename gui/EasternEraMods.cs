@@ -329,8 +329,10 @@ namespace EasternEraMods
         {
             try { File.AppendAllText(Path.Combine(bridgeDir, "cmd.txt"), cmd + "\r\n"); }
             catch (Exception e) { Log("write failed: " + e.Message); return; }
-            if (cmd != "ping" && cmd != "get") Log("> " + cmd);
+            if (cmd != "ping" && cmd != "get" && !IsOff(cmd)) Log("> " + cmd);
         }
+
+        static bool IsOff(string line) { return line.EndsWith(" off") || line.Contains(" off "); }
 
         // closing the window switches every mode off in the game (written straight to the bridge)
         void AllOffOnClose()
@@ -372,11 +374,11 @@ namespace EasternEraMods
                 if (body == "pong") lastPong = DateTime.Now;
                 else if (body.StartsWith("map change"))
                 {
-                    Log(body);
                     foreach (var t in toggles) if (t != newgameToggle) t.Checked = false;
                     SaveSettings();
                 }
                 else if (body.StartsWith("val ")) ShowValues(body);
+                else if (IsOff(body)) { }            // switching off is shown by the empty tick only
                 else Log(body);
             }
             if (maxSeq < lastSeq) lastSeq = 0; // file was reset
