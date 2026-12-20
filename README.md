@@ -52,14 +52,12 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 | `needs` | заполнить потребности один раз (сытость, отдых, расслабление, озарение, счастье) |
 | `needs on` / `needs off` | держать их полными (раз в 5 с) — ученики работают круглосуточно, не отвлекаясь на сон и еду. Включайте до того, как ученики легли спать: кто уже спит, тот досыпает |
 
-### InfiniteRes — ресурсы не тратятся
+### NoSpend (папка InfiniteRes) — без расхода ресурсов
 | Команда | Что делает |
 |---|---|
-| `infres freeze on` / `off` | **основной режим — «без расхода»** (в окне: NO SPEND): стройка и крафт не списывают ресурсы. Строитель по-прежнему берёт кучу со склада и несёт к стройке, но материалы не тратятся — куча остаётся лежать рядом с постройкой, общее количество не меняется. Как Unlimited Item Use у Cheat Happens |
-| `infres on` / `infres off` | запасной режим: потраченное раз в 5 с возвращается через почту (или на свою торговую площадку), без повторов |
-| `infres status` | что включено, сколько возвращено / заблокировано |
-
-Для `infres on`: запоминается текущее количество ресурсов; новые ресурсы и выросшие количества (добыто, сделано, `give`) подхватываются сами — запомненный уровень только растёт.
+| `nospend on` / `off` | стройка и крафт не списывают ресурсы (в окне: NO SPEND). Строитель по-прежнему берёт кучу со склада и несёт к стройке, но материалы не тратятся — куча остаётся лежать рядом с постройкой, общее количество не меняется. Как Unlimited Item Use у Cheat Happens |
+| `nospend status` | что включено, сколько трат перехвачено |
+| `nospend post on` / `off` | запасной режим: потраченное раз в 5 с возвращается через почту (или на свою торговую площадку), без повторов; новые ресурсы и выросшие количества подхватываются сами |
 
 ### NewGameMod — настройки начала новой игры
 Порядок: нажать **New Game** → открыть консоль и ввести `newgame max` → выйти в главное меню → снова **New Game**. Экран создания считывает очки при открытии, поэтому нужен повторный вход.
@@ -149,7 +147,7 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 - **SectResources:** `items`; `give <ID|part of name> [count=20] [disciple]` — everything arrives at the post (or your own trading area, if you have one); with a disciple name, resources go to that disciple's backpack. IDs: `SectResources\item_catalog.txt` — not part of the game or UE4SS; it was extracted from the game's data tables (v1.3.8) and ships only with this repository. Without it `give` works with exact IDs only. IDs may change after a game update.
 - **QiMod:** `qimax <n>|off`, `qifill [n]`, `qiinfo list|all|<n|name>`, `fastbreak [x]|off`, `artauto on|off`, `artstep [n|name]`, `artfill <N> [#n|name]`, `artdiag <n>`. Breakthroughs (talents) are done manually in the Foundation window.
 - **StatsMod:** `skills [level] [#n|name]` (10 life skills, keep ≤ ~22), `needs` (fill needs once), `needs on|off` (keep them full every 5 s — disciples work around the clock; turn it on before they go to sleep, those already asleep finish sleeping).
-- **InfiniteRes:** `infres freeze on|off` — **main mode, "no spend"** (NO SPEND in the window): building and crafting do not consume resources. Builders still carry the pile from storage to the site, but nothing is used up — the pile stays next to the building and the total stays the same. Like Unlimited Item Use in Cheat Happens. Fallback: `infres on|off` — what was spent comes back by post every 5 s (never sent twice; new resources and higher amounts are picked up automatically). `infres status`.
+- **NoSpend** (folder InfiniteRes): `nospend on|off` — building and crafting do not consume resources (NO SPEND in the window). Builders still carry the pile from storage to the site, but nothing is used up — the pile stays next to the building and the total stays the same; like Unlimited Item Use in Cheat Happens. `nospend status`. Fallback: `nospend post on|off` — what was spent comes back by post every 5 s.
 - **NewGameMod:** order: press **New Game** → `newgame max` in the console → back to the main menu → **New Game** again (the creation screen reads the points when it opens) — `newgame` (show), `newgame max` (resource 9999, script 9999, skill points 500, team 15, traits 5), `newgame <res|script|skill|team|traits> <n> ...`.
 - **BooksMod:** `books <internal|moves|passive|light|skill|all> <s a b c> [count=1]` — every book of that type and tiers to the post (or your own trading area), e.g. `books internal s`, `books moves a 2`, `books skill b`; `booksdel <type> <tiers> <count>` or `booksdel <book ID> <count>` removes copies. One copy per book is enough. Uses `SectResources\item_catalog.txt` (ships with this repository).
 - **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on [N=9999]|off` (refreshed every 2 s — the game keeps recalculating speeds), `work reset`. With very fast construction a disciple can end up inside a new wall — use the game's **Respawn** button in the character window.

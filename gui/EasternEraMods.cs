@@ -227,7 +227,7 @@ namespace EasternEraMods
             Tog("QIFILL", c2, y + 2 * dy, null, () => "qifill");
             Tog("FASTBREAK", c2, y + 3 * dy, on => on ? "fastbreak" : "fastbreak off", null);
             // column 3
-            Tog("NO SPEND", c3, y, on => on ? "infres freeze on" : "infres freeze off", null);
+            Tog("NO SPEND", c3, y, on => on ? "nospend on" : "nospend off", null);
 
             // money
             y = 230;
@@ -343,7 +343,7 @@ namespace EasternEraMods
         {
             if (Process.GetProcessesByName(GameProcess).Length == 0) return;
             var off = new[] { "immortal off", "needs off", "work off", "qimax off", "artauto off",
-                              "fastbreak off", "infres freeze off", "infres off" };
+                              "fastbreak off", "nospend off", "nospend post off" };
             try { File.AppendAllText(Path.Combine(bridgeDir, "cmd.txt"), string.Join("\r\n", off) + "\r\n"); }
             catch { }
         }

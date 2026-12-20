@@ -1,16 +1,12 @@
--- InfiniteRes: resources are not used up, console only (open the game console with ~)
---   infres on       remember how much of every resource the sect has now and keep it
---                   (checked every 5 s; what was spent is put back)
---   infres off      stop
---   infres status   show what is being kept and how much was put back
--- Only resources (type 1 in SectResources\item_catalog.txt) are kept.
--- Spent amounts go back into an existing stack of the sect; if the whole stack is
--- gone, the missing amount is sent to the post (or your own trading area).
---   infres freeze on | off   (experimental) block resource spending right inside the game's
---                   own functions, so nothing leaves the storage and nothing is mailed;
---                   'infres status' shows how many spendings were seen / blocked
--- New resources and bigger amounts (gathered, crafted, 'give') are picked up
--- automatically: the kept amount only goes up, never down.
+-- NoSpend (folder InfiniteRes): resources are not consumed, console only (open the console with ~)
+--   nospend on | off      building and crafting do not consume resources: builders still carry the
+--                         pile from storage to the site, but nothing is used up (the pile stays next
+--                         to the building, the total does not change)
+--   nospend status        what is on, how many spendings were seen / blocked
+--   nospend post on | off fallback: remember current resource amounts and every 5 s send what was
+--                         spent back by post (or your own trading area); never sent twice;
+--                         new resources and higher amounts are picked up automatically
+-- Only resources (type 1 in SectResources\item_catalog.txt) are affected.
 
 local function Out(Ar, msg)
     if Ar then pcall(function() Ar:Log(msg) end) end
@@ -189,7 +185,7 @@ local function InstallHooks(Ar)
         end)
     end)
     Hooked = true
-    Out(Ar, string.format("infres hooks: ChangeItemCount %s, RemoveInventoryItemInstance %s, ConsumeInventoryItemInstance %s",
+    Out(Ar, string.format("nospend hooks: ChangeItemCount %s, RemoveInventoryItemInstance %s, ConsumeInventoryItemInstance %s",
         ok1 and "ok" or "FAILED", ok2 and "ok" or "FAILED", ok3 and "ok" or "FAILED"))
 end
 
@@ -212,36 +208,38 @@ LoopAsync(5000, function()
     return false
 end)
 
-RegisterConsoleCommandHandler("infres", function(FullCommand, Parameters, Ar)
+RegisterConsoleCommandHandler("nospend", function(FullCommand, Parameters, Ar)
     local cmd = string.lower(Parameters[1] or "status")
-    if cmd == "off" then
-        On = false
-        Out(Ar, "infres OFF")
-        return true
-    end
-    if cmd == "freeze" then
-        local arg = string.lower(Parameters[2] or "on")
+    local arg = string.lower(Parameters[2] or "on")
+
+    -- nospend on | off : building and crafting do not consume resources
+    if cmd == "on" or cmd == "off" then
         if not LoadResources() then Out(Ar, "item_catalog.txt not found (SectResources)") return true end
         InstallHooks(Ar)
-        Freeze = (arg ~= "off")
-        if Freeze then On = false end   -- no mailing while freezing
-        Out(Ar, "infres freeze " .. (Freeze and "ON (mail refill off)" or "OFF"))
+        Freeze = (cmd == "on")
+        if Freeze then On = false end   -- the post refill is not needed then
+        Out(Ar, "nospend " .. (Freeze and "ON" or "OFF"))
         return true
     end
-    if cmd == "on" then
+
+    -- nospend post on | off : fallback - what was spent comes back by post every 5 s
+    if cmd == "post" then
+        if arg == "off" then On = false Out(Ar, "nospend post OFF") return true end
         if not LoadResources() then Out(Ar, "item_catalog.txt not found (SectResources)") return true end
         local inv = PlayerInventory()
         if not inv then Out(Ar, "sect inventory not found - load a save first") return true end
         Snapshot(inv)
         Restored, Mailed = 0, 0
         On = true
-        Out(Ar, string.format("infres ON: keeping %d kinds of resources at their current amounts", KeepCount))
+        Out(Ar, string.format("nospend post ON: keeping %d kinds of resources at their current amounts", KeepCount))
         return true
     end
+
+    -- nospend status
     local pend = 0
     for _, v in pairs(Pending) do pend = pend + v end
-    Out(Ar, string.format("infres %s: %d kinds kept, %d put back into stacks, %d sent to the post (%d still on the way)",
-        On and "ON" or "OFF", KeepCount, Restored, Mailed, pend))
-    if Hooked then Out(Ar, "freeze " .. (Freeze and "ON" or "OFF") .. ": " .. HookReport()) end
+    Out(Ar, "nospend " .. (Freeze and "ON" or "OFF") .. (Hooked and (": " .. HookReport()) or ""))
+    Out(Ar, string.format("nospend post %s: %d kinds kept, %d sent to the post (%d still on the way)",
+        On and "ON" or "OFF", KeepCount, Mailed, pend))
     return true
 end)

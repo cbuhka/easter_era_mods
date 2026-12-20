@@ -109,7 +109,7 @@ end
 -- before a map change (leaving the game, loading a save, new game) switch every mode off,
 -- so no mod loop runs while the old world is torn down; the window switches them on again later
 local ALL_OFF = { "immortal off", "needs off", "work off", "qimax off", "artauto off",
-                  "fastbreak off", "infres freeze off", "infres off" }
+                  "fastbreak off", "nospend off", "nospend post off" }
 local ok_hook = pcall(function()
     RegisterLoadMapPreHook(function()
         for _, c in ipairs(ALL_OFF) do pcall(Run, c) end
