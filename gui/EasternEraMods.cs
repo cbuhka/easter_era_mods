@@ -444,7 +444,7 @@ namespace EasternEraMods
             AppDomain.CurrentDomain.UnhandledException += (s, a) => ShowError(a.ExceptionObject as Exception ?? new Exception("unknown error"));
             try
             {
-                Application.EnableVisualStyles();
+                // no visual styles: classic controls keep the black/green colors (themed ones ignore them)
                 Application.Run(new MainForm());
             }
             catch (Exception e) { ShowError(e); }
