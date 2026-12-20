@@ -88,6 +88,8 @@ namespace EasternEraMods
         readonly List<string> allNames = new List<string>();
         readonly List<string> itemIds = new List<string>();
         bool inWorld = false;
+        DateTime worldSince = DateTime.MinValue;   // when "in a world" was first seen after (re)connecting
+        bool applied = false;                      // ticked modes re-applied for this world
         Toggle newgameToggle;
 
         public MainForm()
@@ -361,7 +363,14 @@ namespace EasternEraMods
             {
                 var kv = part.Split(new[] { '=' });
                 if (kv.Length != 2) continue;
-                if (kv[0] == "rep") { repVal.Text = "[" + kv[1] + "]"; inWorld = kv[1] != "?"; }
+                if (kv[0] == "rep")
+                {
+                    repVal.Text = "[" + kv[1] + "]";
+                    bool w = kv[1] != "?";
+                    if (w && !inWorld) worldSince = DateTime.Now;
+                    if (!w) applied = false;
+                    inWorld = w;
+                }
                 if (kv[0] == "prosper") prosperVal.Text = "[" + kv[1] + "]";
             }
         }
@@ -377,16 +386,24 @@ namespace EasternEraMods
             {
                 connected = true;
                 Log("connected");
-                foreach (var t in toggles)           // re-apply what is ticked
-                    if (t.Checked)
+                inWorld = false; applied = false;    // wait for the world before switching modes on
+                Send("get");
+            }
+            else if (!nowConnected && connected) { connected = false; applied = false; inWorld = false; Log("connection lost"); }
+
+            // switch ticked modes on only in a loaded world, 15 s after it appeared
+            if (connected && inWorld && !applied && (DateTime.Now - worldSince).TotalSeconds >= 15)
+            {
+                applied = true;
+                Log("world loaded - switching ticked modes on");
+                foreach (var t in toggles)
+                    if (t.Checked && t != newgameToggle)
                     {
                         Func<bool, string> c; Func<string> r;
                         if (toggleCmd.TryGetValue(t, out c)) Send(c(true));
                         else if (repeatCmd.TryGetValue(t, out r)) Send(r());
                     }
-                Send("get");
             }
-            else if (!nowConnected && connected) { connected = false; Log("connection lost"); }
             status.Text = !running ? "GAME: OFF" : connected ? "GAME: CONNECTED" : "GAME: ON // BRIDGE: NO";
             status.ForeColor = connected ? Theme.Green : Theme.Dim;
             foreach (var t in toggles) { t.Enabled2 = connected; t.ForeColor = connected ? Theme.Green : Theme.Off; }
@@ -396,7 +413,11 @@ namespace EasternEraMods
                 if (tick % 6 == 3) Send("get");
                 if (tick % 20 == 0)                    // repeat "frozen" one-shot commands every 10 s
                     foreach (var kv in repeatCmd)
-                        if (kv.Key.Checked && !(kv.Key == newgameToggle && inWorld)) Send(kv.Value());
+                    {
+                        if (!kv.Key.Checked) continue;
+                        if (kv.Key == newgameToggle) { if (!inWorld) Send(kv.Value()); }
+                        else if (applied) Send(kv.Value());
+                    }
             }
         }
 
