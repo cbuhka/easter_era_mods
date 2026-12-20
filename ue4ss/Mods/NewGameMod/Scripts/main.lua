@@ -92,10 +92,19 @@ local function Apply(Ar, values)
     end
     -- the new game screen keeps its own copy of the team limit in the game instance
     if values.team then
-        for _, gi in ipairs(FindAllOf("ERW_GameInstanceBase") or {}) do
-            pcall(function()
-                if gi:IsValid() then gi.NewGameTeamMemberNumLimit = values.team changed = changed + 1 end
-            end)
+        local done = false
+        for _, cls in ipairs({ "ERW_GameInstanceBase", "GameInstance" }) do
+            if not done then
+                for _, gi in ipairs(FindAllOf(cls) or {}) do
+                    pcall(function()
+                        if gi:IsValid() and gi.NewGameTeamMemberNumLimit ~= nil then
+                            gi.NewGameTeamMemberNumLimit = values.team
+                            changed = changed + 1
+                            done = true
+                        end
+                    end)
+                end
+            end
         end
     end
     Out(Ar, string.format("newgame: %d values set (%d configs, %d difficulty tables)", changed, #assets, #tables))
