@@ -96,7 +96,7 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 |---|---|
 | `work [#номер или имя]` | показать скорости, бонусы и шансы работ |
 | `work <N> [#номер или имя]` | поднять все рабочие статы до N (скорости в %, напр. 999 = 999%); бонусы выхода не выше 999 |
-| `work on [N]` / `work off` | держать статы не ниже N, без числа — 9999 (раз в секунду: игра постоянно пересчитывает скорости обратно) |
+| `work on [N]` / `work off` | держать статы не ниже N, без числа — 9999 (раз в 2 с: игра постоянно пересчитывает скорости обратно) |
 | `work reset` | вернуть значения, бывшие до изменений (в пределах текущего запуска игры) |
 
 Стройка, добыча, готовка, разделка, ремесло, ферма, лечение, хирургия, эликсиры, варка, плавка, исследования, чтение, животные, искусство, ремонт, разборка, переговоры, торг, общение. Токсичность готовки не трогается.
@@ -152,7 +152,7 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 - **InfiniteRes:** `infres freeze on|off` — **main mode:** resources are not spent (the counter does not drop), no mail; builders still carry materials from storage, like Unlimited Item Use in Cheat Happens. Fallback: `infres on|off` — what was spent comes back by post every 5 s (never sent twice; new resources and higher amounts are picked up automatically). `infres status`.
 - **NewGameMod:** order: press **New Game** → `newgame max` in the console → back to the main menu → **New Game** again (the creation screen reads the points when it opens) — `newgame` (show), `newgame max` (resource 9999, script 9999, skill points 500, team 15, traits 5), `newgame <res|script|skill|team|traits> <n> ...`.
 - **BooksMod:** `books <internal|moves|passive|light|skill|all> <s a b c> [count=1]` — every book of that type and tiers to the post (or your own trading area), e.g. `books internal s`, `books moves a 2`, `books skill b`; `booksdel <type> <tiers> <count>` or `booksdel <book ID> <count>` removes copies. One copy per book is enough. Uses `SectResources\item_catalog.txt` (ships with this repository).
-- **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on [N=9999]|off` (refreshed every second — the game keeps recalculating speeds), `work reset`. With very fast construction a disciple can end up inside a new wall — use the game's **Respawn** button in the character window.
+- **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on [N=9999]|off` (refreshed every 2 s — the game keeps recalculating speeds), `work reset`. With very fast construction a disciple can end up inside a new wall — use the game's **Respawn** button in the character window.
 - **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money). Commands with a number **add** it (`rep 4500` at 460 = 4960). Only the `set` variants set an exact value. Avoid huge values (hundreds of thousands and more) — the game may crash.
 
 ### GUI

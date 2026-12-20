@@ -68,8 +68,25 @@ RegisterConsoleCommandHandler("bridge", function(FullCommand, Parameters, Ar)
     return true
 end)
 
+-- a new world (new PlayerController) needs time to build: do not touch its data meanwhile
+local SETTLE = 20
+local LastPC = nil
+local WorldChangedAt = 0
+local function WorldSettled()
+    local addr = nil
+    pcall(function()
+        local pc = FindFirstOf("PlayerController")
+        if pc and pc:IsValid() then addr = pc:GetAddress() end
+    end)
+    if addr ~= LastPC then LastPC = addr WorldChangedAt = os.time() end
+    return addr ~= nil and os.time() - WorldChangedAt >= SETTLE
+end
+
 local function GetValues()
     local rep, fcoin, prosper, coin = "?", "?", "?", "?"
+    if not WorldSettled() then
+        return string.format("val rep=%s fcoin=%s prosper=%s coin=%s", rep, fcoin, prosper, coin)
+    end
     pcall(function()
         local wd = FindFirstOf("WorldDirector")
         local f = wd.PlayerWorldForce
@@ -92,7 +109,7 @@ local Busy = false
 local BusySince = 0
 LoopAsync(500, function()
     -- a queued game-thread job can be dropped while a world loads: do not wait for it forever
-    if Busy and os.time() - BusySince < 5 then return false end
+    if Busy and os.time() - BusySince < 30 then return false end
     Busy = false
     local d = FindDir()
     if not d then return false end
@@ -101,16 +118,19 @@ LoopAsync(500, function()
     local text = f:read("*a") f:close()
     if not text or text == "" then return false end
     local w = io.open(d .. "cmd.txt", "w") if w then w:close() end
+    local work = {}
+    for line in text:gmatch("[^\r\n]+") do
+        local l = line:gsub("^%s+", ""):gsub("%s+$", "")
+        if l == "ping" then Append("pong") elseif l ~= "" then work[#work + 1] = l end
+    end
+    if #work == 0 then return false end
     Busy = true
     BusySince = os.time()
     ExecuteInGameThread(function()
-        for line in text:gmatch("[^\r\n]+") do
-            local l = line:gsub("^%s+", ""):gsub("%s+$", "")
-            if l == "ping" then
-                Append("pong")
-            elseif l == "get" then
+        for _, l in ipairs(work) do
+            if l == "get" then
                 Append(GetValues())
-            elseif l ~= "" then
+            else
                 local ok, how = Run(l)
                 Append((ok and "ok " or "FAILED ") .. l)
             end

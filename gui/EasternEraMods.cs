@@ -314,11 +314,21 @@ namespace EasternEraMods
         }
 
         // ---------- bridge ----------
+        // commands go out one per tick (0.5 s), so the game is never hit with a burst
+        readonly Queue<string> outbox = new Queue<string>();
+
         void Send(string cmd)
         {
-            if (!connected && cmd != "ping" && cmd != "get") { Log("not connected: " + cmd); return; }
+            bool service = cmd == "ping" || cmd == "get";
+            if (!connected && !service) { Log("not connected: " + cmd); return; }
+            if (service) { Write(cmd); return; }
+            outbox.Enqueue(cmd);
+        }
+
+        void Write(string cmd)
+        {
             try { File.AppendAllText(Path.Combine(bridgeDir, "cmd.txt"), cmd + "\r\n"); }
-            catch (Exception e) { Log("write failed: " + e.Message); }
+            catch (Exception e) { Log("write failed: " + e.Message); return; }
             if (cmd != "ping" && cmd != "get") Log("> " + cmd);
         }
 
@@ -380,6 +390,11 @@ namespace EasternEraMods
             tick++;
             bool running = Process.GetProcessesByName(GameProcess).Length > 0;
             if (running && tick % 6 == 1) Send("ping");
+            if (outbox.Count > 0)
+            {
+                if (connected) Write(outbox.Dequeue());
+                else outbox.Clear();
+            }
             ReadOut();
             bool nowConnected = running && (DateTime.Now - lastPong).TotalSeconds < 8;
             if (nowConnected && !connected)
@@ -410,7 +425,7 @@ namespace EasternEraMods
 
             if (connected)
             {
-                if (tick % 6 == 3) Send("get");
+                if (tick % 18 == 3) Send("get");
                 if (tick % 20 == 0)                    // repeat "frozen" one-shot commands every 10 s
                     foreach (var kv in repeatCmd)
                     {
