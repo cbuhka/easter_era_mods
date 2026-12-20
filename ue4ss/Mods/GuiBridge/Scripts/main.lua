@@ -1,6 +1,9 @@
 -- GuiBridge (spike): runs commands written by the GUI window into a file
 --   cmd.txt  - one console command per line, written by the window
 --   out.txt  - what the bridge did (only the last 10 lines are kept)
+-- Special lines (answered by the bridge itself, not sent to the console):
+--   ping  -> "pong"
+--   get   -> "val rep=<sect reputation> fcoin=<sect money> prosper=<city prosperity> coin=<city treasury>"
 -- Test from the console:  bridge immortal status
 --   (runs 'immortal status' the same way the window will)
 
@@ -18,6 +21,7 @@ end
 -- out.txt keeps only the last MAX_LINES lines (rewritten each time)
 local MAX_LINES = 10
 local Lines = nil
+local Seq = 0
 local function Append(line)
     local d = FindDir()
     if not d then return end
@@ -26,7 +30,14 @@ local function Append(line)
         local f = io.open(d .. "out.txt", "r")
         if f then for l in f:lines() do Lines[#Lines + 1] = l end f:close() end
     end
-    Lines[#Lines + 1] = os.date("%H:%M:%S ") .. line
+    if Seq == 0 then
+        for _, l in ipairs(Lines) do
+            local n = tonumber(l:match("^#(%d+) "))
+            if n and n > Seq then Seq = n end
+        end
+    end
+    Seq = Seq + 1
+    Lines[#Lines + 1] = "#" .. Seq .. " " .. os.date("%H:%M:%S ") .. line
     while #Lines > MAX_LINES do table.remove(Lines, 1) end
     local f = io.open(d .. "out.txt", "w")
     if f then f:write(table.concat(Lines, "\n") .. "\n") f:close() end
@@ -57,6 +68,26 @@ RegisterConsoleCommandHandler("bridge", function(FullCommand, Parameters, Ar)
     return true
 end)
 
+local function GetValues()
+    local rep, fcoin, prosper, coin = "?", "?", "?", "?"
+    pcall(function()
+        local wd = FindFirstOf("WorldDirector")
+        local f = wd.PlayerWorldForce
+        rep = string.format("%.0f", f.TotalReputation or 0)
+        fcoin = string.format("%.0f", f.ForceMoney or 0)
+    end)
+    pcall(function()
+        local p, c, found = 0, 0, false
+        for _, wp in ipairs(FindAllOf("WorldPlace") or {}) do
+            if wp:IsValid() and wp.bPlayerPlace then
+                p = p + (wp.Prosperity or 0) c = c + (wp.Coin or 0) found = true
+            end
+        end
+        if found then prosper = string.format("%.0f", p) coin = string.format("%.0f", c) end
+    end)
+    return string.format("val rep=%s fcoin=%s prosper=%s coin=%s", rep, fcoin, prosper, coin)
+end
+
 local Busy = false
 LoopAsync(500, function()
     if Busy then return false end
@@ -70,8 +101,15 @@ LoopAsync(500, function()
     Busy = true
     ExecuteInGameThread(function()
         for line in text:gmatch("[^\r\n]+") do
-            local ok, how = Run(line)
-            Append((ok and "ok " or "FAILED ") .. line .. " (" .. how .. ")")
+            local l = line:gsub("^%s+", ""):gsub("%s+$", "")
+            if l == "ping" then
+                Append("pong")
+            elseif l == "get" then
+                Append(GetValues())
+            elseif l ~= "" then
+                local ok, how = Run(l)
+                Append((ok and "ok " or "FAILED ") .. l)
+            end
         end
         Busy = false
     end)

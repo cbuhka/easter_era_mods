@@ -117,6 +117,14 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 > Команды с числом **прибавляют** его (`rep 4500` при 460 = 4960). Точное значение ставят только варианты с `set`.
 > Не ставьте огромные значения (сотни тысяч и больше) — игра может падать.
 
+### Окно (GUI) — EasternEraMods.exe
+Окно в стиле DOS-терминала со всеми основными командами (флажки, поля, кнопки, выдача предметов из списка, книги, лог).
+1. Положите `gui\EasternEraMods.exe` в `<папка игры>\EasternEra\Binaries\Win64\` (рядом с exe игры). Нужен мод `GuiBridge` (входит в папку `ue4ss`).
+2. Запустите окно и игру (в любом порядке). Строка состояния: `GAME: OFF` → `GAME: ON // BRIDGE: NO` → `GAME: CONNECTED`; кнопки работают только при CONNECTED.
+3. Флажок = «держать»: включённые режимы окно само повторно включает при подключении. Настройки и положение окна — в реестре (`HKCU\Software\EasternEraModsGUI`), файлов окно не создаёт.
+4. Обмен с игрой — `ue4ss\Mods\GuiBridge\cmd.txt` и `out.txt` (не больше 10 строк). Консоль `~` работает как раньше.
+Пересобрать без Visual Studio: `C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /out:EasternEraMods.exe EasternEraMods.cs`.
+
 ### Удаление
 Удалите папки модов из `ue4ss\Mods` (или `dwmapi.dll`, чтобы отключить UE4SS целиком). Делайте резервные копии сохранений.
 
@@ -145,6 +153,9 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 - **BooksMod:** `books <internal|moves|passive|light|skill|all> <s a b c> [count=1]` — every book of that type and tiers to the post (or your own trading area), e.g. `books internal s`, `books moves a 2`, `books skill b`; `booksdel <type> <tiers> <count>` or `booksdel <book ID> <count>` removes copies. One copy per book is enough. Uses `SectResources\item_catalog.txt` (ships with this repository).
 - **WorkMod:** `work [#n|name]` (show), `work <N> [#n|name]` (raise work speeds/bonuses/success rates to N; speeds are percent, 999 = 999%; bonus output capped at 999), `work on [N=9999]|off` (refreshed every second — the game keeps recalculating speeds), `work reset`. With very fast construction a disciple can end up inside a new wall — use the game's **Respawn** button in the character window.
 - **CoinMod:** `coin [N|set N]` (town treasury, pays for buildings), `prosper <N>`, `cityup`, `slots [N]`, `fcoin [N|set N]` (player coins), `rep <N>` (sect reputation), `pcoin [N|set N]` (personal money). Commands with a number **add** it (`rep 4500` at 460 = 4960). Only the `set` variants set an exact value. Avoid huge values (hundreds of thousands and more) — the game may crash.
+
+### GUI
+`gui\EasternEraMods.exe` — a DOS-terminal style window with the main commands. Put it next to the game exe (`EasternEra\Binaries\Win64`), keep the `GuiBridge` mod enabled, run it with the game; buttons work when the status line says `GAME: CONNECTED`. Settings live in the registry (`HKCU\Software\EasternEraModsGUI`), no files are created. Rebuild without Visual Studio: `C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /out:EasternEraMods.exe EasternEraMods.cs`.
 
 ### Disclaimer
 Everything is provided "as is". The author is not responsible for anything, including a fire in the room where the PC running this mod is located.
