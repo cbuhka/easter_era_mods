@@ -1,6 +1,7 @@
 -- GuiBridge (spike): runs commands written by the GUI window into a file
 --   cmd.txt  - one console command per line, written by the window
 --   out.txt  - what the bridge did (only the last 10 lines are kept)
+-- Before every map change (leaving the game, loading a save) all modes are switched off.
 -- Special lines (answered by the bridge itself, not sent to the console):
 --   ping  -> "pong"
 --   get   -> "val rep=<sect reputation> fcoin=<sect money> prosper=<city prosperity> coin=<city treasury>"
@@ -104,6 +105,18 @@ local function GetValues()
     end)
     return string.format("val rep=%s fcoin=%s prosper=%s coin=%s", rep, fcoin, prosper, coin)
 end
+
+-- before a map change (leaving the game, loading a save, new game) switch every mode off,
+-- so no mod loop runs while the old world is torn down; the window switches them on again later
+local ALL_OFF = { "immortal off", "needs off", "work off", "qimax off", "artauto off",
+                  "fastbreak off", "infres freeze off", "infres off" }
+local ok_hook = pcall(function()
+    RegisterLoadMapPreHook(function()
+        for _, c in ipairs(ALL_OFF) do pcall(Run, c) end
+        Append("map change: all modes off")
+    end)
+end)
+if not ok_hook then print("[GuiBridge] RegisterLoadMapPreHook not available\n") end
 
 local Busy = false
 local BusySince = 0
