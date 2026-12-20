@@ -1,4 +1,4 @@
--- NoSpend (folder InfiniteRes): resources are not consumed, console only (open the console with ~)
+-- NoSpend: resources are not consumed, console only (open the console with ~)
 --   nospend on | off      building and crafting do not consume resources: builders still carry the
 --                         pile from storage to the site, but nothing is used up (the pile stays next
 --                         to the building, the total does not change)
