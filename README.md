@@ -128,12 +128,6 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 Требования: **.NET Framework 4.8** — уже встроен в Windows 10/11 (на Windows 7/8.1 установить с сайта Microsoft). Для запуска больше ничего не нужно, готовый `gui\EasternEraMods.exe` лежит в репозитории.
 Пересобрать (только если меняете исходник; Visual Studio и .NET SDK не нужны, компилятор есть в Windows): `C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /win32icon:EasternEraMods.ico /out:EasternEraMods.exe EasternEraMods.cs`.
 
-### Постройки: свои комнаты и здания (наблюдения)
-- **Ширина** здания — не больше **5 клеток**: дальше не ложится крыша (она перекрывает максимум 5 клеток). Стены сами по себе не ограничены.
-- **Длина** — любая, насколько хватает фундамента/платформы (хоть через всю карту).
-- **Этажей** — пока известно до **4**.
-- **Готовый чертёж (blueprint)** — бесплатный, но с заданной формой. **Своё здание** требует ресурсов; с `nospend on` (в окне: NO SPEND) ресурсы не тратятся — нужно только, чтобы было что носить (можно выдать через `give`).
-
 ### Удаление
 Удалите папки модов из `ue4ss\Mods` (или `dwmapi.dll`, чтобы отключить UE4SS целиком). Делайте резервные копии сохранений.
 
@@ -165,12 +159,6 @@ ID всех предметов — в `ue4ss\Mods\SectResources\item_catalog.txt
 
 ### GUI
 `gui\EasternEraMods.exe` — a DOS-terminal style window with the main commands. Put it next to the game exe (`EasternEra\Binaries\Win64`), keep the `GuiBridge` mod enabled, run it with the game; buttons work when the status line says `GAME: CONNECTED`. While a map loads the window loses the connection for a while (`GAME: ON // BRIDGE: NO`) — that is normal, it comes back by itself. All options are switched off then on purpose, so no mod runs during loading and the game does not crash. A tick means the mode is really on. Before every map change the bridge switches all modes off and the window clears the ticks (except NEWGAME MAX); switch what you need on again after loading. Closing the window also switches all modes off in the game. Keep **NEWGAME MAX** ticked all the time: it is applied in the main menu, before you press New Game (the creation screen reads the values when it opens; if you tick it there, go back to the main menu and press New Game again). Settings live in the registry (`HKCU\Software\EasternEraModsGUI`), no files are created. Requires **.NET Framework 4.8** — built into Windows 10/11 (install it from Microsoft on Windows 7/8.1); nothing else is needed, the ready `gui\EasternEraMods.exe` is in the repository. Rebuild (only if you change the source; no Visual Studio or .NET SDK needed, the compiler ships with Windows): `C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /win32icon:EasternEraMods.ico /out:EasternEraMods.exe EasternEraMods.cs`.
-
-### Buildings: custom rooms and buildings (observations)
-- **Width** is at most **5 cells** — the roof cannot span more. Walls themselves are not limited.
-- **Length** is unlimited, as far as the foundation/platform goes.
-- **Floors**: up to **4** as far as known.
-- A ready **blueprint** is free but has a fixed shape; a **custom building** costs resources — with `nospend on` (NO SPEND in the window) nothing is used up, you only need something to carry (use `give`).
 
 ### Disclaimer
 Everything is provided "as is". The author is not responsible for anything, including a fire in the room where the PC running this mod is located.
