@@ -83,7 +83,12 @@ namespace EasternEraMods
         readonly Dictionary<Toggle, Func<string>> repeatCmd = new Dictionary<Toggle, Func<string>>();
         readonly Dictionary<string, TextBox> numbers = new Dictionary<string, TextBox>();
         ComboBox giveItem, bookType, bookRank;
+        TextBox giveFilter;
+        readonly List<string> allIds = new List<string>();
+        readonly List<string> allNames = new List<string>();
         readonly List<string> itemIds = new List<string>();
+        bool inWorld = false;
+        Toggle newgameToggle;
 
         public MainForm()
         {
@@ -166,10 +171,26 @@ namespace EasternEraMods
 
         void Add(Control c, int x, int y) { c.Location = new Point(x, y); Controls.Add(c); }
 
+        static void DarkCombo(ComboBox c)
+        {
+            c.DrawMode = DrawMode.OwnerDrawFixed;
+            c.DropDownStyle = ComboBoxStyle.DropDownList;
+            c.FlatStyle = FlatStyle.Flat;
+            c.BackColor = Theme.Back; c.ForeColor = Theme.Green; c.Font = Theme.Mono;
+            c.DrawItem += (s, e) =>
+            {
+                bool sel = (e.State & DrawItemState.Selected) != 0;
+                using (var b = new SolidBrush(sel ? Theme.Off : Theme.Back)) e.Graphics.FillRectangle(b, e.Bounds);
+                if (e.Index >= 0)
+                    TextRenderer.DrawText(e.Graphics, c.Items[e.Index].ToString(), c.Font, e.Bounds,
+                        sel ? Theme.Bright : Theme.Green, TextFormatFlags.Left | TextFormatFlags.VerticalCenter);
+            };
+        }
+
         ComboBox Combo(int x, int y, int w, string[] items)
         {
-            var c = new ComboBox { Location = new Point(x, y), Width = w, BackColor = Theme.Back, ForeColor = Theme.Green,
-                FlatStyle = FlatStyle.Flat, Font = Theme.Mono, DropDownStyle = ComboBoxStyle.DropDownList };
+            var c = new ComboBox { Location = new Point(x, y), Width = w };
+            DarkCombo(c);
             if (items != null) c.Items.AddRange(items);
             if (c.Items.Count > 0) c.SelectedIndex = 0;
             Controls.Add(c); return c;
@@ -226,11 +247,14 @@ namespace EasternEraMods
             // items
             y = 320;
             Text0("GIVE", c1, y + 3, Theme.Green, Theme.Mono);
-            giveItem = new ComboBox { Location = new Point(c1 + 70, y), Width = 360, BackColor = Theme.Back, ForeColor = Theme.Green,
-                FlatStyle = FlatStyle.Flat, Font = Theme.Mono, DropDownStyle = ComboBoxStyle.DropDown,
-                AutoCompleteMode = AutoCompleteMode.SuggestAppend, AutoCompleteSource = AutoCompleteSource.ListItems };
+            giveFilter = new TextBox { Location = new Point(c1 + 70, y), Width = 90, BackColor = Theme.Back, ForeColor = Theme.Green,
+                BorderStyle = BorderStyle.FixedSingle, Font = Theme.Mono };
+            Controls.Add(giveFilter);
+            giveItem = new ComboBox { Location = new Point(c1 + 166, y), Width = 264, MaxDropDownItems = 20 };
+            DarkCombo(giveItem);
             Controls.Add(giveItem);
             LoadCatalog();
+            giveFilter.TextChanged += delegate { FillGive(giveFilter.Text); };
             Num("give", "100", c1 + 440, y, 70);
             Add(new Btn("+", delegate { GiveSelected(); }), c1 + 516, y - 1);
 
@@ -241,7 +265,7 @@ namespace EasternEraMods
             Add(new Btn("+", delegate { Send("books " + bookType.Text + " " + bookRank.Text + " " + N("books", 1)); }), c1 + 308, y + 33);
             Add(new Btn("-", delegate { Send("booksdel " + bookType.Text + " " + bookRank.Text + " " + N("books", 1)); }), c1 + 348, y + 33);
 
-            Tog("NEWGAME MAX", c1, y + 74, null, () => "newgame max");
+            newgameToggle = Tog("NEWGAME MAX", c1, y + 74, null, () => "newgame max");
 
             // log
             log = new TextBox { Location = new Point(14, 430), Size = new Size(732, 118), Multiline = true, ReadOnly = true,
@@ -259,12 +283,23 @@ namespace EasternEraMods
                     var p = line.Split(new[] { '\t' });
                     if (p.Length < 3) continue;
                     if (p[1] == "6") continue; // books have their own row
-                    itemIds.Add(p[0]);
-                    giveItem.Items.Add(p[2] + "  [" + p[0] + "]");
+                    allIds.Add(p[0]);
+                    allNames.Add(p[2] + "  [" + p[0] + "]");
                 }
-                if (giveItem.Items.Count > 0) giveItem.SelectedIndex = 0;
+                FillGive("");
             }
             catch (Exception e) { Log("catalog not found: " + e.Message); }
+        }
+
+        void FillGive(string filter)
+        {
+            string f = (filter ?? "").Trim().ToLowerInvariant();
+            giveItem.BeginUpdate();
+            giveItem.Items.Clear(); itemIds.Clear();
+            for (int i = 0; i < allIds.Count; i++)
+                if (f == "" || allNames[i].ToLowerInvariant().Contains(f)) { itemIds.Add(allIds[i]); giveItem.Items.Add(allNames[i]); }
+            giveItem.EndUpdate();
+            if (giveItem.Items.Count > 0) giveItem.SelectedIndex = 0;
         }
 
         void GiveSelected()
@@ -272,12 +307,6 @@ namespace EasternEraMods
             string id = null;
             int i = giveItem.SelectedIndex;
             if (i >= 0 && i < itemIds.Count) id = itemIds[i];
-            else
-            {
-                string t = giveItem.Text;
-                int a = t.LastIndexOf('['), b = t.LastIndexOf(']');
-                id = (a >= 0 && b > a) ? t.Substring(a + 1, b - a - 1) : t.Trim();
-            }
             if (string.IsNullOrEmpty(id)) return;
             Send("give " + id + " " + N("give", 1));
         }
@@ -332,7 +361,7 @@ namespace EasternEraMods
             {
                 var kv = part.Split(new[] { '=' });
                 if (kv.Length != 2) continue;
-                if (kv[0] == "rep") repVal.Text = "[" + kv[1] + "]";
+                if (kv[0] == "rep") { repVal.Text = "[" + kv[1] + "]"; inWorld = kv[1] != "?"; }
                 if (kv[0] == "prosper") prosperVal.Text = "[" + kv[1] + "]";
             }
         }
@@ -366,7 +395,8 @@ namespace EasternEraMods
             {
                 if (tick % 6 == 3) Send("get");
                 if (tick % 20 == 0)                    // repeat "frozen" one-shot commands every 10 s
-                    foreach (var kv in repeatCmd) if (kv.Key.Checked) Send(kv.Value());
+                    foreach (var kv in repeatCmd)
+                        if (kv.Key.Checked && !(kv.Key == newgameToggle && inWorld)) Send(kv.Value());
             }
         }
 

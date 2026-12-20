@@ -89,8 +89,11 @@ local function GetValues()
 end
 
 local Busy = false
+local BusySince = 0
 LoopAsync(500, function()
-    if Busy then return false end
+    -- a queued game-thread job can be dropped while a world loads: do not wait for it forever
+    if Busy and os.time() - BusySince < 5 then return false end
+    Busy = false
     local d = FindDir()
     if not d then return false end
     local f = io.open(d .. "cmd.txt", "r")
@@ -99,6 +102,7 @@ LoopAsync(500, function()
     if not text or text == "" then return false end
     local w = io.open(d .. "cmd.txt", "w") if w then w:close() end
     Busy = true
+    BusySince = os.time()
     ExecuteInGameThread(function()
         for line in text:gmatch("[^\r\n]+") do
             local l = line:gsub("^%s+", ""):gsub("%s+$", "")
