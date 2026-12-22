@@ -4,6 +4,7 @@
 --                                  everything arrives at the post (or your own trading
 --                                  area, if you have one); with a disciple name
 --                                  resources go to that disciple's backpack instead
+--   itemnames                      write item_names.txt with the names the game shows
 -- Output goes to the console only, nothing is written to UE4SS.log.
 
 local function Out(Ar, msg)
@@ -48,6 +49,7 @@ local CATALOG_PATHS = {
     "item_catalog.txt",
 }
 local Catalog = nil   -- array of { id, type, name }
+local CatalogPath = nil
 
 local function EnsureCatalog()
     if Catalog and #Catalog > 0 then return true end
@@ -60,7 +62,7 @@ local function EnsureCatalog()
                 if id then list[#list + 1] = { id = id, type = tonumber(typ), name = name } end
             end
             f:close()
-            if #list > 0 then Catalog = list return true end
+            if #list > 0 then Catalog = list CatalogPath = p return true end
         end
     end
     return false
@@ -165,5 +167,49 @@ RegisterConsoleCommandHandler("give", function(FullCommand, Parameters, Ar)
     if #pick == 0 then pick = { { id = Parameters[1], type = 1, name = "?" } } end
     if #pick > 20 then Out(Ar, #pick .. " items match '" .. needle .. "', be more specific") return true end
     Give(Ar, pick, count, Parameters[3])
+    return true
+end)
+
+---------------------------------------------------------------------------
+-- itemnames: ask the game for the real names of all items and write
+-- item_names.txt next to item_catalog.txt (ID, type, name as shown in game)
+---------------------------------------------------------------------------
+RegisterConsoleCommandHandler("itemnames", function(FullCommand, Parameters, Ar)
+    if not EnsureCatalog() then Out(Ar, "item_catalog.txt not found") return true end
+    local gm = FindFirstOf("ERW_GameModeBase")
+    if not gm or not gm:IsValid() then Out(Ar, "game mode not found - load a save first") return true end
+    local function Name(id, typ)
+        local n = nil
+        pcall(function()
+            local d = gm:GetInventoryGeneralDataByItemID(FName(id), typ)
+            n = d.ItemName:ToString()
+        end)
+        if n and n ~= "" then return n end
+        return nil
+    end
+    local seen, rows = {}, {}
+    local function Try(id, types)
+        if seen[id] then return end
+        for _, t in ipairs(types) do
+            local n = Name(id, t)
+            if n then
+                seen[id] = true
+                rows[#rows + 1] = id .. "\t" .. t .. "\t" .. n
+                return
+            end
+        end
+    end
+    for _, it in ipairs(Catalog) do Try(it.id, { it.type or 1, 5, 4, 1, 6, 2, 3 }) end
+    -- numeric IDs that are not in the catalog yet (items added in newer versions)
+    for pre = 10, 60 do
+        for k = 0, 199 do Try(tostring(pre * 1000 + k), { 1, 5, 4 }) end
+    end
+    for k = 1000, 1099 do Try(tostring(k), { 1 }) end
+    local out = (CatalogPath or "item_catalog.txt"):gsub("item_catalog%.txt$", "item_names.txt")
+    local f = io.open(out, "w")
+    if not f then Out(Ar, "cannot write " .. out) return true end
+    for _, r in ipairs(rows) do f:write(r, "\n") end
+    f:close()
+    Out(Ar, string.format("itemnames: %d items written to %s", #rows, out))
     return true
 end)
