@@ -274,3 +274,29 @@ RegisterConsoleCommandHandler("popul", function(FullCommand, Parameters, Ar)
     end
     return true
 end)
+
+---------------------------------------------------------------------------
+-- order            show Security (order, 0..100) of your places
+-- order <n>        add n Security to every one of your places (game's own AddOrder)
+-- order set <n>    put the exact value (max 100)
+---------------------------------------------------------------------------
+RegisterConsoleCommandHandler("order", function(FullCommand, Parameters, Ar)
+    local set = Parameters[1] == "set"
+    local n = tonumber(Parameters[set and 2 or 1] or "")
+    local places = PlayerPlaces()
+    if #places == 0 then Out(Ar, "order: none of your places found") return true end
+    for _, wp in ipairs(places) do
+        pcall(function()
+            local before = wp.Order or 0
+            if n then
+                local target = set and n or (before + n)
+                if target > 100 then target = 100 end
+                if target < 0 then target = 0 end
+                local ok = pcall(function() wp:AddOrder(target - before) end)
+                if not ok then wp.Order = target end
+            end
+            Out(Ar, string.format("  %s: security %.0f -> %.0f", PlaceName(wp), before, wp.Order or 0))
+        end)
+    end
+    return true
+end)
