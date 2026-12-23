@@ -247,3 +247,30 @@ RegisterConsoleCommandHandler("rep", function(FullCommand, Parameters, Ar)
     Out(Ar, string.format("rep: %.0f -> %.0f", before, f.TotalReputation or 0))
     return true
 end)
+
+---------------------------------------------------------------------------
+-- popul            show Population / max population of your places
+-- popul <n>        add n Population to every one of your places (through the game's own
+--                  PlacePopulationChange; set: popul set <n> puts the exact value)
+---------------------------------------------------------------------------
+RegisterConsoleCommandHandler("popul", function(FullCommand, Parameters, Ar)
+    local set = Parameters[1] == "set"
+    local n = tonumber(Parameters[set and 2 or 1] or "")
+    local places = PlayerPlaces()
+    if #places == 0 then Out(Ar, "popul: none of your places found") return true end
+    for _, wp in ipairs(places) do
+        pcall(function()
+            local before = wp.Population or 0
+            local max = "?"
+            pcall(function() max = tostring(wp.WorldPlaceInfo.MaxPopulation) end)
+            if n then
+                local delta = set and (n - before) or n
+                local ok = pcall(function() wp:PlacePopulationChange(delta) end)
+                if not ok then wp.Population = before + delta end
+            end
+            Out(Ar, string.format("  %s: population %d -> %d (max %s)",
+                PlaceName(wp), before, wp.Population or 0, max))
+        end)
+    end
+    return true
+end)
