@@ -183,17 +183,33 @@ end)
 ---------------------------------------------------------------------------
 RegisterConsoleCommandHandler("itemnames", function(FullCommand, Parameters, Ar)
     if not EnsureCatalog() then Out(Ar, "item_catalog.txt not found") return true end
-    local gm = FindFirstOf("ERW_GameModeBase")
-    if not gm or not gm:IsValid() then Out(Ar, "game mode not found - load a save first") return true end
+    -- the live game mode, not the class default object
+    local gm = nil
+    for _, g in ipairs(FindAllOf("ERW_GameModeBase") or {}) do
+        local ok, full = pcall(function() return g:IsValid() and g:GetFullName() end)
+        if ok and full and not string.find(full, "Default__", 1, true) then gm = g break end
+    end
+    if not gm then Out(Ar, "game mode not found - load a save first") return true end
+    pcall(function() Out(Ar, "game mode: " .. gm:GetFullName()) end)
+    local errors = 0
     local function Name(id, typ)
         local n = nil
-        pcall(function()
+        local ok, err = pcall(function()
             local d = gm:GetInventoryGeneralDataByItemID(FName(id), typ)
-            n = d.ItemName:ToString()
+            local t = d.ItemName
+            if type(t) == "userdata" or type(t) == "table" then n = t:ToString() else n = tostring(t) end
         end)
-        if n and n ~= "" then return n end
+        if not ok and errors < 5 then
+            errors = errors + 1
+            Out(Ar, string.format("  %s/%s: %s", id, tostring(typ), tostring(err)))
+        end
+        if n and n ~= "" and n ~= "nil" then return n end
         return nil
     end
+    -- quick test on a few known items first; stop if the call does not work at all
+    local test = Name("10000", 1)
+    Out(Ar, "test 10000/1 -> " .. tostring(test))
+    if Parameters[1] == "test" then return true end
     local seen, rows = {}, {}
     local function Try(id, types)
         if seen[id] then return end
