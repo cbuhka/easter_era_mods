@@ -8,7 +8,16 @@
 -- Test from the console:  bridge immortal status
 --   (runs 'immortal status' the same way the window will)
 
+-- the mod's own folder, taken from this script's path, so the bridge works however the
+-- game was started (the working folder differs when the Shipping exe is run directly)
+local function ScriptDir()
+    local ok, src = pcall(function() return debug.getinfo(1, "S").source end)
+    if not ok or type(src) ~= "string" then return nil end
+    src = src:gsub("^@", ""):gsub("/", "\\")
+    return src:match("^(.*\\)Scripts\\[^\\]+$")
+end
 local DIRS = { "ue4ss\\Mods\\GuiBridge\\", "Mods\\GuiBridge\\" }
+do local d = ScriptDir() if d then table.insert(DIRS, 1, d) end end
 local Dir = nil
 local function FindDir()
     if Dir then return Dir end

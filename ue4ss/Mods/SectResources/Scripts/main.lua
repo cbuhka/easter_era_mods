@@ -43,11 +43,18 @@ end)
 ---------------------------------------------------------------------------
 -- give
 ---------------------------------------------------------------------------
+local function ScriptDir()
+    local ok, src = pcall(function() return debug.getinfo(1, "S").source end)
+    if not ok or type(src) ~= "string" then return nil end
+    src = src:gsub("^@", ""):gsub("/", "\\")
+    return src:match("^(.*\\)Scripts\\[^\\]+$")
+end
 local CATALOG_PATHS = {
     "ue4ss\\Mods\\SectResources\\item_catalog.txt",
     "Mods\\SectResources\\item_catalog.txt",
     "item_catalog.txt",
 }
+do local d = ScriptDir() if d then table.insert(CATALOG_PATHS, 1, d .. "item_catalog.txt") end end
 local Catalog = nil   -- array of { id, type, name }
 local CatalogPath = nil
 
