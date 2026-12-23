@@ -278,7 +278,7 @@ end)
 ---------------------------------------------------------------------------
 -- order            show Security (order, 0..100) of your places
 -- order <n>        add n Security to every one of your places (game's own AddOrder)
--- order set <n>    put the exact value (max 100)
+-- order set <n>    put the exact value (max 100); a running riot is ended when security is 50+
 ---------------------------------------------------------------------------
 RegisterConsoleCommandHandler("order", function(FullCommand, Parameters, Ar)
     local set = Parameters[1] == "set"
@@ -295,7 +295,19 @@ RegisterConsoleCommandHandler("order", function(FullCommand, Parameters, Ar)
                 local ok = pcall(function() wp:AddOrder(target - before) end)
                 if not ok then wp.Order = target end
             end
-            Out(Ar, string.format("  %s: security %.0f -> %.0f", PlaceName(wp), before, wp.Order or 0))
+            -- a riot keeps going on its own timer even at 100 security: end it when raising security
+            local riot = ""
+            local inRiot = false
+            pcall(function() inRiot = wp:IsInRiot() end)
+            if inRiot then
+                if n and (wp.Order or 0) >= 50 then
+                    local ok = pcall(function() wp:EndRiot() end)
+                    riot = ok and ", riot ended" or ", riot (could not end)"
+                else
+                    riot = ", riot"
+                end
+            end
+            Out(Ar, string.format("  %s: security %.0f -> %.0f%s", PlaceName(wp), before, wp.Order or 0, riot))
         end)
     end
     return true
