@@ -82,6 +82,7 @@ end)
 local SETTLE = 20
 local LastPC = nil
 local WorldChangedAt = 0
+local TransitionAt = 0   -- city / battlefield / world map switch inside the same world
 local function WorldSettled()
     local addr = nil
     pcall(function()
@@ -89,7 +90,7 @@ local function WorldSettled()
         if pc and pc:IsValid() then addr = pc:GetAddress() end
     end)
     if addr ~= LastPC then LastPC = addr WorldChangedAt = os.time() end
-    return addr ~= nil and os.time() - WorldChangedAt >= SETTLE
+    return addr ~= nil and os.time() - WorldChangedAt >= SETTLE and os.time() - TransitionAt >= SETTLE
 end
 
 local function GetValues()
@@ -119,13 +120,38 @@ end
 -- so no mod loop runs while the old world is torn down; the window switches them on again later
 local ALL_OFF = { "immortal off", "needs off", "work off", "qimax off", "artauto off",
                   "fastbreak off", "nospend off", "nospend post off" }
-local ok_hook = pcall(function()
-    RegisterLoadMapPreHook(function()
-        for _, c in ipairs(ALL_OFF) do pcall(Run, c) end
-        Append("map change: all modes off")
-    end)
-end)
+local LastAllOff = 0
+local function AllOff()
+    TransitionAt = os.time()
+    if os.time() - LastAllOff < 5 then return end
+    LastAllOff = os.time()
+    for _, c in ipairs(ALL_OFF) do pcall(Run, c) end
+    Append("map change: all modes off")
+end
+local ok_hook = pcall(function() RegisterLoadMapPreHook(function() AllOff() end) end)
 if not ok_hook then print("[GuiBridge] RegisterLoadMapPreHook not available\n") end
+
+-- going into a city or a battlefield and back to the world map does not load a new map,
+-- the game switches sub-levels inside the same world: treat these the same as a map change
+local TRANSITIONS = {
+    "/Script/EastRimWorld.WorldDirector:EnterWorldPlace",
+    "/Script/EastRimWorld.WorldDirector:ExitWorldPlace",
+    "/Script/EastRimWorld.WorldDirector:OnEnterPlaceComplete",
+    "/Script/EastRimWorld.WorldBattleManager:EnterBattlefield",
+    "/Script/EastRimWorld.WorldBattleManager:ReturnToBase",
+    "/Script/EastRimWorld.WorldBattleCoreManager:EnterBattle",
+    "/Script/EastRimWorld.SaveGameDataActor:EnterSubLevel",
+    "/Script/EastRimWorld.CityVisitManager:ConfirmEnterCity",
+    "/Script/EastRimWorld.CityVisitManager:LeaveCityAndReturn",
+    "/Script/EastRimWorld.DominionManager:LeaveCity",
+    "/Script/EastRimWorld.SecretRealmManager:EnterSecretRealm",
+    "/Script/EastRimWorld.TournamentManager:EnterTournament",
+    "/Script/EastRimWorld.TournamentManager:ExitTournament",
+}
+for _, fn in ipairs(TRANSITIONS) do
+    local ok = pcall(function() RegisterHook(fn, function() AllOff() end) end)
+    if not ok then print("[GuiBridge] no hook for " .. fn .. "\n") end
+end
 
 local Busy = false
 local BusySince = 0
