@@ -209,7 +209,32 @@ RegisterConsoleCommandHandler("itemnames", function(FullCommand, Parameters, Ar)
     -- quick test on a few known items first; stop if the call does not work at all
     local test = Name("10000", 1)
     Out(Ar, "test 10000/1 -> " .. tostring(test))
-    if Parameters[1] == "test" then return true end
+    if Parameters[1] == "test" then
+        -- what does the call return, and which item tables are loaded
+        pcall(function()
+            local d = gm:GetInventoryGeneralDataByItemID(FName("10000"), 1)
+            Out(Ar, "  return type: " .. type(d) .. " / " .. tostring(d))
+            local ok, t = pcall(function() return d.ItemName end)
+            Out(Ar, "  ItemName: " .. tostring(ok) .. " " .. type(t) .. " " .. tostring(t))
+            if ok and t then
+                local ok2, str = pcall(function() return t:ToString() end)
+                Out(Ar, "  ToString: " .. tostring(ok2) .. " '" .. tostring(str) .. "'")
+            end
+            local ok3, m = pcall(function() return d.MaxStackSize end)
+            Out(Ar, "  MaxStackSize: " .. tostring(ok3) .. " " .. tostring(m))
+        end)
+        local shown = 0
+        for _, dt in ipairs(FindAllOf("DataTable") or {}) do
+            local ok, full = pcall(function() return dt:GetFullName() end)
+            if ok and full and (string.find(full, "Item", 1, true) or string.find(full, "Inventory", 1, true)) then
+                Out(Ar, "  table: " .. full)
+                shown = shown + 1
+                if shown >= 20 then break end
+            end
+        end
+        Out(Ar, "  item tables: " .. shown)
+        return true
+    end
     local seen, rows = {}, {}
     local function Try(id, types)
         if seen[id] then return end
