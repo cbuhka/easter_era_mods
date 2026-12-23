@@ -121,7 +121,7 @@ namespace EasternEraMods
         {
             string exeDir = AppDomain.CurrentDomain.BaseDirectory;
             string win64 = null;
-            foreach (var c in new[] { exeDir, Path.Combine(exeDir, ".."), Path.Combine(exeDir, @"..\.."), Path.Combine(exeDir, @"..\..\..") })
+            foreach (var c in new[] { exeDir, Path.Combine(exeDir, @"EasternEra\Binaries\Win64"), Path.Combine(exeDir, ".."), Path.Combine(exeDir, @"..\.."), Path.Combine(exeDir, @"..\..\..") })
                 if (IsWin64(c)) { win64 = Path.GetFullPath(c); break; }
             if (win64 == null)
             {
