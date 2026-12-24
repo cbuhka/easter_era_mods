@@ -278,7 +278,7 @@ end)
 ---------------------------------------------------------------------------
 -- order            show Security (order, 0..100) of your places
 -- order <n>        add n Security to every one of your places (game's own AddOrder)
--- order set <n>    put the exact value (max 100); a running riot is ended when security is 50+
+-- order set <n>    put the exact value (max 100); a running riot is cleared when security is 50+ (flag only, no rebellion)
 ---------------------------------------------------------------------------
 RegisterConsoleCommandHandler("order", function(FullCommand, Parameters, Ar)
     local set = Parameters[1] == "set"
@@ -301,8 +301,12 @@ RegisterConsoleCommandHandler("order", function(FullCommand, Parameters, Ar)
             pcall(function() inRiot = wp:IsInRiot() end)
             if inRiot then
                 if n and (wp.Order or 0) >= 50 then
-                    local ok = pcall(function() wp:EndRiot() end)
-                    riot = ok and ", riot ended" or ", riot (could not end)"
+                    -- do NOT call the game's EndRiot: when a riot ends that way the town rebels
+                    -- and goes neutral; just clear the riot flag so it never reaches its end
+                    local ok = pcall(function() wp.RiotState.bInRiot = false end)
+                    local still = true
+                    pcall(function() still = wp:IsInRiot() end)
+                    riot = (ok and not still) and ", riot cleared" or ", riot (could not clear)"
                 else
                     riot = ", riot"
                 end
