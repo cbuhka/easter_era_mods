@@ -206,6 +206,46 @@ RegisterConsoleCommandHandler("itemnames", function(FullCommand, Parameters, Ar)
         if n and n ~= "" and n ~= "nil" then return n end
         return nil
     end
+    -- best source: the game's own item table DT_InventoryItem (row name = item ID)
+    local dt = nil
+    for _, t in ipairs(FindAllOf("DataTable") or {}) do
+        local ok, full = pcall(function() return t:GetFullName() end)
+        if ok and full and string.find(full, "DT_InventoryItem", 1, true) then dt = t break end
+    end
+    if dt then
+        local rows, how = {}, "?"
+        local function Text(v)
+            local ok, str = pcall(function() return v:ToString() end)
+            if ok and str then return str end
+            return nil
+        end
+        local function AddRow(name, data)
+            local id = (type(name) == "string") and name or Text(name) or tostring(name)
+            local n, typ = nil, ""
+            pcall(function() n = Text(data.ItemName) end)
+            pcall(function() typ = tostring(data.GroundInventoryType) end)
+            if n and n ~= "" then rows[#rows + 1] = id .. "\t" .. typ .. "\t" .. n end
+        end
+        local ok1 = pcall(function()
+            dt:ForEachRow(function(name, data) AddRow(name, data) end)
+        end)
+        how = ok1 and "ForEachRow" or "none"
+        Out(Ar, string.format("DT_InventoryItem: %d named rows (%s)", #rows, how))
+        if Parameters[1] == "test" then
+            for i = 1, math.min(5, #rows) do Out(Ar, "  " .. rows[i]) end
+        elseif #rows > 0 then
+            local out = (CatalogPath or "item_catalog.txt"):gsub("item_catalog%.txt$", "item_names.txt")
+            local f = io.open(out, "w")
+            if f then
+                for _, r in ipairs(rows) do f:write(r, "\n") end
+                f:close()
+                Out(Ar, string.format("itemnames: %d items written to %s", #rows, out))
+                return true
+            end
+        end
+    else
+        Out(Ar, "DT_InventoryItem not loaded")
+    end
     -- quick test on a few known items first; stop if the call does not work at all
     local test = Name("10000", 1)
     Out(Ar, "test 10000/1 -> " .. tostring(test))
@@ -214,6 +254,11 @@ RegisterConsoleCommandHandler("itemnames", function(FullCommand, Parameters, Ar)
         pcall(function()
             local d = gm:GetInventoryGeneralDataByItemID(FName("10000"), 1)
             Out(Ar, "  return type: " .. type(d) .. " / " .. tostring(d))
+            if type(d) == "table" then
+                local keys = {}
+                for k, v in pairs(d) do keys[#keys + 1] = tostring(k) .. "=" .. type(v) if #keys >= 12 then break end end
+                Out(Ar, "  keys: " .. table.concat(keys, ", "))
+            end
             local ok, t = pcall(function() return d.ItemName end)
             Out(Ar, "  ItemName: " .. tostring(ok) .. " " .. type(t) .. " " .. tostring(t))
             if ok and t then
