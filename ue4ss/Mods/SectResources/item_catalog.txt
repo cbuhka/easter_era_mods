@@ -1,186 +1,185 @@
-1001	1	Beggar's Chicken Recipe (叫花鸡秘方)	0
-1002	1	Item 1002	0
-10000	1	Garbage (垃圾)	0
-10101	1	Log (原木)	0
-10102	1	Stick (木条)	0
-10103	1	Hay (干草)	0
-10104	1	Clay (黄泥)	0
-10105	1	Stone (石头)	0
-10106	1	Copper Ore (铜矿石)	0
-10107	1	Iron Ore (铁矿石)	0
-10108	1	Gold Ore (金矿石)	0
-10109	1	Silver Ore (银矿石)	0
-10110	1	Kudzu Vine (葛藤)	0
-10111	1	Cotton (棉花)	0
-10112	1	Hide (兽皮)	0
-10113	1	Leather (皮革)	0
-10114	1	Item 10114	0
-10115	1	Item 10115	0
-10116	1	Item 10116	0
-10117	1	Item 10117	0
-10118	1	Item 10118	0
-10119	1	Item 10119	0
-10201	1	Grain (谷物)	0
-10202	1	Berry (莓果)	0
-10203	1	Mushroom (矮菇)	0
-10204	1	Pumpkin (南瓜)	0
-10205	1	Apricot (杏果)	0
-10206	1	Raw Fish (生鱼肉)	0
-10207	1	Raw Poultry (生禽肉)	0
-10208	1	Raw Red Meat (生红肉)	0
-10209	1	Tea Leaves (茶叶)	0
-10210	1	Ginseng (人参)	0
-10211	1	Astragalus (黄芪)	0
-10212	1	Netherworld Herb (幽冥草)	0
-10213	1	Coconut (椰果)	0
-10214	1	Banana (香蕉)	0
-10215	1	Item 10215	0
-10501	1	Glazed Tile (琉璃瓦)	0
-10502	1	Bluestone Brick (青石砖)	0
-10503	1	Gold Ingot (金锭)	0
-10504	1	Silver Ingot (银锭)	0
-10505	1	Copper Ingot (铜锭)	0
-10506	1	Crude Iron Ingot (生铁锭)	0
-10507	1	Refined Iron Ingot (精铁锭)	0
-10508	1	Simple Cloth (初级布匹)	0
-10509	1	Medium Cloth (中级布匹)	0
-10510	1	Fine Cloth (高级布匹)	0
-10511	1	Green Cotton Cloth (绿色棉布)	0
-10512	1	Item 10512	0
-10513	1	Item 10513	0
-10514	1	Item 10514	0
-10515	1	Supply Pack (物资包)	0
-10601	1	Flour (面粉)	0
-10602	1	Jerky (肉干)	0
-10603	1	Fermented Tea Leaves (发酵茶叶)	0
-10604	1	Dried Fruit (果干)	0
-10605	1	Salted Dried Fish (咸鱼干)	0
-12001	1	Cold Iron Sand (寒铁砂)	0
-12002	1	Dark Ice Whetstone (玄冰磨石)	0
-12003	1	Red Gold Sand (赤金砂)	0
-12004	1	Alpine Ginseng (高山参)	0
-12005	1	Old Ox Sinew Horn (老牛筋角)	0
-12006	1	Snow Rhino Sinew (雪犀筋)	0
-12007	1	Tianhuang Jade (田黄玉)	0
-12008	1	Five Poisons Herb (五毒草)	0
-12009	1	Cinnabar (朱砂)	0
-12010	1	Snow Mountain Fritillary (雪山川贝)	0
-12011	1	Emei Calming Tea (峨眉定心茶)	0
-12012	1	Dark Iron (玄铁)	0
-12013	1	Shushan Rare Ore Sand (蜀山异矿砂)	0
-12014	1	Iron Birch Wood (铁桦木)	0
-12015	1	Spirit Millet (灵粟)	0
-12016	1	Wudang Spirit Spring Water (武当灵泉水)	0
-12017	1	Focus Agarwood (凝神沉香)	0
-12018	1	Green Spirit Bamboo (青灵竹)	0
-12019	1	Biluo Spirit Tea (碧螺灵茶)	0
-12020	1	Tridacna Pearl (砗磲珠)	0
-20001	1	Flatbread (饼)	0
-20002	1	Stewed Flatbread (烩饼)	0
-20003	1	Porridge (粥)	0
-20004	1	Vegetable Soup (素羹)	0
-20005	1	Meat Soup (肉羹)	0
-20006	1	Fruit Soup (水果羹)	0
-20007	1	Charred Meat (炙肉)	0
-20008	1	Tea-Scented Meat (茶香肉)	0
-20009	1	Mixed Stew (大锅烩菜)	0
-20010	1	Soy Stir-Fry (炒酱油水)	0
-20011	1	Charcoal Grilled Ribs (炭炙肉排)	0
-20012	1	Home-Style Four Joys Stew (家常四喜烩)	0
-20013	1	Five-Veg Fragrant Meat (五菜香肉)	0
-20014	1	Kung Pao Poultry (宫保禽丁)	0
-20015	1	Six Treasures Stew (静味六宝烩)	0
-20016	1	Nine-Sauce Braise (九汁焖锅)	0
-20017	1	Braised First Course (酱烧头道)	0
-20018	1	Delicacies Stew (山灵八珍烩)	0
-20019	1	Nether Herb Cake (幽草饼)	0
-20020	1	Banana Cake (香蕉饼)	0
-20021	1	Glowing Pastry (幽光酥)	0
-20022	1	Item 20022	0
-20023	1	Item 20023	0
-20024	1	Fish Sashimi (鱼脍)	0
-20025	1	Item 20025	0
-20026	1	Item 20026	0
-20027	1	Spring Dew Glow Cake (春露幽光糕)	0
-20028	1	Turtle Eight Treasures Soup (甲鱼八珍汤)	0
-21001	1	Tea (茶)	0
-21002	1	Black Tea (红茶)	0
-21003	1	Item 21003	0
-21004	1	Item 21004	0
-23001	1	Kudzu Vine Bandage (葛藤绷带)	0
-23002	1	Wound Powder (金疮药粉)	0
-23005	1	Sinew Elixir (断骨续筋丹)	0
-23006	1	Antidote Balm (清风祛毒膏)	0
-23007	1	Qi Heal Elixir (真气疗愈丹)	0
-23008	1	Item 23008	0
-23009	1	Item 23009	0
-23010	1	Item 23010	0
-24001	1	Minor Progress Pill (初进宝丹)	0
-24002	1	Further Progress Pill (续进宝丹)	0
-24003	1	Grand Progress Pill (千进宝丹)	0
-24004	1	Stellar Crystal (星棱)	0
-24005	1	Yingzao Fashi (Building Manual) (营造法式)	0
-24006	1	Tiangong Kaiwu (Crafting Manual) (天工开物)	0
-24007	1	Book of Lu Ban (鲁班书)	0
-24008	1	Source Opening Pill (开源丹)	0
-24009	1	Great Restoration Pill (大还丹)	0
-24010	1	Puppet Core (傀儡核心)	0
-24011	1	Ink Feather Puppet (inactive) (墨羽傀儡（待激活）)	0
-24012	1	Ink Wall Puppet (inactive) (墨垣傀儡（待激活）)	0
-26001	1	Guardian Wooden Dummy (护元木人)	0
-26002	1	Weighted Stone Lock (负重石锁)	0
-26003	1	Sharpening Stone (砺锋石)	0
-26004	1	Cold Gleam Stone (寒芒石)	0
-26005	1	Wind Step Posts (踏风步桩)	0
-26006	1	Qi Guard Incense (护气香)	0
-26007	1	Cold Feather Wood Target (寒翎木靶)	0
-26008	1	Boxing Wooden Dummy (练拳木人)	0
-26009	1	Willow Piercing Archery Target (穿杨箭靶)	0
-26010	1	Bearskin Punching Target (熊皮拳靶)	0
-26011	1	Cold Iron Whetstone (寒铁砺石)	0
-26012	1	Qi Gathering Incense (聚气香)	0
-26013	1	Antidote Sachet (避毒香囊)	0
-26014	1	Seven Star Dart Target (七星镖靶)	0
-26015	1	Moon Flick Spear Target (挑月枪靶)	0
-26016	1	Frost Edge Sword Post (霜锋剑桩)	0
-26017	1	Mountain Pierce Halberd Target (贯山戟靶)	0
-26018	1	Jade Palm Bag (凝玉掌袋)	0
-26019	1	Snow Treading Clogs (踏雪木履)	0
-26020	1	Iron Cloth Bronze Dummy (铁布铜人)	0
-26021	1	Dark Iron Edge Stone (玄铁锋石)	0
-26022	1	Tridacna Heart Mirror (砗磲护心镜)	0
-26023	1	Hundred Poisons Quench Stone (百毒淬石)	0
-26024	1	Iron Sand Palm Bag (铁砂掌袋)	0
-26025	1	Stone Pierce Spear Target (贯石枪靶)	0
-26026	1	Seasons Target Cloth (寒暑靶帛)	0
-26027	1	Iron Bone Sword Post (铁骨剑桩)	0
-26028	1	Gang Qi Guard Stone (护罡石)	0
-26029	1	Hundred Forge Spear Target (百炼枪靶)	0
-26030	1	Chain Bead Target Board (连珠靶盘)	0
-26031	1	Vajra Post (金刚桩)	0
-26032	1	Three Talents Bronze Dummy (三才铜人)	0
-26033	1	Stele Breaker Stone Lock (裂碑石锁)	0
-30001	1	Item 30001	0
-31001	1	Item 31001	0
-31002	1	Item 31002	0
-31003	1	Item 31003	0
-31004	1	Item 31004	0
-31005	1	Item 31005	0
-31006	1	Item 31006	0
-31007	1	Item 31007	0
-31008	1	Item 31008	0
-31009	1	Item 31009	0
-40001	1	Gilded Patina Armor Plate (鎏纹铜锈甲片)	0
-40002	1	Glowing Warm Core (辉光暖核)	0
-40003	1	Spinning Blade Mech Leg (旋刃机械足)	0
-40004	1	Copper Pivot Shaft (铜枢转轴)	0
-40005	1	Gilded Swirl Foil (鎏金旋纹箔片)	0
-50001	1	Item 50001	0
-50002	1	Item 50002	0
-50003	1	Item 50003	0
-50004	1	Item 50004	0
-50005	1	Item 50005	0
-NewRow	1	Item NewRow	0
+1001	1	Beggar Chicken Recipe	0
+1002	1	Beggar Chicken Recipe	0
+10000	1	Trash	0
+10101	1	Log	0
+10102	1	Stick	0
+10103	1	Hay	0
+10104	1	Yellow Mud	0
+10105	1	Stone	0
+10106	1	Copper Ore	0
+10107	1	Iron Ore	0
+10108	1	Gold Ore	0
+10109	1	Silver Ore	0
+10110	1	Kudzu Vine	0
+10111	1	Cotton	0
+10112	1	Leather	0
+10113	1	Stellar Crystal	0
+10114	1	Dung	0
+10115	1	Rabbit Fur	0
+10116	1	Egg	0
+10117	1	Deer Horn	0
+10118	1	Wool	0
+10119	1	Breath Soil	0
+10201	1	Grain	0
+10202	1	Berry	0
+10203	1	Mushroom	0
+10204	1	Pumpkin	0
+10205	1	Apricot	0
+10206	1	Raw Fish Meat	0
+10207	1	Raw Poultry Meat	0
+10208	1	Raw Red Meat	0
+10209	1	Tea Leaves	0
+10210	1	Ginseng	0
+10211	1	Astragalus	0
+10212	1	Nethergrass	0
+10213	1	Coconut	0
+10214	1	Banana	0
+10215	1	Lotus	0
+10501	1	Glazed Tiles	0
+10502	1	Jade Brick	0
+10503	1	Gold Ingot	0
+10504	1	Silver Ingot	0
+10505	1	Copper Ingot	0
+10506	1	Crude Iron Ingot	0
+10507	1	Refined Iron Ingot	0
+10508	1	Simple Cloth	0
+10509	1	Fine Cloth	0
+10510	1	Superior Cloth	0
+10511	1	Silver Ingot	0
+10512	1	Research Paper	0
+10513	1	Creation Scroll	0
+10514	1	Luban’s Manual	0
+10515	1	Resource Pack	0
+10601	1	Flour	0
+10602	1	Jerky	0
+10603	1	Fermented Tea	0
+10604	1	Dried Fruit	0
+10605	1	Dried Fish	0
+12001	1	Chill Iron Sand	0
+12002	1	Frost Stone Dust	0
+12003	1	Gold Qi Sand	0
+12004	1	Highland Ginseng	0
+12005	1	Sinew Horn Shard	0
+12006	1	Rhino Ligament	0
+12007	1	Jade Calm Powder	0
+12008	1	Cleansing Herb	0
+12009	1	Cinnabar Dust	0
+12010	1	Snow Bulb Extract	0
+12011	1	Serenity Tea	0
+12012	1	Dark Iron	0
+12013	1	Shushan Ore Dust	0
+12014	1	Ironwood Chip	0
+12015	1	Spirit Millet	0
+12016	1	Spirit Spring	0
+12017	1	Focus Agilawood	0
+12018	1	Spirit Bamboo	0
+12019	1	Jade Snail Tea	0
+12020	1	Tridacna Pearl	0
+20001	1	Flatbread	0
+20002	1	Stewed Flatbread	0
+20003	1	Porridge	0
+20004	1	Veggie Soup	0
+20005	1	Meat Soup	0
+20006	1	Fruit Soup	0
+20007	1	Grilled Meat	0
+20008	1	Tea-flavored Pork	0
+20009	1	Mixed Stew	0
+20010	1	Soy Sauce Meat	0
+20011	1	Charred Meat	0
+20012	1	Delicacies Stew	0
+20013	1	Five-Spice Dishes	0
+20014	1	Kung Pao Chicken	0
+20015	1	Six Treasures Stew	0
+20016	1	Nine-juice Pot	0
+20017	1	Sauce Staple	0
+20018	1	Eight Treasures Stew	0
+20019	1	Nethergrass Pancake	0
+20020	1	Banana Pancake	0
+20021	1	Gloomy Pastry	0
+20022	1	Lotus Brew	0
+20023	1	Jujube cake	0
+20024	1	Sashimi	0
+20025	1	Lotus Cake	0
+20026	1	Nut Lily Cake	0
+20027	1	Spring Glow Cake	0
+20028	1	Turtle Soup	0
+21001	1	Tea	0
+21002	1	Black Tea	0
+21003	1	Rice Liquor	0
+21004	1	Fruit Liquor	0
+23001	1	Kudzu Vine Bandage	0
+23002	1	Trauma Powder	0
+23005	1	Sinew Elixir	0
+23006	1	Antidote Balm	0
+23007	1	Qi Heal Elixir	0
+23008	1	Hemostatic Powder	0
+23009	1	Stone Powder	0
+23010	1	Staller Ointment	0
+24001	1	Novice Elixir	0
+24002	1	Adept Elixir	0
+24003	1	Master Elixir	0
+24004	1	Vitality Elixir	0
+24005	1	Yang Elixir	0
+24006	1	Yin Elixir	0
+24007	1	Refinement Elixir	0
+24008	1	Ambergris Tea	0
+24009	1	Five-Toxic Elixir	0
+24010	1	Jade Dew Pill	0
+24011	1	Snake-bear Pill	0
+24012	1	Comprehension Elixir	0
+26001	1	Vitality Dummy	0
+26002	1	Stone Weights	0
+26003	1	Honing Stone	0
+26004	1	Coldglint Stone	0
+26005	1	Windstep Post	0
+26006	1	Qi-Guarding Incense	0
+26007	1	Frostfeather Target	0
+26008	1	Fist-Training Dummy	0
+26009	1	Willow Target	0
+26010	1	Bearhide Fist Target	0
+26011	1	Cold Iron Whetstone	0
+26012	1	Qi-Gathering Incense	0
+26013	1	Antidote Sachet	0
+26014	1	Star Dart Target	0
+26015	1	Moonlift Spear Target	0
+26016	1	Frostedge Sword Post	0
+26017	1	Piercing Spear Target	0
+26018	1	Jade Palm Bag	0
+26019	1	Snowstep Clogs	0
+26020	1	Iron Dummy	0
+26021	1	Darksteel Stone	0
+26022	1	Tridacna Mirror	0
+26023	1	Toxin Stone	0
+26024	1	IronPalm Sandbag	0
+26025	1	Stonepiercer	0
+26026	1	Coldheat Cloth	0
+26027	1	Ironbone Sword Post	0
+26028	1	Qi-Guarding Stone	0
+26029	1	Fold Spear Target	0
+26030	1	Linked-Pearl Target	0
+26031	1	Vajra Post	0
+26032	1	Talents Dummy	0
+26033	1	Shattered Tablet	0
+30001	1	Gearcore	0
+31001	1	Gearswing (Inactivated)	0
+31002	1	Build-maton (Inactivated)	0
+31003	1	Digging-maton (Inactivated)	0
+31004	1	Farming-maton (Inactivated)	0
+31005	1	Treat-maton (Inactivated)	0
+31006	1	Combat-maton (Inactivated)	0
+31007	1	Gear Golem	0
+31008	1	Automaton: Spider	0
+31009	1	Automaton: Puppet	0
+40001	1	Verdigris Armor Plate	0
+40002	1	Radiant Warmcore	0
+40003	1	Mechanical Leg	0
+40004	1	Bronze Pivot Shaft	0
+40005	1	Gilded Foil Sheet	0
+50001	1	Basic Herbivore Feed	0
+50002	1	Advanced Herbivore Feed	0
+50003	1	Basic Carnivore Feed	0
+50004	1	Advanced Carnivore Feed	0
+50005	1	Fruit Feed	0
 Blade_Base_A	4	Weapon: Blade Base A	0
 Blade_Base_B	4	Weapon: Blade Base B	0
 Spear_Base_A	4	Weapon: Spear Base A	0
