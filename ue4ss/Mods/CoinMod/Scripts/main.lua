@@ -316,3 +316,49 @@ RegisterConsoleCommandHandler("order", function(FullCommand, Parameters, Ar)
     end
     return true
 end)
+
+---------------------------------------------------------------------------
+-- members          show the disciple limit of your sect (ForceMaxCharacterNum) and the
+--                  battle limit (MaxBattleDiscipleNum)
+-- members <n>      raise the disciple limit to n (only raises). Changes the copy the sect
+--                  uses now and the level table, so it survives a level up; after loading
+--                  a save enter it again.
+---------------------------------------------------------------------------
+RegisterConsoleCommandHandler("members", function(FullCommand, Parameters, Ar)
+    local n = tonumber(Parameters[1] or "")
+    local wd = FindFirstOf("WorldDirector")
+    if not wd or not wd:IsValid() then Out(Ar, "members: WorldDirector not found - load a save") return true end
+    local ok, err = pcall(function()
+        local info = wd.PlayerWorldForce.ForceLevelInfo
+        local cur = info.ForceMaxCharacterNum or 0
+        local battle = info.MaxBattleDiscipleNum or 0
+        if n and n > cur then
+            info.ForceMaxCharacterNum = math.floor(n)
+            Out(Ar, string.format("members: limit %d -> %d (battle %d)", cur, info.ForceMaxCharacterNum, battle))
+        else
+            Out(Ar, string.format("members: limit %d (battle %d)", cur, battle))
+        end
+    end)
+    if not ok then Out(Ar, "members: " .. tostring(err)) return true end
+    if n then
+        -- the level table, so the next level up / recalculation does not bring the old number back
+        local rows = 0
+        for _, t in ipairs(FindAllOf("DataTable") or {}) do
+            local okn, full = pcall(function() return t:GetFullName() end)
+            if okn and full and string.find(full, "ForceLevel", 1, true) then
+                pcall(function()
+                    t:ForEachRow(function(name, data)
+                        pcall(function()
+                            if (data.ForceMaxCharacterNum or 0) < n then
+                                data.ForceMaxCharacterNum = math.floor(n)
+                                rows = rows + 1
+                            end
+                        end)
+                    end)
+                end)
+            end
+        end
+        Out(Ar, "members: level table rows raised: " .. rows)
+    end
+    return true
+end)
